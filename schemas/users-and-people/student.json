@@ -1,0 +1,28 @@
+{
+  "id": "student",
+  "name": "Student",
+  "category": "Users & People",
+  "description": "Student record for educational systems",
+  "schema": {
+    "id": "{{uuid}}",
+    "studentId": "STU-{{year}}-{{uuid_v4}}",
+    "firstName": "{{first_name}}",
+    "lastName": "{{last_name}}",
+    "email": "{{email}}",
+    "dateOfBirth": "{{date_of_birth}}",
+    "gender": "{{gender}}",
+    "grade": "10",
+    "gpa": "{{rating}}",
+    "enrollmentDate": "{{date}}",
+    "major": "Computer Science",
+    "phone": "{{phone}}",
+    "guardianName": "{{full_name}}",
+    "guardianPhone": "{{phone}}",
+    "address": {
+      "street": "{{street_address}}",
+      "city": "{{city}}",
+      "state": "{{state}}",
+      "zipCode": "{{zipcode}}"
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "backup",
+  "name": "Backup",
+  "category": "Technology & IT",
+  "description": "System backup record",
+  "schema": {
+    "id": "{{uuid}}",
+    "name": "daily-backup-{{date}}",
+    "type": "Full",
+    "source": "production-db",
+    "size": "{{file_size}}",
+    "location": "{{file_path}}",
+    "status": "Completed",
+    "startedAt": "{{timestamp}}",
+    "completedAt": "{{timestamp}}",
+    "duration": "600"
+  }
+}

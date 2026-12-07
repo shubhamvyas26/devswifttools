@@ -1,0 +1,18 @@
+{
+  "id": "cron-job",
+  "name": "Cron Job",
+  "category": "Technology & IT",
+  "description": "Scheduled job",
+  "schema": {
+    "id": "{{uuid}}",
+    "name": "daily-cleanup",
+    "schedule": "0 2 * * *",
+    "command": "npm run cleanup",
+    "status": "Active",
+    "lastRun": "{{timestamp}}",
+    "nextRun": "{{timestamp}}",
+    "successCount": "{{review_count}}",
+    "failureCount": "2",
+    "averageDuration": "120"
+  }
+}

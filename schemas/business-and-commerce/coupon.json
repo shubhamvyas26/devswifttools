@@ -1,0 +1,20 @@
+{
+  "id": "coupon",
+  "name": "Coupon",
+  "category": "Business & Commerce",
+  "description": "Discount coupon",
+  "schema": {
+    "id": "{{uuid}}",
+    "code": "{{coupon_code}}",
+    "description": "20% off entire order",
+    "discountType": "Percentage",
+    "discountValue": "{{discount}}",
+    "minPurchase": "{{price}}",
+    "maxDiscount": "{{price}}",
+    "validFrom": "{{date}}",
+    "validUntil": "{{date}}",
+    "usageLimit": "100",
+    "usedCount": "45",
+    "status": "Active"
+  }
+}

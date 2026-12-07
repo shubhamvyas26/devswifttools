@@ -1,0 +1,24 @@
+{
+  "id": "subscription",
+  "name": "Subscription",
+  "category": "Business & Commerce",
+  "description": "Recurring subscription",
+  "schema": {
+    "id": "{{uuid}}",
+    "userId": "{{uuid}}",
+    "plan": "Premium",
+    "status": "Active",
+    "price": "{{price}}",
+    "currency": "{{currency}}",
+    "billingCycle": "Monthly",
+    "startDate": "{{date}}",
+    "nextBilling": "{{date}}",
+    "cancelAt": null,
+    "paymentMethod": "{{credit_card_type}}",
+    "cardLast4": "9010",
+    "features": [
+      "Feature 1",
+      "Feature 2"
+    ]
+  }
+}

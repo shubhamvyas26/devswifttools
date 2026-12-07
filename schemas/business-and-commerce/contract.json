@@ -1,0 +1,28 @@
+{
+  "id": "contract",
+  "name": "Contract",
+  "category": "Business & Commerce",
+  "description": "Business contract",
+  "schema": {
+    "id": "{{uuid}}",
+    "contractNumber": "CNT-{{year}}-{{uuid_v4}}",
+    "title": "Service Agreement",
+    "parties": [
+      {
+        "name": "{{company_name}}",
+        "role": "Client"
+      },
+      {
+        "name": "{{company_name}}",
+        "role": "Provider"
+      }
+    ],
+    "value": "{{amount}}",
+    "currency": "{{currency}}",
+    "startDate": "{{date}}",
+    "endDate": "{{date}}",
+    "status": "Active",
+    "signedAt": "{{timestamp}}",
+    "document": "{{file_name}}"
+  }
+}

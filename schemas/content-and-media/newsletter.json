@@ -1,0 +1,19 @@
+{
+  "id": "newsletter",
+  "name": "Newsletter",
+  "category": "Content & Media",
+  "description": "Email newsletter",
+  "schema": {
+    "id": "{{uuid}}",
+    "subject": "Weekly Tech Digest",
+    "preheader": "Your weekly dose of tech news",
+    "content": "Newsletter content...",
+    "recipientsCount": "{{review_count}}",
+    "sentAt": "{{timestamp}}",
+    "opens": "{{review_count}}",
+    "clicks": "{{review_count}}",
+    "openRate": "{{rating}}",
+    "clickRate": "{{rating}}",
+    "status": "Sent"
+  }
+}

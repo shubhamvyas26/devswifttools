@@ -1,0 +1,18 @@
+{
+  "id": "fuel-log",
+  "name": "Fuel Log",
+  "category": "Logistics & Transportation",
+  "description": "Vehicle fuel record",
+  "schema": {
+    "id": "{{uuid}}",
+    "vehicleId": "{{uuid}}",
+    "driverId": "{{uuid}}",
+    "date": "{{timestamp}}",
+    "location": "{{city}}",
+    "fuelType": "Gasoline",
+    "quantity": "{{quantity}}",
+    "cost": "{{price}}",
+    "currency": "{{currency}}",
+    "odometerReading": "{{review_count}}"
+  }
+}

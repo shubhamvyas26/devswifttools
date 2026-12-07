@@ -1,0 +1,27 @@
+{
+  "id": "quote",
+  "name": "Quote",
+  "category": "Business & Commerce",
+  "description": "Sales quote/estimate",
+  "schema": {
+    "id": "{{uuid}}",
+    "quoteNumber": "QT-{{year}}-{{uuid_v4}}",
+    "customerId": "{{uuid}}",
+    "customerName": "{{full_name}}",
+    "salesPerson": "{{full_name}}",
+    "items": [
+      {
+        "description": "{{product_name}}",
+        "quantity": "{{quantity}}",
+        "unitPrice": "{{price}}",
+        "total": "{{amount}}"
+      }
+    ],
+    "subtotal": "{{amount}}",
+    "tax": "{{price}}",
+    "total": "{{amount}}",
+    "validUntil": "{{date}}",
+    "status": "Sent",
+    "createdAt": "{{timestamp}}"
+  }
+}

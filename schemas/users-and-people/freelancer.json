@@ -1,0 +1,26 @@
+{
+  "id": "freelancer",
+  "name": "Freelancer",
+  "category": "Users & People",
+  "description": "Freelance professional profile",
+  "schema": {
+    "id": "{{uuid}}",
+    "username": "{{username}}",
+    "displayName": "{{display_name}}",
+    "firstName": "{{first_name}}",
+    "lastName": "{{last_name}}",
+    "email": "{{email}}",
+    "phone": "{{phone}}",
+    "jobTitle": "{{job_title}}",
+    "skills": [
+      "Web Development",
+      "UI/UX Design"
+    ],
+    "hourlyRate": "{{price}}",
+    "portfolio": "{{website}}",
+    "rating": "{{rating}}",
+    "completedProjects": "{{review_count}}",
+    "availability": "Full-time",
+    "joinedAt": "{{timestamp}}"
+  }
+}

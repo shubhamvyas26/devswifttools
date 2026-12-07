@@ -1,0 +1,15 @@
+{
+  "id": "product-simple",
+  "name": "Product (Simple)",
+  "category": "Business & Commerce",
+  "description": "Basic product information",
+  "schema": {
+    "id": "{{uuid}}",
+    "productId": "{{product_id}}",
+    "name": "{{product_name}}",
+    "category": "{{product_category}}",
+    "price": "{{price}}",
+    "inStock": true,
+    "rating": "{{rating}}"
+  }
+}

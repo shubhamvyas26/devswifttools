@@ -1,0 +1,16 @@
+{
+  "id": "attendance",
+  "name": "Attendance Record",
+  "category": "Education",
+  "description": "Class attendance",
+  "schema": {
+    "id": "{{uuid}}",
+    "studentId": "{{uuid}}",
+    "courseId": "{{uuid}}",
+    "date": "{{date}}",
+    "status": "Present",
+    "notes": "{{bio}}",
+    "markedBy": "{{full_name}}",
+    "markedAt": "{{timestamp}}"
+  }
+}

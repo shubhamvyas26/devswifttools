@@ -1,0 +1,22 @@
+{
+  "id": "warehouse",
+  "name": "Warehouse",
+  "category": "Logistics & Transportation",
+  "description": "Warehouse facility",
+  "schema": {
+    "id": "{{uuid}}",
+    "warehouseId": "WH-{{uuid_v4}}",
+    "name": "Distribution Center A",
+    "address": {
+      "street": "{{street_address}}",
+      "city": "{{city}}",
+      "state": "{{state}}",
+      "zipCode": "{{zipcode}}"
+    },
+    "capacity": "{{stock_quantity}}",
+    "currentStock": "{{stock_quantity}}",
+    "manager": "{{full_name}}",
+    "phone": "{{company_phone}}",
+    "status": "Operational"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "enrollment",
+  "name": "Course Enrollment",
+  "category": "Education",
+  "description": "Student course enrollment",
+  "schema": {
+    "id": "{{uuid}}",
+    "studentId": "{{uuid}}",
+    "courseId": "{{uuid}}",
+    "courseName": "Introduction to Programming",
+    "semester": "Fall 2024",
+    "status": "Active",
+    "enrolledAt": "{{timestamp}}",
+    "completionRate": "{{rating}}",
+    "grade": null
+  }
+}

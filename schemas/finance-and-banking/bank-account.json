@@ -1,0 +1,19 @@
+{
+  "id": "bank-account",
+  "name": "Bank Account",
+  "category": "Finance & Banking",
+  "description": "Banking account",
+  "schema": {
+    "id": "{{uuid}}",
+    "accountNumber": "{{account_number}}",
+    "accountType": "Checking",
+    "bankName": "{{bank_name}}",
+    "routingNumber": "{{routing_number}}",
+    "balance": "{{balance}}",
+    "currency": "{{currency}}",
+    "ownerId": "{{uuid}}",
+    "ownerName": "{{full_name}}",
+    "openedAt": "{{timestamp}}",
+    "status": "Active"
+  }
+}

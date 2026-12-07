@@ -1,0 +1,27 @@
+{
+  "id": "course",
+  "name": "Online Course",
+  "category": "Content & Media",
+  "description": "Educational course",
+  "schema": {
+    "id": "{{uuid}}",
+    "title": "Complete Web Development Bootcamp",
+    "slug": "web-dev-bootcamp",
+    "description": "{{product_description}}",
+    "instructorId": "{{uuid}}",
+    "instructorName": "{{full_name}}",
+    "category": "Web Development",
+    "level": "Beginner",
+    "duration": "40 hours",
+    "lessonsCount": "120",
+    "language": "English",
+    "price": "{{price}}",
+    "currency": "{{currency}}",
+    "enrolledCount": "{{review_count}}",
+    "rating": "{{rating}}",
+    "reviewsCount": "{{review_count}}",
+    "thumbnail": "{{url}}",
+    "createdAt": "{{timestamp}}",
+    "updatedAt": "{{timestamp}}"
+  }
+}

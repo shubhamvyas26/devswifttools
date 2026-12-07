@@ -1,0 +1,38 @@
+{
+  "id": "user-complete",
+  "name": "User (Complete)",
+  "category": "Users & People",
+  "description": "Comprehensive user profile with all details",
+  "schema": {
+    "id": "{{uuid}}",
+    "username": "{{username}}",
+    "email": "{{email}}",
+    "emailWork": "{{email_work}}",
+    "firstName": "{{first_name}}",
+    "lastName": "{{last_name}}",
+    "fullName": "{{full_name}}",
+    "displayName": "{{display_name}}",
+    "avatar": "{{avatar_url}}",
+    "bio": "{{bio}}",
+    "dateOfBirth": "{{date_of_birth}}",
+    "age": "{{age}}",
+    "gender": "{{gender}}",
+    "phone": "{{phone_mobile}}",
+    "address": {
+      "street": "{{street_address}}",
+      "city": "{{city}}",
+      "state": "{{state}}",
+      "zipCode": "{{zipcode}}",
+      "country": "{{country}}"
+    },
+    "social": {
+      "twitter": "{{twitter}}",
+      "linkedin": "{{linkedin}}",
+      "github": "{{github}}"
+    },
+    "createdAt": "{{timestamp}}",
+    "lastLogin": "{{timestamp}}",
+    "isActive": true,
+    "isVerified": true
+  }
+}

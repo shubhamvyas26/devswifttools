@@ -1,0 +1,38 @@
+{
+  "id": "order",
+  "name": "Order",
+  "category": "Business & Commerce",
+  "description": "E-commerce order record",
+  "schema": {
+    "id": "{{uuid}}",
+    "orderId": "{{order_id}}",
+    "customerId": "{{uuid}}",
+    "customerName": "{{full_name}}",
+    "customerEmail": "{{email}}",
+    "status": "{{order_status}}",
+    "items": [
+      {
+        "productId": "{{product_id}}",
+        "name": "{{product_name}}",
+        "quantity": "{{quantity}}",
+        "price": "{{price}}"
+      }
+    ],
+    "subtotal": "{{amount}}",
+    "tax": "{{price}}",
+    "shipping": "{{price}}",
+    "total": "{{amount}}",
+    "shippingAddress": {
+      "street": "{{street_address}}",
+      "city": "{{city}}",
+      "state": "{{state}}",
+      "zipCode": "{{zipcode}}",
+      "country": "{{country}}"
+    },
+    "shippingMethod": "{{shipping_method}}",
+    "trackingNumber": "{{tracking_number}}",
+    "paymentMethod": "Credit Card",
+    "createdAt": "{{timestamp}}",
+    "shippedAt": "{{timestamp}}"
+  }
+}

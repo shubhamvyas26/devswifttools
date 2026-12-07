@@ -1,0 +1,18 @@
+{
+  "id": "catalog",
+  "name": "Product Catalog",
+  "category": "Business & Commerce",
+  "description": "Product catalog/category",
+  "schema": {
+    "id": "{{uuid}}",
+    "name": "{{product_category}}",
+    "description": "{{product_description}}",
+    "parentCategory": null,
+    "image": "{{url}}",
+    "productsCount": "{{review_count}}",
+    "sortOrder": "1",
+    "isActive": true,
+    "createdAt": "{{timestamp}}",
+    "updatedAt": "{{timestamp}}"
+  }
+}

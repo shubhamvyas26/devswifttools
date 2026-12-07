@@ -1,0 +1,25 @@
+{
+  "id": "employee",
+  "name": "Employee",
+  "category": "Users & People",
+  "description": "Company employee information",
+  "schema": {
+    "id": "{{uuid}}",
+    "employeeId": "{{employee_id}}",
+    "badgeNumber": "{{badge_number}}",
+    "firstName": "{{first_name}}",
+    "lastName": "{{last_name}}",
+    "email": "{{email_work}}",
+    "phone": "{{phone_work}}",
+    "jobTitle": "{{job_title}}",
+    "department": "{{department}}",
+    "division": "{{division}}",
+    "team": "{{team_name}}",
+    "officeLocation": "{{office_location}}",
+    "workHours": "{{work_hours}}",
+    "salary": "{{salary}}",
+    "hireDate": "{{hire_date}}",
+    "manager": "{{full_name}}",
+    "status": "Active"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "webhook",
+  "name": "Webhook",
+  "category": "Technology & IT",
+  "description": "Webhook configuration",
+  "schema": {
+    "id": "{{uuid}}",
+    "url": "{{url}}",
+    "events": [
+      "user.created",
+      "order.completed"
+    ],
+    "secret": "{{secret_key}}",
+    "status": "Active",
+    "lastTriggered": "{{timestamp}}",
+    "successCount": "{{review_count}}",
+    "failureCount": "5",
+    "createdAt": "{{timestamp}}"
+  }
+}

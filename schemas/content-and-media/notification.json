@@ -1,0 +1,17 @@
+{
+  "id": "notification",
+  "name": "Notification",
+  "category": "Content & Media",
+  "description": "User notification",
+  "schema": {
+    "id": "{{uuid}}",
+    "userId": "{{uuid}}",
+    "type": "Info",
+    "title": "New feature available",
+    "message": "{{bio}}",
+    "actionUrl": "{{url}}",
+    "icon": "bell",
+    "isRead": false,
+    "createdAt": "{{timestamp}}"
+  }
+}

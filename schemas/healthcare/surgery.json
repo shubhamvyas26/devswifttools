@@ -1,0 +1,21 @@
+{
+  "id": "surgery",
+  "name": "Surgery Record",
+  "category": "Healthcare",
+  "description": "Surgical procedure record",
+  "schema": {
+    "id": "{{uuid}}",
+    "surgeryId": "SRG-{{year}}-{{uuid_v4}}",
+    "patientId": "{{uuid}}",
+    "patientName": "{{full_name}}",
+    "procedure": "Appendectomy",
+    "surgeonId": "{{uuid}}",
+    "surgeonName": "Dr. {{full_name}}",
+    "scheduledAt": "{{timestamp}}",
+    "duration": "120",
+    "anesthesiaType": "General",
+    "status": "Completed",
+    "complications": "None",
+    "notes": "{{bio}}"
+  }
+}

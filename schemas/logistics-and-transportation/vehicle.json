@@ -1,0 +1,21 @@
+{
+  "id": "vehicle",
+  "name": "Vehicle",
+  "category": "Logistics & Transportation",
+  "description": "Fleet vehicle",
+  "schema": {
+    "id": "{{uuid}}",
+    "vehicleId": "VEH-{{uuid_v4}}",
+    "make": "Toyota",
+    "model": "Camry",
+    "year": "{{year}}",
+    "vin": "{{barcode}}",
+    "licensePlate": "{{barcode}}",
+    "type": "Sedan",
+    "color": "Black",
+    "mileage": "{{review_count}}",
+    "status": "Active",
+    "assignedTo": "{{full_name}}",
+    "purchasedAt": "{{timestamp}}"
+  }
+}

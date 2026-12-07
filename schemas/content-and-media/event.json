@@ -1,0 +1,29 @@
+{
+  "id": "event",
+  "name": "Event",
+  "category": "Content & Media",
+  "description": "Event/webinar",
+  "schema": {
+    "id": "{{uuid}}",
+    "title": "Web Development Conference 2024",
+    "description": "{{product_description}}",
+    "type": "Conference",
+    "startDate": "{{timestamp}}",
+    "endDate": "{{timestamp}}",
+    "timezone": "{{timezone}}",
+    "location": {
+      "venue": "{{landmark}}",
+      "address": "{{street_address}}",
+      "city": "{{city}}",
+      "country": "{{country}}"
+    },
+    "organizerId": "{{uuid}}",
+    "organizerName": "{{company_name}}",
+    "capacity": "500",
+    "registeredCount": "{{review_count}}",
+    "price": "{{price}}",
+    "currency": "{{currency}}",
+    "status": "Upcoming",
+    "image": "{{url}}"
+  }
+}

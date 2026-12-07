@@ -1,0 +1,25 @@
+{
+  "id": "podcast",
+  "name": "Podcast Episode",
+  "category": "Content & Media",
+  "description": "Podcast episode",
+  "schema": {
+    "id": "{{uuid}}",
+    "title": "The Future of AI",
+    "description": "{{bio}}",
+    "episodeNumber": "42",
+    "season": "2",
+    "audioUrl": "{{url}}",
+    "duration": "3600",
+    "hosts": [
+      "{{full_name}}",
+      "{{full_name}}"
+    ],
+    "guests": [
+      "{{full_name}}"
+    ],
+    "publishedAt": "{{timestamp}}",
+    "plays": "{{review_count}}",
+    "likes": "{{review_count}}"
+  }
+}

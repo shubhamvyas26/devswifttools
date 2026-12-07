@@ -1,0 +1,22 @@
+{
+  "id": "api-key",
+  "name": "API Key",
+  "category": "Technology & IT",
+  "description": "API access key",
+  "schema": {
+    "id": "{{uuid}}",
+    "key": "{{api_key}}",
+    "name": "Production API",
+    "userId": "{{uuid}}",
+    "permissions": [
+      "read",
+      "write"
+    ],
+    "rateLimit": "1000",
+    "environment": "Production",
+    "status": "Active",
+    "lastUsed": "{{timestamp}}",
+    "expiresAt": "{{timestamp}}",
+    "createdAt": "{{timestamp}}"
+  }
+}

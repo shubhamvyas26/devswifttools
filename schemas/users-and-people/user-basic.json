@@ -1,0 +1,15 @@
+{
+  "id": "user-basic",
+  "name": "User (Basic)",
+  "category": "Users & People",
+  "description": "Basic user profile with essential fields",
+  "schema": {
+    "id": "{{uuid}}",
+    "username": "{{username}}",
+    "email": "{{email}}",
+    "firstName": "{{first_name}}",
+    "lastName": "{{last_name}}",
+    "createdAt": "{{timestamp}}",
+    "isActive": true
+  }
+}

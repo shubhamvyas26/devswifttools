@@ -1,0 +1,21 @@
+{
+  "id": "expense",
+  "name": "Expense",
+  "category": "Business & Commerce",
+  "description": "Business expense record",
+  "schema": {
+    "id": "{{uuid}}",
+    "expenseId": "EXP-{{year}}-{{uuid_v4}}",
+    "employeeId": "{{employee_id}}",
+    "employeeName": "{{full_name}}",
+    "category": "Travel",
+    "description": "{{product_description}}",
+    "amount": "{{amount}}",
+    "currency": "{{currency}}",
+    "date": "{{date}}",
+    "receiptUrl": "{{url}}",
+    "status": "Pending",
+    "submittedAt": "{{timestamp}}",
+    "approvedBy": null
+  }
+}

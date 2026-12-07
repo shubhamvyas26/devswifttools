@@ -1,0 +1,22 @@
+{
+  "id": "transaction",
+  "name": "Transaction",
+  "category": "Business & Commerce",
+  "description": "Financial transaction record",
+  "schema": {
+    "id": "{{uuid}}",
+    "transactionId": "{{transaction_id}}",
+    "userId": "{{uuid}}",
+    "type": "Purchase",
+    "amount": "{{amount}}",
+    "currency": "{{currency}}",
+    "status": "Completed",
+    "paymentMethod": "{{credit_card_type}}",
+    "cardLast4": "9010",
+    "description": "{{product_name}}",
+    "fee": "{{price}}",
+    "netAmount": "{{amount}}",
+    "createdAt": "{{timestamp}}",
+    "completedAt": "{{timestamp}}"
+  }
+}

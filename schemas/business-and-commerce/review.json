@@ -1,0 +1,18 @@
+{
+  "id": "review",
+  "name": "Product Review",
+  "category": "Business & Commerce",
+  "description": "Customer product review",
+  "schema": {
+    "id": "{{uuid}}",
+    "productId": "{{product_id}}",
+    "userId": "{{uuid}}",
+    "userName": "{{full_name}}",
+    "rating": "{{rating}}",
+    "title": "Great product!",
+    "comment": "{{bio}}",
+    "helpful": "{{review_count}}",
+    "verified": true,
+    "createdAt": "{{timestamp}}"
+  }
+}

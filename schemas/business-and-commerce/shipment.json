@@ -1,0 +1,29 @@
+{
+  "id": "shipment",
+  "name": "Shipment",
+  "category": "Business & Commerce",
+  "description": "Shipping/delivery record",
+  "schema": {
+    "id": "{{uuid}}",
+    "trackingNumber": "{{tracking_number}}",
+    "orderId": "{{order_id}}",
+    "carrier": "{{shipping_method}}",
+    "status": "In Transit",
+    "origin": {
+      "city": "{{city}}",
+      "state": "{{state}}",
+      "country": "{{country}}"
+    },
+    "destination": {
+      "street": "{{street_address}}",
+      "city": "{{city}}",
+      "state": "{{state}}",
+      "zipCode": "{{zipcode}}"
+    },
+    "estimatedDelivery": "{{date}}",
+    "shippedAt": "{{timestamp}}",
+    "deliveredAt": null,
+    "weight": "{{file_size}}",
+    "dimensions": "20x15x10 cm"
+  }
+}

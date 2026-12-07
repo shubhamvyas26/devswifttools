@@ -1,0 +1,21 @@
+{
+  "id": "server",
+  "name": "Server",
+  "category": "Technology & IT",
+  "description": "Server information",
+  "schema": {
+    "id": "{{uuid}}",
+    "hostname": "server-{{uuid_v4}}",
+    "ip": "{{ipv4}}",
+    "type": "Web Server",
+    "os": "{{os}}",
+    "cpu": "8 cores",
+    "memory": "32GB",
+    "storage": "500GB",
+    "status": "Running",
+    "uptime": "99.9%",
+    "location": "{{city}}",
+    "provider": "AWS",
+    "createdAt": "{{timestamp}}"
+  }
+}

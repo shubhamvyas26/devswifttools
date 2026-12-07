@@ -1,0 +1,18 @@
+{
+  "id": "api-log",
+  "name": "API Log",
+  "category": "Technology & IT",
+  "description": "API request log",
+  "schema": {
+    "id": "{{uuid}}",
+    "requestId": "{{uuid_v4}}",
+    "method": "{{http_method}}",
+    "endpoint": "/api/users",
+    "statusCode": "{{http_status}}",
+    "responseTime": "125",
+    "userId": "{{uuid}}",
+    "ip": "{{ip_address}}",
+    "userAgent": "{{user_agent}}",
+    "timestamp": "{{timestamp}}"
+  }
+}

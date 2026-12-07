@@ -1,0 +1,28 @@
+{
+  "id": "applicant",
+  "name": "Job Applicant",
+  "category": "Users & People",
+  "description": "Job application data",
+  "schema": {
+    "id": "{{uuid}}",
+    "applicationId": "APP-{{year}}-{{uuid_v4}}",
+    "firstName": "{{first_name}}",
+    "lastName": "{{last_name}}",
+    "email": "{{email}}",
+    "phone": "{{phone}}",
+    "position": "{{job_title}}",
+    "department": "{{department}}",
+    "resume": "{{file_name}}",
+    "coverLetter": "{{file_name}}",
+    "experience": "5 years",
+    "education": "Bachelor's Degree",
+    "skills": [
+      "JavaScript",
+      "React",
+      "Node.js"
+    ],
+    "appliedAt": "{{timestamp}}",
+    "status": "Under Review",
+    "source": "LinkedIn"
+  }
+}

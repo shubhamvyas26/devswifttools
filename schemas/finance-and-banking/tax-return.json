@@ -1,0 +1,20 @@
+{
+  "id": "tax-return",
+  "name": "Tax Return",
+  "category": "Finance & Banking",
+  "description": "Tax filing record",
+  "schema": {
+    "id": "{{uuid}}",
+    "taxYear": "{{year}}",
+    "taxpayerId": "{{tax_number}}",
+    "taxpayerName": "{{full_name}}",
+    "filingStatus": "Single",
+    "totalIncome": "{{amount}}",
+    "deductions": "{{amount}}",
+    "taxableIncome": "{{amount}}",
+    "taxOwed": "{{amount}}",
+    "refund": "{{price}}",
+    "filedAt": "{{timestamp}}",
+    "status": "Accepted"
+  }
+}

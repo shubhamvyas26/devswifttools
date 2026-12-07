@@ -1,0 +1,24 @@
+{
+  "id": "author",
+  "name": "Author",
+  "category": "Users & People",
+  "description": "Author profile for publishing platforms",
+  "schema": {
+    "id": "{{uuid}}",
+    "username": "{{username}}",
+    "displayName": "{{display_name}}",
+    "fullName": "{{full_name}}",
+    "email": "{{email}}",
+    "bio": "{{bio}}",
+    "avatar": "{{avatar_url}}",
+    "website": "{{website}}",
+    "social": {
+      "twitter": "{{twitter}}",
+      "linkedin": "{{linkedin}}"
+    },
+    "articlesCount": "{{review_count}}",
+    "followersCount": "{{review_count}}",
+    "joinedAt": "{{timestamp}}",
+    "verified": true
+  }
+}

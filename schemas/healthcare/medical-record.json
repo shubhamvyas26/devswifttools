@@ -1,0 +1,26 @@
+{
+  "id": "medical-record",
+  "name": "Medical Record",
+  "category": "Healthcare",
+  "description": "Patient medical history",
+  "schema": {
+    "id": "{{uuid}}",
+    "patientId": "{{uuid}}",
+    "visitDate": "{{timestamp}}",
+    "chiefComplaint": "Headache",
+    "symptoms": [
+      "headache",
+      "fever"
+    ],
+    "diagnosis": "Migraine",
+    "treatment": "Prescribed medication",
+    "vitalSigns": {
+      "bloodPressure": "120/80",
+      "heartRate": "72",
+      "temperature": "98.6",
+      "weight": "{{weight_kg}}"
+    },
+    "doctorId": "{{uuid}}",
+    "doctorName": "Dr. {{full_name}}"
+  }
+}

@@ -1,0 +1,15 @@
+name: Schema or token request
+description: Ask for a new sample schema or a new {{token}} in the mock data tools.
+labels: [schema]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What data do you need?
+      description: The kind of record and its fields, or the token and an example value.
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: What will you use it for?

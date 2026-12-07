@@ -1,0 +1,19 @@
+{
+  "id": "license",
+  "name": "Software License",
+  "category": "Technology & IT",
+  "description": "Software license key",
+  "schema": {
+    "id": "{{uuid}}",
+    "licenseKey": "{{api_key}}",
+    "product": "Enterprise Software",
+    "type": "Enterprise",
+    "seats": "100",
+    "usedSeats": "75",
+    "customerId": "{{uuid}}",
+    "customerName": "{{company_name}}",
+    "issuedAt": "{{timestamp}}",
+    "expiresAt": "{{timestamp}}",
+    "status": "Active"
+  }
+}

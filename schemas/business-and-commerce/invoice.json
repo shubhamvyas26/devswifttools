@@ -1,0 +1,36 @@
+{
+  "id": "invoice",
+  "name": "Invoice",
+  "category": "Business & Commerce",
+  "description": "Billing invoice",
+  "schema": {
+    "id": "{{uuid}}",
+    "invoiceNumber": "{{invoice_number}}",
+    "customerId": "{{uuid}}",
+    "customerName": "{{full_name}}",
+    "customerEmail": "{{email}}",
+    "billingAddress": {
+      "street": "{{street_address}}",
+      "city": "{{city}}",
+      "state": "{{state}}",
+      "zipCode": "{{zipcode}}"
+    },
+    "items": [
+      {
+        "description": "{{product_name}}",
+        "quantity": "{{quantity}}",
+        "unitPrice": "{{price}}",
+        "total": "{{amount}}"
+      }
+    ],
+    "subtotal": "{{amount}}",
+    "taxRate": "{{tax_rate}}",
+    "taxAmount": "{{price}}",
+    "total": "{{amount}}",
+    "currency": "{{currency}}",
+    "issueDate": "{{date}}",
+    "dueDate": "{{date}}",
+    "status": "Paid",
+    "paymentMethod": "Bank Transfer"
+  }
+}

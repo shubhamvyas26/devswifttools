@@ -1,0 +1,26 @@
+{
+  "id": "video",
+  "name": "Video",
+  "category": "Content & Media",
+  "description": "Video content",
+  "schema": {
+    "id": "{{uuid}}",
+    "title": "Introduction to TypeScript",
+    "description": "{{bio}}",
+    "url": "{{url}}",
+    "thumbnail": "{{url}}",
+    "duration": "600",
+    "uploaderId": "{{uuid}}",
+    "uploaderName": "{{full_name}}",
+    "category": "Education",
+    "tags": [
+      "typescript",
+      "programming"
+    ],
+    "views": "{{review_count}}",
+    "likes": "{{review_count}}",
+    "commentsCount": "{{review_count}}",
+    "uploadedAt": "{{timestamp}}",
+    "status": "Published"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "dividend",
+  "name": "Dividend",
+  "category": "Finance & Banking",
+  "description": "Dividend payment",
+  "schema": {
+    "id": "{{uuid}}",
+    "symbol": "AAPL",
+    "amount": "{{price}}",
+    "currency": "{{currency}}",
+    "exDate": "{{date}}",
+    "paymentDate": "{{date}}",
+    "type": "Cash",
+    "status": "Paid"
+  }
+}

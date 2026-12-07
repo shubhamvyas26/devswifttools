@@ -1,0 +1,28 @@
+{
+  "id": "vendor",
+  "name": "Vendor",
+  "category": "Users & People",
+  "description": "Supplier/vendor information",
+  "schema": {
+    "id": "{{uuid}}",
+    "vendorId": "VEN-{{uuid_v4}}",
+    "companyName": "{{company_name}}",
+    "contactPerson": "{{full_name}}",
+    "email": "{{company_email}}",
+    "phone": "{{company_phone}}",
+    "website": "{{company_website}}",
+    "address": {
+      "street": "{{street_address}}",
+      "city": "{{city}}",
+      "state": "{{state}}",
+      "zipCode": "{{zipcode}}",
+      "country": "{{country}}"
+    },
+    "taxNumber": "{{tax_number}}",
+    "bankAccount": "{{account_number}}",
+    "rating": "{{rating}}",
+    "since": "{{date}}",
+    "category": "Electronics",
+    "status": "Active"
+  }
+}

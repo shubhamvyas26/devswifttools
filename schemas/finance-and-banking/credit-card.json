@@ -1,0 +1,20 @@
+{
+  "id": "credit-card",
+  "name": "Credit Card",
+  "category": "Finance & Banking",
+  "description": "Credit card details",
+  "schema": {
+    "id": "{{uuid}}",
+    "cardNumber": "{{credit_card}}",
+    "cardType": "{{credit_card_type}}",
+    "cardHolder": "{{card_holder}}",
+    "expiryDate": "{{card_expiry}}",
+    "cvv": "{{cvv}}",
+    "creditLimit": "{{amount}}",
+    "availableCredit": "{{amount}}",
+    "balance": "{{balance}}",
+    "currency": "{{currency}}",
+    "issuedAt": "{{timestamp}}",
+    "status": "Active"
+  }
+}

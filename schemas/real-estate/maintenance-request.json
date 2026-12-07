@@ -1,0 +1,21 @@
+{
+  "id": "maintenance-request",
+  "name": "Maintenance Request",
+  "category": "Real Estate",
+  "description": "Property maintenance ticket",
+  "schema": {
+    "id": "{{uuid}}",
+    "requestId": "MAINT-{{year}}-{{uuid_v4}}",
+    "propertyId": "{{uuid}}",
+    "tenantId": "{{uuid}}",
+    "tenantName": "{{full_name}}",
+    "category": "Plumbing",
+    "priority": "High",
+    "title": "Leaking faucet",
+    "description": "{{bio}}",
+    "status": "Open",
+    "assignedTo": "{{full_name}}",
+    "createdAt": "{{timestamp}}",
+    "scheduledFor": "{{timestamp}}"
+  }
+}

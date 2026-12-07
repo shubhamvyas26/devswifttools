@@ -1,0 +1,21 @@
+{
+  "id": "appointment",
+  "name": "Medical Appointment",
+  "category": "Healthcare",
+  "description": "Patient appointment",
+  "schema": {
+    "id": "{{uuid}}",
+    "appointmentId": "APT-{{year}}-{{uuid_v4}}",
+    "patientId": "{{uuid}}",
+    "patientName": "{{full_name}}",
+    "doctorId": "{{uuid}}",
+    "doctorName": "Dr. {{full_name}}",
+    "specialty": "General Medicine",
+    "dateTime": "{{timestamp}}",
+    "duration": "30",
+    "type": "In-Person",
+    "status": "Scheduled",
+    "reason": "Annual checkup",
+    "notes": "{{bio}}"
+  }
+}

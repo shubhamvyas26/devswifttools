@@ -1,0 +1,17 @@
+{
+  "id": "assignment",
+  "name": "Assignment",
+  "category": "Education",
+  "description": "Course assignment",
+  "schema": {
+    "id": "{{uuid}}",
+    "courseId": "{{uuid}}",
+    "title": "Final Project",
+    "description": "{{product_description}}",
+    "dueDate": "{{timestamp}}",
+    "maxScore": "100",
+    "submissionsCount": "{{review_count}}",
+    "status": "Open",
+    "createdAt": "{{timestamp}}"
+  }
+}

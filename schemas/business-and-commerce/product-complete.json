@@ -1,0 +1,32 @@
+{
+  "id": "product-complete",
+  "name": "Product (Complete)",
+  "category": "Business & Commerce",
+  "description": "Detailed product with all attributes",
+  "schema": {
+    "id": "{{uuid}}",
+    "productId": "{{product_id}}",
+    "sku": "{{sku}}",
+    "name": "{{product_name}}",
+    "description": "{{product_description}}",
+    "category": "{{product_category}}",
+    "brand": "{{brand}}",
+    "price": "{{price}}",
+    "compareAtPrice": "{{price}}",
+    "cost": "{{price}}",
+    "currency": "{{currency}}",
+    "barcode": "{{barcode}}",
+    "stockQuantity": "{{stock_quantity}}",
+    "inStock": true,
+    "images": [
+      "{{url}}",
+      "{{url}}"
+    ],
+    "rating": "{{rating}}",
+    "reviewCount": "{{review_count}}",
+    "weight": "{{file_size}}",
+    "dimensions": "10x5x3 cm",
+    "createdAt": "{{timestamp}}",
+    "updatedAt": "{{timestamp}}"
+  }
+}

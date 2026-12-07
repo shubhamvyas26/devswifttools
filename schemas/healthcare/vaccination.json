@@ -1,0 +1,19 @@
+{
+  "id": "vaccination",
+  "name": "Vaccination Record",
+  "category": "Healthcare",
+  "description": "Immunization record",
+  "schema": {
+    "id": "{{uuid}}",
+    "patientId": "{{uuid}}",
+    "patientName": "{{full_name}}",
+    "vaccine": "COVID-19",
+    "manufacturer": "Pfizer",
+    "dose": "1st dose",
+    "lotNumber": "{{barcode}}",
+    "administeredAt": "{{timestamp}}",
+    "administeredBy": "Dr. {{full_name}}",
+    "location": "{{city}}",
+    "nextDoseDate": "{{date}}"
+  }
+}

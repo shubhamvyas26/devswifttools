@@ -1,0 +1,29 @@
+{
+  "id": "blog-post",
+  "name": "Blog Post",
+  "category": "Content & Media",
+  "description": "Blog article/post",
+  "schema": {
+    "id": "{{uuid}}",
+    "title": "Getting Started with Web Development",
+    "slug": "getting-started-web-dev",
+    "excerpt": "{{bio}}",
+    "content": "Full article content here...",
+    "authorId": "{{uuid}}",
+    "authorName": "{{full_name}}",
+    "category": "Technology",
+    "tags": [
+      "webdev",
+      "tutorial",
+      "beginners"
+    ],
+    "featuredImage": "{{url}}",
+    "views": "{{review_count}}",
+    "likes": "{{review_count}}",
+    "commentsCount": "{{review_count}}",
+    "status": "Published",
+    "publishedAt": "{{timestamp}}",
+    "createdAt": "{{timestamp}}",
+    "updatedAt": "{{timestamp}}"
+  }
+}

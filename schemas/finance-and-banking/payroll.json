@@ -1,0 +1,22 @@
+{
+  "id": "payroll",
+  "name": "Payroll",
+  "category": "Finance & Banking",
+  "description": "Employee payroll",
+  "schema": {
+    "id": "{{uuid}}",
+    "employeeId": "{{employee_id}}",
+    "employeeName": "{{full_name}}",
+    "period": "January 2024",
+    "grossPay": "{{amount}}",
+    "deductions": {
+      "tax": "{{price}}",
+      "insurance": "{{price}}",
+      "retirement": "{{price}}"
+    },
+    "netPay": "{{amount}}",
+    "currency": "{{currency}}",
+    "payDate": "{{date}}",
+    "status": "Paid"
+  }
+}

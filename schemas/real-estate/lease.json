@@ -1,0 +1,23 @@
+{
+  "id": "lease",
+  "name": "Lease Agreement",
+  "category": "Real Estate",
+  "description": "Property lease contract",
+  "schema": {
+    "id": "{{uuid}}",
+    "leaseId": "LEASE-{{year}}-{{uuid_v4}}",
+    "propertyId": "{{uuid}}",
+    "tenantId": "{{uuid}}",
+    "tenantName": "{{full_name}}",
+    "landlordId": "{{uuid}}",
+    "landlordName": "{{full_name}}",
+    "monthlyRent": "{{amount}}",
+    "securityDeposit": "{{amount}}",
+    "currency": "{{currency}}",
+    "startDate": "{{date}}",
+    "endDate": "{{date}}",
+    "term": "12 months",
+    "status": "Active",
+    "signedAt": "{{timestamp}}"
+  }
+}

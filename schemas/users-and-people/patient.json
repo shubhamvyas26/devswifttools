@@ -1,0 +1,32 @@
+{
+  "id": "patient",
+  "name": "Patient",
+  "category": "Users & People",
+  "description": "Healthcare patient record",
+  "schema": {
+    "id": "{{uuid}}",
+    "patientId": "PAT-{{year}}-{{uuid_v4}}",
+    "firstName": "{{first_name}}",
+    "lastName": "{{last_name}}",
+    "dateOfBirth": "{{date_of_birth}}",
+    "age": "{{age}}",
+    "gender": "{{gender}}",
+    "bloodType": "{{blood_type}}",
+    "phone": "{{phone}}",
+    "email": "{{email}}",
+    "address": {
+      "street": "{{street_address}}",
+      "city": "{{city}}",
+      "state": "{{state}}",
+      "zipCode": "{{zipcode}}"
+    },
+    "emergencyContact": {
+      "name": "{{full_name}}",
+      "relation": "Spouse",
+      "phone": "{{phone}}"
+    },
+    "insuranceProvider": "Blue Cross",
+    "insuranceNumber": "{{account_number}}",
+    "lastVisit": "{{timestamp}}"
+  }
+}

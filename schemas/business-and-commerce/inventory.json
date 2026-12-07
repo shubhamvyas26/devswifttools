@@ -1,0 +1,21 @@
+{
+  "id": "inventory",
+  "name": "Inventory Item",
+  "category": "Business & Commerce",
+  "description": "Warehouse inventory record",
+  "schema": {
+    "id": "{{uuid}}",
+    "sku": "{{sku}}",
+    "productName": "{{product_name}}",
+    "category": "{{product_category}}",
+    "warehouse": "Warehouse A",
+    "location": "Aisle 5, Shelf 3",
+    "quantity": "{{stock_quantity}}",
+    "reorderLevel": "20",
+    "reorderQuantity": "100",
+    "unitCost": "{{price}}",
+    "totalValue": "{{amount}}",
+    "lastRestocked": "{{timestamp}}",
+    "expiryDate": "{{date}}"
+  }
+}

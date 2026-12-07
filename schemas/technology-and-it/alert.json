@@ -1,0 +1,20 @@
+{
+  "id": "alert",
+  "name": "System Alert",
+  "category": "Technology & IT",
+  "description": "Monitoring alert",
+  "schema": {
+    "id": "{{uuid}}",
+    "alertId": "ALT-{{uuid_v4}}",
+    "severity": "Critical",
+    "title": "High CPU usage detected",
+    "description": "CPU usage exceeded 90%",
+    "source": "server-{{uuid_v4}}",
+    "metric": "cpu_usage",
+    "threshold": "90",
+    "currentValue": "95",
+    "status": "Triggered",
+    "acknowledgedBy": null,
+    "triggeredAt": "{{timestamp}}"
+  }
+}

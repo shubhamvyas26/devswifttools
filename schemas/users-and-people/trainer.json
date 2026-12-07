@@ -1,0 +1,29 @@
+{
+  "id": "trainer",
+  "name": "Trainer/Coach",
+  "category": "Users & People",
+  "description": "Fitness trainer or coach profile",
+  "schema": {
+    "id": "{{uuid}}",
+    "trainerId": "TRN-{{uuid_v4}}",
+    "firstName": "{{first_name}}",
+    "lastName": "{{last_name}}",
+    "email": "{{email}}",
+    "phone": "{{phone}}",
+    "specialty": "Personal Training",
+    "certifications": [
+      "CPT",
+      "Nutrition"
+    ],
+    "experience": "8 years",
+    "rating": "{{rating}}",
+    "hourlyRate": "{{price}}",
+    "availability": [
+      "Mon",
+      "Wed",
+      "Fri"
+    ],
+    "avatar": "{{avatar_url}}",
+    "bio": "{{bio}}"
+  }
+}

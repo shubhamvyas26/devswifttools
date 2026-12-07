@@ -1,0 +1,19 @@
+{
+  "id": "playlist",
+  "name": "Playlist",
+  "category": "Content & Media",
+  "description": "Media playlist",
+  "schema": {
+    "id": "{{uuid}}",
+    "name": "Coding Music",
+    "description": "{{bio}}",
+    "ownerId": "{{uuid}}",
+    "ownerName": "{{full_name}}",
+    "itemsCount": "{{review_count}}",
+    "thumbnail": "{{url}}",
+    "isPublic": true,
+    "followers": "{{review_count}}",
+    "createdAt": "{{timestamp}}",
+    "updatedAt": "{{timestamp}}"
+  }
+}

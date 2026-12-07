@@ -1,0 +1,22 @@
+{
+  "id": "deal",
+  "name": "Deal",
+  "category": "Business & Commerce",
+  "description": "Sales pipeline deal",
+  "schema": {
+    "id": "{{uuid}}",
+    "dealId": "DEAL-{{uuid_v4}}",
+    "name": "{{company_name}} - {{product_name}}",
+    "value": "{{amount}}",
+    "currency": "{{currency}}",
+    "stage": "Proposal",
+    "probability": "{{rating}}",
+    "expectedCloseDate": "{{date}}",
+    "customerId": "{{uuid}}",
+    "customerName": "{{company_name}}",
+    "owner": "{{full_name}}",
+    "source": "Referral",
+    "createdAt": "{{timestamp}}",
+    "updatedAt": "{{timestamp}}"
+  }
+}

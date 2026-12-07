@@ -1,0 +1,20 @@
+{
+  "id": "freight",
+  "name": "Freight",
+  "category": "Logistics & Transportation",
+  "description": "Freight shipment",
+  "schema": {
+    "id": "{{uuid}}",
+    "freightId": "FRT-{{uuid_v4}}",
+    "trackingNumber": "{{tracking_number}}",
+    "origin": "{{city}}",
+    "destination": "{{city}}",
+    "weight": "{{file_size}}",
+    "dimensions": "100x80x60 cm",
+    "carrier": "{{shipping_method}}",
+    "status": "In Transit",
+    "estimatedDelivery": "{{timestamp}}",
+    "cost": "{{amount}}",
+    "currency": "{{currency}}"
+  }
+}

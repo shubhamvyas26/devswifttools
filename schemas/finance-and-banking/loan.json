@@ -1,0 +1,22 @@
+{
+  "id": "loan",
+  "name": "Loan",
+  "category": "Finance & Banking",
+  "description": "Loan account",
+  "schema": {
+    "id": "{{uuid}}",
+    "loanNumber": "LN-{{year}}-{{uuid_v4}}",
+    "type": "Personal Loan",
+    "amount": "{{amount}}",
+    "interestRate": "{{interest_rate}}",
+    "term": "60 months",
+    "monthlyPayment": "{{price}}",
+    "balance": "{{balance}}",
+    "currency": "{{currency}}",
+    "borrowerId": "{{uuid}}",
+    "borrowerName": "{{full_name}}",
+    "startDate": "{{date}}",
+    "endDate": "{{date}}",
+    "status": "Active"
+  }
+}

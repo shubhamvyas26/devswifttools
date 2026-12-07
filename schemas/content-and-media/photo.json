@@ -1,0 +1,27 @@
+{
+  "id": "photo",
+  "name": "Photo",
+  "category": "Content & Media",
+  "description": "Photo/image",
+  "schema": {
+    "id": "{{uuid}}",
+    "title": "Sunset at the beach",
+    "description": "{{bio}}",
+    "url": "{{url}}",
+    "thumbnailUrl": "{{url}}",
+    "width": "{{screen_resolution}}",
+    "height": "1080",
+    "size": "{{file_size}}",
+    "format": "JPEG",
+    "uploaderId": "{{uuid}}",
+    "uploaderName": "{{full_name}}",
+    "location": "{{city}}",
+    "tags": [
+      "sunset",
+      "beach",
+      "nature"
+    ],
+    "likes": "{{review_count}}",
+    "uploadedAt": "{{timestamp}}"
+  }
+}

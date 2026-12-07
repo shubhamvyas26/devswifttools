@@ -1,0 +1,26 @@
+{
+  "id": "lab-result",
+  "name": "Lab Result",
+  "category": "Healthcare",
+  "description": "Laboratory test result",
+  "schema": {
+    "id": "{{uuid}}",
+    "labId": "LAB-{{year}}-{{uuid_v4}}",
+    "patientId": "{{uuid}}",
+    "patientName": "{{full_name}}",
+    "testType": "Blood Test",
+    "testDate": "{{timestamp}}",
+    "results": [
+      {
+        "parameter": "Hemoglobin",
+        "value": "14.5",
+        "unit": "g/dL",
+        "normalRange": "12-16",
+        "status": "Normal"
+      }
+    ],
+    "orderedBy": "Dr. {{full_name}}",
+    "status": "Completed",
+    "reportUrl": "{{url}}"
+  }
+}

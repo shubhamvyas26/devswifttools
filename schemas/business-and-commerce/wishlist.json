@@ -1,0 +1,22 @@
+{
+  "id": "wishlist",
+  "name": "Wishlist",
+  "category": "Business & Commerce",
+  "description": "User wishlist",
+  "schema": {
+    "id": "{{uuid}}",
+    "userId": "{{uuid}}",
+    "name": "My Wishlist",
+    "items": [
+      {
+        "productId": "{{product_id}}",
+        "productName": "{{product_name}}",
+        "price": "{{price}}",
+        "addedAt": "{{timestamp}}"
+      }
+    ],
+    "isPublic": false,
+    "createdAt": "{{timestamp}}",
+    "updatedAt": "{{timestamp}}"
+  }
+}

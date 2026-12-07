@@ -1,0 +1,17 @@
+{
+  "id": "allergy",
+  "name": "Allergy Record",
+  "category": "Healthcare",
+  "description": "Patient allergy information",
+  "schema": {
+    "id": "{{uuid}}",
+    "patientId": "{{uuid}}",
+    "allergen": "Penicillin",
+    "type": "Drug",
+    "severity": "Moderate",
+    "reaction": "Rash",
+    "diagnosedDate": "{{date}}",
+    "diagnosedBy": "Dr. {{full_name}}",
+    "notes": "{{bio}}"
+  }
+}

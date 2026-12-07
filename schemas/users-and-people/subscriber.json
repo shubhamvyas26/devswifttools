@@ -1,0 +1,23 @@
+{
+  "id": "subscriber",
+  "name": "Subscriber",
+  "category": "Users & People",
+  "description": "Newsletter/subscription data",
+  "schema": {
+    "id": "{{uuid}}",
+    "email": "{{email}}",
+    "firstName": "{{first_name}}",
+    "lastName": "{{last_name}}",
+    "subscribedAt": "{{timestamp}}",
+    "source": "Website",
+    "interests": [
+      "Technology",
+      "Business"
+    ],
+    "frequency": "Weekly",
+    "status": "Active",
+    "lastEmailSent": "{{timestamp}}",
+    "openRate": "{{rating}}",
+    "clickRate": "{{rating}}"
+  }
+}

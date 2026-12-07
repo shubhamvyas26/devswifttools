@@ -1,0 +1,26 @@
+{
+  "id": "cart",
+  "name": "Shopping Cart",
+  "category": "Business & Commerce",
+  "description": "User shopping cart",
+  "schema": {
+    "id": "{{uuid}}",
+    "userId": "{{uuid}}",
+    "items": [
+      {
+        "productId": "{{product_id}}",
+        "name": "{{product_name}}",
+        "price": "{{price}}",
+        "quantity": "{{quantity}}",
+        "image": "{{url}}"
+      }
+    ],
+    "subtotal": "{{amount}}",
+    "tax": "{{price}}",
+    "total": "{{amount}}",
+    "couponCode": "{{coupon_code}}",
+    "discount": "{{discount}}",
+    "createdAt": "{{timestamp}}",
+    "updatedAt": "{{timestamp}}"
+  }
+}

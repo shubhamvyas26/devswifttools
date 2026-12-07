@@ -1,0 +1,21 @@
+{
+  "id": "ticket",
+  "name": "Event Ticket",
+  "category": "Content & Media",
+  "description": "Event ticket/registration",
+  "schema": {
+    "id": "{{uuid}}",
+    "ticketNumber": "TKT-{{uuid_v4}}",
+    "eventId": "{{uuid}}",
+    "eventName": "Web Development Conference 2024",
+    "userId": "{{uuid}}",
+    "userName": "{{full_name}}",
+    "email": "{{email}}",
+    "ticketType": "VIP",
+    "price": "{{price}}",
+    "currency": "{{currency}}",
+    "qrCode": "{{barcode}}",
+    "purchasedAt": "{{timestamp}}",
+    "status": "Valid"
+  }
+}

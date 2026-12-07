@@ -1,0 +1,23 @@
+name: Bug report
+description: Something on devswifttools.com is broken or wrong.
+labels: [bug]
+body:
+  - type: input
+    id: page
+    attributes:
+      label: Page
+      description: The address of the page, e.g. https://devswifttools.com/tools/diffchecker
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected, and what you saw instead. Leave out real passwords, tokens and personal data.
+    validations:
+      required: true
+  - type: input
+    id: browser
+    attributes:
+      label: Browser and device
+      placeholder: Chrome 131 on macOS

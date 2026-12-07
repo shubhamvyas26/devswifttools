@@ -1,0 +1,20 @@
+{
+  "id": "payment",
+  "name": "Payment",
+  "category": "Business & Commerce",
+  "description": "Payment record",
+  "schema": {
+    "id": "{{uuid}}",
+    "paymentId": "PAY-{{uuid_v4}}",
+    "orderId": "{{order_id}}",
+    "invoiceId": "{{invoice_number}}",
+    "amount": "{{amount}}",
+    "currency": "{{currency}}",
+    "method": "{{credit_card_type}}",
+    "cardLast4": "9010",
+    "status": "Success",
+    "gateway": "Stripe",
+    "gatewayTransactionId": "{{transaction_id}}",
+    "paidAt": "{{timestamp}}"
+  }
+}

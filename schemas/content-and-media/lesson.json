@@ -1,0 +1,22 @@
+{
+  "id": "lesson",
+  "name": "Course Lesson",
+  "category": "Content & Media",
+  "description": "Course lesson/module",
+  "schema": {
+    "id": "{{uuid}}",
+    "courseId": "{{uuid}}",
+    "title": "HTML Basics",
+    "description": "{{bio}}",
+    "lessonNumber": "1",
+    "section": "Introduction",
+    "type": "Video",
+    "duration": "900",
+    "videoUrl": "{{url}}",
+    "resources": [
+      "{{file_name}}"
+    ],
+    "isPreview": true,
+    "completedBy": "{{review_count}}"
+  }
+}

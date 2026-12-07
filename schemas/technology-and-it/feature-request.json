@@ -1,0 +1,19 @@
+{
+  "id": "feature-request",
+  "name": "Feature Request",
+  "category": "Technology & IT",
+  "description": "Product feature request",
+  "schema": {
+    "id": "{{uuid}}",
+    "requestId": "FR-{{year}}-{{uuid_v4}}",
+    "title": "Dark mode support",
+    "description": "{{product_description}}",
+    "category": "UI/UX",
+    "priority": "Medium",
+    "status": "Under Review",
+    "votes": "{{review_count}}",
+    "requestedBy": "{{full_name}}",
+    "createdAt": "{{timestamp}}",
+    "updatedAt": "{{timestamp}}"
+  }
+}

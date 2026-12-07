@@ -1,0 +1,26 @@
+{
+  "id": "ebook",
+  "name": "E-Book",
+  "category": "Content & Media",
+  "description": "Digital book",
+  "schema": {
+    "id": "{{uuid}}",
+    "isbn": "{{isbn}}",
+    "title": "Mastering JavaScript",
+    "author": "{{full_name}}",
+    "description": "{{product_description}}",
+    "category": "Programming",
+    "publisher": "{{company_name}}",
+    "publishedDate": "{{date}}",
+    "pages": "350",
+    "language": "English",
+    "price": "{{price}}",
+    "currency": "{{currency}}",
+    "coverImage": "{{url}}",
+    "fileUrl": "{{url}}",
+    "fileSize": "{{file_size}}",
+    "format": "PDF",
+    "rating": "{{rating}}",
+    "reviewsCount": "{{review_count}}"
+  }
+}

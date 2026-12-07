@@ -1,0 +1,20 @@
+{
+  "id": "database",
+  "name": "Database",
+  "category": "Technology & IT",
+  "description": "Database instance",
+  "schema": {
+    "id": "{{uuid}}",
+    "name": "production-db",
+    "type": "PostgreSQL",
+    "version": "15.2",
+    "host": "{{ipv4}}",
+    "port": "{{port}}",
+    "size": "{{file_size}}",
+    "tablesCount": "{{review_count}}",
+    "status": "Active",
+    "backupEnabled": true,
+    "lastBackup": "{{timestamp}}",
+    "createdAt": "{{timestamp}}"
+  }
+}

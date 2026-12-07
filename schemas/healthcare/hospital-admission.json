@@ -1,0 +1,20 @@
+{
+  "id": "hospital-admission",
+  "name": "Hospital Admission",
+  "category": "Healthcare",
+  "description": "Patient hospital admission",
+  "schema": {
+    "id": "{{uuid}}",
+    "admissionId": "ADM-{{year}}-{{uuid_v4}}",
+    "patientId": "{{uuid}}",
+    "patientName": "{{full_name}}",
+    "admittedAt": "{{timestamp}}",
+    "dischargedAt": null,
+    "ward": "ICU",
+    "room": "{{apartment}}",
+    "admittingDoctor": "Dr. {{full_name}}",
+    "reason": "Emergency",
+    "diagnosis": "Acute condition",
+    "status": "Admitted"
+  }
+}

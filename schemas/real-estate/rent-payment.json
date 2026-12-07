@@ -1,0 +1,20 @@
+{
+  "id": "rent-payment",
+  "name": "Rent Payment",
+  "category": "Real Estate",
+  "description": "Monthly rent payment",
+  "schema": {
+    "id": "{{uuid}}",
+    "paymentId": "RENT-{{year}}-{{uuid_v4}}",
+    "leaseId": "{{uuid}}",
+    "tenantId": "{{uuid}}",
+    "tenantName": "{{full_name}}",
+    "amount": "{{amount}}",
+    "currency": "{{currency}}",
+    "period": "January 2024",
+    "dueDate": "{{date}}",
+    "paidDate": "{{date}}",
+    "paymentMethod": "{{credit_card_type}}",
+    "status": "Paid"
+  }
+}

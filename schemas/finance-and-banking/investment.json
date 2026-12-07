@@ -1,0 +1,20 @@
+{
+  "id": "investment",
+  "name": "Investment",
+  "category": "Finance & Banking",
+  "description": "Investment portfolio item",
+  "schema": {
+    "id": "{{uuid}}",
+    "symbol": "AAPL",
+    "name": "Apple Inc.",
+    "type": "Stock",
+    "quantity": "{{quantity}}",
+    "purchasePrice": "{{price}}",
+    "currentPrice": "{{price}}",
+    "totalValue": "{{amount}}",
+    "gain": "{{price}}",
+    "gainPercent": "{{rating}}",
+    "purchaseDate": "{{date}}",
+    "currency": "{{currency}}"
+  }
+}

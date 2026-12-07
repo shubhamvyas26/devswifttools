@@ -1,0 +1,23 @@
+{
+  "id": "budget",
+  "name": "Budget",
+  "category": "Finance & Banking",
+  "description": "Financial budget",
+  "schema": {
+    "id": "{{uuid}}",
+    "name": "Monthly Budget",
+    "period": "January 2024",
+    "categories": [
+      {
+        "name": "Housing",
+        "budgeted": "{{amount}}",
+        "spent": "{{amount}}",
+        "remaining": "{{price}}"
+      }
+    ],
+    "totalBudget": "{{amount}}",
+    "totalSpent": "{{amount}}",
+    "currency": "{{currency}}",
+    "createdAt": "{{timestamp}}"
+  }
+}

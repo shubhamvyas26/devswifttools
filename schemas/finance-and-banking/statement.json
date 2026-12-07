@@ -1,0 +1,18 @@
+{
+  "id": "statement",
+  "name": "Bank Statement",
+  "category": "Finance & Banking",
+  "description": "Account statement",
+  "schema": {
+    "id": "{{uuid}}",
+    "accountNumber": "{{account_number}}",
+    "statementDate": "{{date}}",
+    "period": "January 2024",
+    "openingBalance": "{{balance}}",
+    "closingBalance": "{{balance}}",
+    "totalDeposits": "{{amount}}",
+    "totalWithdrawals": "{{amount}}",
+    "currency": "{{currency}}",
+    "pdfUrl": "{{url}}"
+  }
+}

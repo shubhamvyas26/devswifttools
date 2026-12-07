@@ -1,0 +1,18 @@
+{
+  "id": "comment",
+  "name": "Comment",
+  "category": "Content & Media",
+  "description": "User comment",
+  "schema": {
+    "id": "{{uuid}}",
+    "postId": "{{uuid}}",
+    "userId": "{{uuid}}",
+    "userName": "{{full_name}}",
+    "userAvatar": "{{avatar_url}}",
+    "content": "{{bio}}",
+    "likes": "{{review_count}}",
+    "replies": [],
+    "createdAt": "{{timestamp}}",
+    "updatedAt": "{{timestamp}}"
+  }
+}

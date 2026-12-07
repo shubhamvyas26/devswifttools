@@ -1,0 +1,18 @@
+{
+  "id": "certificate",
+  "name": "Certificate",
+  "category": "Education",
+  "description": "Completion certificate",
+  "schema": {
+    "id": "{{uuid}}",
+    "certificateId": "CERT-{{year}}-{{uuid_v4}}",
+    "studentId": "{{uuid}}",
+    "studentName": "{{full_name}}",
+    "courseId": "{{uuid}}",
+    "courseName": "Web Development Fundamentals",
+    "issuedAt": "{{timestamp}}",
+    "expiresAt": null,
+    "credentialUrl": "{{url}}",
+    "grade": "A"
+  }
+}

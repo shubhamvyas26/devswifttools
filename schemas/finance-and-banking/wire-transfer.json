@@ -1,0 +1,28 @@
+{
+  "id": "wire-transfer",
+  "name": "Wire Transfer",
+  "category": "Finance & Banking",
+  "description": "Bank wire transfer",
+  "schema": {
+    "id": "{{uuid}}",
+    "referenceNumber": "{{transaction_id}}",
+    "from": {
+      "accountNumber": "{{account_number}}",
+      "bankName": "{{bank_name}}",
+      "accountHolder": "{{full_name}}"
+    },
+    "to": {
+      "accountNumber": "{{account_number}}",
+      "bankName": "{{bank_name}}",
+      "accountHolder": "{{full_name}}",
+      "swiftCode": "{{swift_code}}"
+    },
+    "amount": "{{amount}}",
+    "currency": "{{currency}}",
+    "fee": "{{price}}",
+    "purpose": "Payment",
+    "initiatedAt": "{{timestamp}}",
+    "completedAt": "{{timestamp}}",
+    "status": "Completed"
+  }
+}

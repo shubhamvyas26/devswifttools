@@ -1,0 +1,23 @@
+{
+  "id": "session",
+  "name": "User Session",
+  "category": "Technology & IT",
+  "description": "User session data",
+  "schema": {
+    "id": "{{uuid}}",
+    "sessionId": "{{session_id}}",
+    "userId": "{{uuid}}",
+    "ip": "{{ip_address}}",
+    "userAgent": "{{user_agent}}",
+    "browser": "{{browser}}",
+    "os": "{{os}}",
+    "device": "{{device_type}}",
+    "location": {
+      "city": "{{city}}",
+      "country": "{{country}}"
+    },
+    "createdAt": "{{timestamp}}",
+    "lastActivity": "{{timestamp}}",
+    "expiresAt": "{{timestamp}}"
+  }
+}

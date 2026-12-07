@@ -1,0 +1,28 @@
+{
+  "id": "customer",
+  "name": "Customer",
+  "category": "Users & People",
+  "description": "Customer profile for CRM systems",
+  "schema": {
+    "id": "{{uuid}}",
+    "customerId": "CUST-{{uuid_v4}}",
+    "firstName": "{{first_name}}",
+    "lastName": "{{last_name}}",
+    "email": "{{email}}",
+    "phone": "{{phone}}",
+    "company": "{{company_name}}",
+    "address": {
+      "street": "{{street_address}}",
+      "city": "{{city}}",
+      "state": "{{state}}",
+      "zipCode": "{{zipcode}}",
+      "country": "{{country}}"
+    },
+    "registeredAt": "{{timestamp}}",
+    "lastPurchase": "{{timestamp}}",
+    "totalSpent": "{{amount}}",
+    "lifetimeValue": "{{amount}}",
+    "segment": "Premium",
+    "status": "Active"
+  }
+}

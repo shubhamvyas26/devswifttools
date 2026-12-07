@@ -1,0 +1,23 @@
+{
+  "id": "lead",
+  "name": "Sales Lead",
+  "category": "Business & Commerce",
+  "description": "Sales lead/prospect",
+  "schema": {
+    "id": "{{uuid}}",
+    "leadId": "LEAD-{{uuid_v4}}",
+    "firstName": "{{first_name}}",
+    "lastName": "{{last_name}}",
+    "email": "{{email}}",
+    "phone": "{{phone}}",
+    "company": "{{company_name}}",
+    "jobTitle": "{{job_title}}",
+    "source": "Website",
+    "status": "New",
+    "score": "{{rating}}",
+    "assignedTo": "{{full_name}}",
+    "notes": "{{bio}}",
+    "createdAt": "{{timestamp}}",
+    "lastContactedAt": "{{timestamp}}"
+  }
+}

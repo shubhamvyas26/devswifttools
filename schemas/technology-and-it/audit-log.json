@@ -1,0 +1,20 @@
+{
+  "id": "audit-log",
+  "name": "Audit Log",
+  "category": "Technology & IT",
+  "description": "System audit trail",
+  "schema": {
+    "id": "{{uuid}}",
+    "userId": "{{uuid}}",
+    "userName": "{{full_name}}",
+    "action": "user.updated",
+    "resource": "User",
+    "resourceId": "{{uuid}}",
+    "changes": {
+      "email": "{{email}}"
+    },
+    "ip": "{{ip_address}}",
+    "userAgent": "{{user_agent}}",
+    "timestamp": "{{timestamp}}"
+  }
+}

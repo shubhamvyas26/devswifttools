@@ -1,0 +1,21 @@
+{
+  "id": "insurance-claim",
+  "name": "Insurance Claim",
+  "category": "Healthcare",
+  "description": "Medical insurance claim",
+  "schema": {
+    "id": "{{uuid}}",
+    "claimNumber": "CLM-{{year}}-{{uuid_v4}}",
+    "patientId": "{{uuid}}",
+    "patientName": "{{full_name}}",
+    "provider": "Dr. {{full_name}}",
+    "serviceDate": "{{date}}",
+    "diagnosis": "Annual checkup",
+    "totalCharge": "{{amount}}",
+    "insurancePaid": "{{amount}}",
+    "patientResponsibility": "{{price}}",
+    "status": "Approved",
+    "submittedAt": "{{timestamp}}",
+    "processedAt": "{{timestamp}}"
+  }
+}

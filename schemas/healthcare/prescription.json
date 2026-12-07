@@ -1,0 +1,25 @@
+{
+  "id": "prescription",
+  "name": "Prescription",
+  "category": "Healthcare",
+  "description": "Medical prescription",
+  "schema": {
+    "id": "{{uuid}}",
+    "prescriptionId": "RX-{{year}}-{{uuid_v4}}",
+    "patientId": "{{uuid}}",
+    "patientName": "{{full_name}}",
+    "doctorId": "{{uuid}}",
+    "doctorName": "Dr. {{full_name}}",
+    "medications": [
+      {
+        "name": "Medication Name",
+        "dosage": "500mg",
+        "frequency": "Twice daily",
+        "duration": "7 days"
+      }
+    ],
+    "diagnosis": "Common cold",
+    "issuedAt": "{{timestamp}}",
+    "expiresAt": "{{timestamp}}"
+  }
+}

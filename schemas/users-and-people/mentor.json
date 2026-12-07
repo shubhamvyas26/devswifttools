@@ -1,0 +1,25 @@
+{
+  "id": "mentor",
+  "name": "Mentor",
+  "category": "Users & People",
+  "description": "Professional mentor profile",
+  "schema": {
+    "id": "{{uuid}}",
+    "mentorId": "MNT-{{uuid_v4}}",
+    "firstName": "{{first_name}}",
+    "lastName": "{{last_name}}",
+    "email": "{{email}}",
+    "jobTitle": "{{job_title}}",
+    "company": "{{company_name}}",
+    "expertise": [
+      "Career Development",
+      "Leadership"
+    ],
+    "experience": "15 years",
+    "linkedin": "{{linkedin}}",
+    "availability": "Weekends",
+    "rating": "{{rating}}",
+    "menteesCount": "{{review_count}}",
+    "joinedAt": "{{timestamp}}"
+  }
+}

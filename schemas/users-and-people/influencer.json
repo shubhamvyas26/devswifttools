@@ -1,0 +1,21 @@
+{
+  "id": "influencer",
+  "name": "Influencer",
+  "category": "Users & People",
+  "description": "Social media influencer profile",
+  "schema": {
+    "id": "{{uuid}}",
+    "username": "{{username}}",
+    "displayName": "{{display_name}}",
+    "fullName": "{{full_name}}",
+    "email": "{{email}}",
+    "bio": "{{bio}}",
+    "avatar": "{{avatar_url}}",
+    "platform": "Instagram",
+    "followersCount": "{{review_count}}",
+    "engagementRate": "{{rating}}",
+    "category": "Lifestyle",
+    "verified": true,
+    "joinedAt": "{{timestamp}}"
+  }
+}

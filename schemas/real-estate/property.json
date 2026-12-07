@@ -1,0 +1,35 @@
+{
+  "id": "property",
+  "name": "Property Listing",
+  "category": "Real Estate",
+  "description": "Real estate property",
+  "schema": {
+    "id": "{{uuid}}",
+    "propertyId": "PROP-{{uuid_v4}}",
+    "title": "Modern Family Home",
+    "description": "{{product_description}}",
+    "type": "House",
+    "price": "{{amount}}",
+    "currency": "{{currency}}",
+    "address": {
+      "street": "{{street_address}}",
+      "city": "{{city}}",
+      "state": "{{state}}",
+      "zipCode": "{{zipcode}}",
+      "country": "{{country}}"
+    },
+    "bedrooms": "{{quantity}}",
+    "bathrooms": "{{quantity}}",
+    "area": "2500",
+    "areaUnit": "sqft",
+    "yearBuilt": "{{year}}",
+    "agentId": "{{uuid}}",
+    "agentName": "{{full_name}}",
+    "images": [
+      "{{url}}",
+      "{{url}}"
+    ],
+    "status": "For Sale",
+    "listedAt": "{{timestamp}}"
+  }
+}

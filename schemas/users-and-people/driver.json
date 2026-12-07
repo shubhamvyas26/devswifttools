@@ -1,0 +1,25 @@
+{
+  "id": "driver",
+  "name": "Driver",
+  "category": "Users & People",
+  "description": "Delivery/ride-share driver",
+  "schema": {
+    "id": "{{uuid}}",
+    "driverId": "DRV-{{uuid_v4}}",
+    "firstName": "{{first_name}}",
+    "lastName": "{{last_name}}",
+    "phone": "{{phone}}",
+    "email": "{{email}}",
+    "licenseNumber": "{{badge_number}}",
+    "vehicleType": "Sedan",
+    "vehiclePlate": "{{barcode}}",
+    "rating": "{{rating}}",
+    "totalDeliveries": "{{review_count}}",
+    "joinedAt": "{{timestamp}}",
+    "status": "Active",
+    "currentLocation": {
+      "lat": "{{latitude}}",
+      "lng": "{{longitude}}"
+    }
+  }
+}

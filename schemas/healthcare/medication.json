@@ -1,0 +1,24 @@
+{
+  "id": "medication",
+  "name": "Medication",
+  "category": "Healthcare",
+  "description": "Current medication",
+  "schema": {
+    "id": "{{uuid}}",
+    "patientId": "{{uuid}}",
+    "name": "Medication Name",
+    "genericName": "Generic Name",
+    "dosage": "500mg",
+    "frequency": "Twice daily",
+    "route": "Oral",
+    "prescribedBy": "Dr. {{full_name}}",
+    "startDate": "{{date}}",
+    "endDate": "{{date}}",
+    "purpose": "Treatment",
+    "sideEffects": [
+      "Nausea",
+      "Dizziness"
+    ],
+    "status": "Active"
+  }
+}

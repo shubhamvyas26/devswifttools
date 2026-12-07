@@ -1,0 +1,23 @@
+{
+  "id": "inspection",
+  "name": "Property Inspection",
+  "category": "Real Estate",
+  "description": "Property inspection report",
+  "schema": {
+    "id": "{{uuid}}",
+    "inspectionId": "INSP-{{year}}-{{uuid_v4}}",
+    "propertyId": "{{uuid}}",
+    "inspectorName": "{{full_name}}",
+    "inspectionDate": "{{timestamp}}",
+    "type": "Annual",
+    "findings": [
+      {
+        "area": "Roof",
+        "condition": "Good",
+        "notes": "{{bio}}"
+      }
+    ],
+    "overallCondition": "Excellent",
+    "reportUrl": "{{url}}"
+  }
+}

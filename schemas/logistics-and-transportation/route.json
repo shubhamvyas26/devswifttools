@@ -1,0 +1,26 @@
+{
+  "id": "route",
+  "name": "Delivery Route",
+  "category": "Logistics & Transportation",
+  "description": "Delivery route plan",
+  "schema": {
+    "id": "{{uuid}}",
+    "routeId": "RT-{{uuid_v4}}",
+    "driverId": "{{uuid}}",
+    "driverName": "{{full_name}}",
+    "vehicleId": "{{uuid}}",
+    "stops": [
+      {
+        "address": "{{street_address}}",
+        "city": "{{city}}",
+        "zipCode": "{{zipcode}}",
+        "eta": "{{timestamp}}",
+        "status": "Pending"
+      }
+    ],
+    "totalDistance": "{{review_count}}",
+    "estimatedDuration": "180",
+    "status": "In Progress",
+    "startedAt": "{{timestamp}}"
+  }
+}

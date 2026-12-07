@@ -1,0 +1,19 @@
+{
+  "id": "album",
+  "name": "Music Album",
+  "category": "Content & Media",
+  "description": "Music album",
+  "schema": {
+    "id": "{{uuid}}",
+    "title": "Greatest Hits",
+    "artist": "{{full_name}}",
+    "releaseDate": "{{date}}",
+    "genre": "Pop",
+    "tracksCount": "12",
+    "duration": "3600",
+    "coverArt": "{{url}}",
+    "label": "{{company_name}}",
+    "plays": "{{review_count}}",
+    "rating": "{{rating}}"
+  }
+}

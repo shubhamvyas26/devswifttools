@@ -1,0 +1,19 @@
+{
+  "id": "deployment",
+  "name": "Deployment",
+  "category": "Technology & IT",
+  "description": "Application deployment",
+  "schema": {
+    "id": "{{uuid}}",
+    "deploymentId": "DEP-{{uuid_v4}}",
+    "application": "web-app",
+    "version": "v2.3.1",
+    "environment": "Production",
+    "status": "Success",
+    "deployedBy": "{{full_name}}",
+    "startedAt": "{{timestamp}}",
+    "completedAt": "{{timestamp}}",
+    "duration": "180",
+    "commitHash": "{{hash_sha1}}"
+  }
+}

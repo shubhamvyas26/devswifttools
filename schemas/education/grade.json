@@ -1,0 +1,19 @@
+{
+  "id": "grade",
+  "name": "Grade",
+  "category": "Education",
+  "description": "Student grade record",
+  "schema": {
+    "id": "{{uuid}}",
+    "studentId": "{{uuid}}",
+    "courseId": "{{uuid}}",
+    "courseName": "Mathematics 101",
+    "assignment": "Midterm Exam",
+    "score": "{{rating}}",
+    "maxScore": "100",
+    "grade": "A",
+    "submittedAt": "{{timestamp}}",
+    "gradedAt": "{{timestamp}}",
+    "feedback": "{{bio}}"
+  }
+}

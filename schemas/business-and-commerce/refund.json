@@ -1,0 +1,19 @@
+{
+  "id": "refund",
+  "name": "Refund",
+  "category": "Business & Commerce",
+  "description": "Refund request/record",
+  "schema": {
+    "id": "{{uuid}}",
+    "refundId": "REF-{{uuid_v4}}",
+    "orderId": "{{order_id}}",
+    "transactionId": "{{transaction_id}}",
+    "amount": "{{amount}}",
+    "currency": "{{currency}}",
+    "reason": "Product defective",
+    "status": "Approved",
+    "requestedAt": "{{timestamp}}",
+    "processedAt": "{{timestamp}}",
+    "refundMethod": "Original payment method"
+  }
+}
