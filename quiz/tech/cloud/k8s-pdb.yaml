@@ -1,0 +1,16 @@
+id: k8s-pdb
+category: cloud
+difficulty: hard
+type: choice
+question: What does a Kubernetes PodDisruptionBudget protect against?
+options:
+  - Node hardware failure
+  - Voluntary disruptions such as node drains during upgrades evicting too many replicas at once
+  - Bad deployments
+  - DNS outages
+answer: 1
+hint: Drains and upgrades.
+explanation: |
+  A **PodDisruptionBudget** sets the minimum available (or maximum unavailable) pods for an app. **Voluntary** evictions, such as draining nodes for upgrades or autoscaler scale-down, wait rather than break it. It cannot prevent involuntary failures such as a node crashing.
+learn: /learn/devops
+author: shubhamvyas26

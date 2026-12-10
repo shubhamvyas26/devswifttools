@@ -1,0 +1,16 @@
+id: cold-start
+category: cloud
+difficulty: medium
+type: choice
+question: What is a cold start in serverless computing?
+options:
+  - A server in a cold data centre
+  - Extra latency when the platform must create a new execution environment and load your code for a request
+  - A failed deployment
+  - An unused function
+answer: 1
+hint: The first request pays for set-up.
+explanation: |
+  When no warm instance is available, the platform must start a new environment, load the runtime and run your initialisation code: a **cold start**, adding from tens of milliseconds to seconds. Smaller packages, lighter runtimes and features such as provisioned concurrency reduce it.
+learn: /learn/devops
+author: shubhamvyas26

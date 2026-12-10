@@ -1,0 +1,16 @@
+id: rto-rpo
+category: cloud
+difficulty: medium
+type: choice
+question: What is the difference between RTO and RPO?
+options:
+  - They are the same
+  - RTO is how long recovery may take; RPO is how much data (time) you can afford to lose
+  - RPO is for networks, RTO for disks
+  - RTO is a cost
+answer: 1
+hint: Downtime versus data loss.
+explanation: |
+  **Recovery Time Objective** is the maximum acceptable downtime before service is restored. **Recovery Point Objective** is the maximum acceptable data loss, measured in time since the last good copy. Hourly backups give an RPO of up to an hour; continuous replication can approach zero.
+learn: /learn/devops
+author: shubhamvyas26

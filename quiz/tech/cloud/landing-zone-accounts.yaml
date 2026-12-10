@@ -1,0 +1,16 @@
+id: landing-zone-accounts
+category: cloud
+difficulty: hard
+type: choice
+question: Why do organisations split workloads across many cloud accounts or projects?
+options:
+  - Accounts are free
+  - Accounts are a hard boundary for security, quotas and billing, limiting the blast radius of mistakes or breaches
+  - One account cannot have more than 10 VMs
+  - To avoid IAM
+answer: 1
+hint: The strongest isolation boundary.
+explanation: |
+  An account (AWS) or project (GCP) is the strongest isolation boundary: IAM, quotas, networking and billing are separate by default. Separating production from dev, and teams from each other, means a leaked key or runaway script affects one account. Organisation-level policies (SCPs, org policies) add guardrails.
+learn: /learn/devops
+author: shubhamvyas26

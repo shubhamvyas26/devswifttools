@@ -1,0 +1,16 @@
+id: canary-release
+category: cloud
+difficulty: medium
+type: choice
+question: What is a canary release?
+options:
+  - Releasing at dawn
+  - Sending a small percentage of traffic to the new version and increasing it while metrics stay healthy
+  - Releasing to all users at once
+  - Testing in a separate cloud
+answer: 1
+hint: Like the canary in a coal mine.
+explanation: |
+  A **canary** sends, say, 1-5% of traffic to the new version and watches error rates and latency. If they are healthy, traffic increases step by step; if not, it is rolled back with few users affected. Feature flags allow the same idea per feature.
+learn: /learn/devops
+author: shubhamvyas26

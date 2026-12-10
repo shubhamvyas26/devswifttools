@@ -1,0 +1,16 @@
+id: service-mesh
+category: cloud
+difficulty: hard
+type: choice
+question: What does a service mesh such as Istio or Linkerd add to a microservice platform?
+options:
+  - A database
+  - Uniform mutual TLS, retries, timeouts, traffic splitting and telemetry between services, without changing app code
+  - A CI system
+  - Container builds
+answer: 1
+hint: Network features moved out of the app.
+explanation: |
+  A **service mesh** puts proxies (sidecars, or node-level proxies in ambient mode) on the request path between services and controls them centrally. You get **mTLS**, retries, timeouts, circuit breaking, canary traffic splits and per-request metrics consistently, at the cost of extra latency and complexity.
+learn: /learn/devops
+author: shubhamvyas26

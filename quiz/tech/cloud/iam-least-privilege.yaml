@@ -1,0 +1,16 @@
+id: iam-least-privilege
+category: cloud
+difficulty: easy
+type: choice
+question: What does the principle of least privilege mean in cloud IAM?
+options:
+  - Give everyone admin access
+  - Grant each user or service only the permissions it needs
+  - Use one shared account
+  - Disable logging
+answer: 1
+hint: Smallest blast radius.
+explanation: |
+  **Least privilege** means each identity gets only the permissions its job needs, for example read access to one bucket instead of `s3:*`. If credentials leak, the damage is limited. Review permissions regularly, since they tend to grow over time.
+learn: /learn/devops
+author: shubhamvyas26

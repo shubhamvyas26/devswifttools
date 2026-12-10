@@ -1,0 +1,16 @@
+id: k8s-hpa-metric
+category: cloud
+difficulty: hard
+type: choice
+question: A Horizontal Pod Autoscaler targets 70% CPU utilisation. What is that percentage measured against?
+options:
+  - The node's total CPU
+  - The pods' CPU requests
+  - The CPU limit
+  - One full core
+answer: 1
+hint: Without requests it cannot compute utilisation.
+explanation: |
+  The **HPA** computes utilisation as current usage divided by the containers' CPU **requests**, averaged across pods, and scales the replica count toward the target. Without requests it cannot compute it; low requests make it scale out early. It can also scale on memory or custom metrics such as queue depth.
+learn: /learn/devops
+author: shubhamvyas26

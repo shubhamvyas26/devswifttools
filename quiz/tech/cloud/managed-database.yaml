@@ -1,0 +1,16 @@
+id: managed-database
+category: cloud
+difficulty: easy
+type: choice
+question: Why use a managed database service such as Amazon RDS or Cloud SQL?
+options:
+  - It is always free
+  - The provider handles backups, patching, failover and replication for you
+  - It has no limits
+  - It does not need a network
+answer: 1
+hint: Less operational work.
+explanation: |
+  **Managed databases** take over routine operations: automated backups and point-in-time recovery, minor version patches, replicas and automatic failover across zones. You still own schema design, query performance and choosing instance sizes.
+learn: /learn/devops
+author: shubhamvyas26

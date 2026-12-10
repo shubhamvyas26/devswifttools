@@ -1,0 +1,16 @@
+id: serverless-concurrency-db
+category: cloud
+difficulty: hard
+type: choice
+question: A Lambda function connects directly to a PostgreSQL database and, under a traffic spike, the database runs out of connections. Why, and what is the usual fix?
+options:
+  - Lambda is slow; use bigger functions
+  - Each concurrent function instance opens its own connection; put a connection pooler such as RDS Proxy or PgBouncer in between
+  - PostgreSQL does not support Lambda
+  - Increase the function timeout
+answer: 1
+hint: One connection per concurrent instance.
+explanation: |
+  Lambda scales by running **many instances concurrently**, and each opens its own database connection, quickly exceeding PostgreSQL's `max_connections`. A **connection pooler** (RDS Proxy, PgBouncer) multiplexes them onto a few real connections; capping function concurrency also helps.
+learn: /learn/devops
+author: shubhamvyas26

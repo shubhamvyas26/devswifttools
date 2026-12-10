@@ -1,0 +1,16 @@
+id: container-purpose
+category: cloud
+difficulty: easy
+type: choice
+question: What problem do containers such as Docker images solve?
+options:
+  - They make code faster
+  - They package an app with its dependencies so it runs the same everywhere
+  - They replace the operating system kernel
+  - They encrypt applications
+answer: 1
+hint: '"Works on my machine".'
+explanation: |
+  A **container image** bundles the app with its libraries and runtime, and containers share the host kernel while isolating processes. The same image runs identically on a laptop, CI and production, removing "works on my machine" problems.
+learn: /learn/devops
+author: shubhamvyas26

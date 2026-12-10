@@ -1,0 +1,16 @@
+id: k8s-pod
+category: cloud
+difficulty: medium
+type: choice
+question: In Kubernetes, what is a pod?
+options:
+  - A physical server
+  - "The smallest deployable unit: one or more containers that share a network namespace and storage"
+  - A cluster of nodes
+  - A container image
+answer: 1
+hint: Containers in a pod share localhost.
+explanation: |
+  A **pod** wraps one or more tightly coupled containers that share an IP address, ports and volumes, scheduled together on one node. Pods are disposable; you usually manage them through a **Deployment**, which keeps the desired number running and handles rollouts.
+learn: /learn/devops
+author: shubhamvyas26

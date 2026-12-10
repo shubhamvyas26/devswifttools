@@ -1,0 +1,16 @@
+id: cloud-shared-responsibility
+category: cloud
+difficulty: easy
+type: choice
+question: Under the shared responsibility model, who is responsible for patching the OS on your EC2 virtual machines?
+options:
+  - The cloud provider
+  - You, the customer
+  - Nobody
+  - The hardware vendor
+answer: 1
+hint: The provider secures the cloud; you secure what you run in it.
+explanation: |
+  In the **shared responsibility model**, the provider secures the physical infrastructure, hypervisor and managed service internals. On IaaS, **you** are responsible for the guest OS, patches, applications, data, network rules and IAM. With managed services the line moves toward the provider.
+learn: /learn/devops
+author: shubhamvyas26

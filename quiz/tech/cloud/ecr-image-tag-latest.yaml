@@ -1,0 +1,16 @@
+id: ecr-image-tag-latest
+category: cloud
+difficulty: medium
+type: choice
+question: Why is deploying container images by the `latest` tag risky?
+options:
+  - "`latest` images are larger"
+  - The tag can point to different images over time, so deployments are not reproducible and rollbacks are unclear
+  - Kubernetes refuses `latest`
+  - "`latest` is always the oldest image"
+answer: 1
+hint: Tags are movable labels.
+explanation: |
+  A tag is a **mutable** pointer. `latest` may change between when you test and when a node pulls it, and different nodes can run different code. Deploy **immutable** tags such as the git commit SHA, or pin the image **digest** (`@sha256:...`).
+learn: /learn/devops
+author: shubhamvyas26

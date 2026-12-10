@@ -1,0 +1,16 @@
+id: tail-at-scale-hedging
+category: cloud
+difficulty: hard
+type: choice
+question: What is a hedged request?
+options:
+  - A request with a discount
+  - Sending a duplicate request to another replica if the first has not answered within a short time, and using whichever responds first
+  - A request with a long timeout
+  - An encrypted request
+answer: 1
+hint: A defence against slow outliers.
+explanation: |
+  A **hedged request** sends a second copy to another replica once the first exceeds, say, the 95th percentile latency, then takes the first answer and cancels the other. It cuts **tail latency** for a few percent extra load, and only suits idempotent reads.
+learn: /learn/devops
+author: shubhamvyas26

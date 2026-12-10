@@ -1,0 +1,16 @@
+id: stateless-12factor
+category: cloud
+difficulty: medium
+type: choice
+question: According to the twelve-factor app methodology, where should configuration such as database URLs come from?
+options:
+  - Hard-coded constants
+  - Environment variables (or the environment), separate from the code
+  - A file checked into git per environment
+  - The user
+answer: 1
+hint: The same build runs everywhere.
+explanation: |
+  The **twelve-factor** app keeps config that varies between deployments in the **environment**, so the same build artifact can be promoted from staging to production unchanged. Secrets stay out of the codebase, and changing config does not need a rebuild.
+learn: /learn/devops
+author: shubhamvyas26

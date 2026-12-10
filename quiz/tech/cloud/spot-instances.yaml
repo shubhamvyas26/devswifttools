@@ -1,0 +1,16 @@
+id: spot-instances
+category: cloud
+difficulty: easy
+type: choice
+question: What is the catch with spot (preemptible) instances?
+options:
+  - They are more expensive
+  - They are much cheaper but the provider can reclaim them at short notice
+  - They cannot run Linux
+  - They have no network
+answer: 1
+hint: Spare capacity at a discount.
+explanation: |
+  **Spot** instances sell spare capacity at up to around 90% off, but can be **interrupted** with a short warning (about two minutes on AWS) when the provider needs it back. They suit fault-tolerant work such as batch jobs, CI and stateless workers.
+learn: /learn/devops
+author: shubhamvyas26

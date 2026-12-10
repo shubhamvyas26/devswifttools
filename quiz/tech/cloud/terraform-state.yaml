@@ -1,0 +1,16 @@
+id: terraform-state
+category: cloud
+difficulty: medium
+type: choice
+question: What is Terraform's state file for?
+options:
+  - Storing logs
+  - Mapping the resources in your configuration to real resources so Terraform can plan changes
+  - Holding container images
+  - Caching DNS
+answer: 1
+hint: Terraform needs to remember what it created.
+explanation: |
+  The **state** records which real resource IDs correspond to each resource in your code and their last known attributes. `plan` compares code, state and reality to work out changes. Teams keep it in a **remote backend** with locking (S3 plus lock, Terraform Cloud), since it can contain secrets and must not be edited concurrently.
+learn: /learn/devops
+author: shubhamvyas26

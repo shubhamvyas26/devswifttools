@@ -1,0 +1,16 @@
+id: cdn-edge-cloud
+category: cloud
+difficulty: easy
+type: choice
+question: Which of these is a CDN service?
+options:
+  - Amazon CloudFront
+  - Amazon RDS
+  - Amazon SQS
+  - Amazon EBS
+answer: 0
+hint: It serves content from edge locations.
+explanation: |
+  **CloudFront** is AWS's CDN; Cloudflare, Fastly and Google Cloud CDN are others. RDS is managed relational databases, SQS is a message queue, and EBS provides block storage volumes for EC2 instances.
+learn: /learn/devops
+author: shubhamvyas26

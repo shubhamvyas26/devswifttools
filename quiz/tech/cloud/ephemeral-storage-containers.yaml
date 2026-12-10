@@ -1,0 +1,16 @@
+id: ephemeral-storage-containers
+category: cloud
+difficulty: hard
+type: choice
+question: A container writes uploaded files to its local filesystem. What goes wrong when it is rescheduled?
+options:
+  - Nothing
+  - The files are lost, because a container's writable layer is ephemeral and tied to that container instance
+  - Files are moved automatically
+  - The container refuses to start
+answer: 1
+hint: Containers are cattle, not pets.
+explanation: |
+  A container's writable layer disappears when the container is replaced, and other replicas never see it anyway. Store uploads in **object storage** or a database, or use a **persistent volume** when an app truly needs a disk; keep containers stateless.
+learn: /learn/devops
+author: shubhamvyas26

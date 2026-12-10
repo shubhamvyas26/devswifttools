@@ -1,0 +1,16 @@
+id: serverless-functions
+category: cloud
+difficulty: easy
+type: choice
+question: What is a key feature of serverless functions such as AWS Lambda?
+options:
+  - You manage the servers
+  - They run your code on demand, scale automatically, and you pay per invocation and duration
+  - They are always running
+  - They only run Java
+answer: 1
+hint: No servers to manage, pay per use.
+explanation: |
+  **Serverless functions** run code in response to events (HTTP requests, queue messages, file uploads). The provider handles servers and **scales to zero** or to thousands of instances, and you pay only for what runs. The trade-offs are cold starts, time limits and less control.
+learn: /learn/devops
+author: shubhamvyas26

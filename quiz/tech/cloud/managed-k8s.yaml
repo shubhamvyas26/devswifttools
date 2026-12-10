@@ -1,0 +1,16 @@
+id: managed-k8s
+category: cloud
+difficulty: medium
+type: choice
+question: What does a managed Kubernetes service (EKS, GKE, AKS) usually run for you?
+options:
+  - Your application code
+  - The control plane (API server, etcd, scheduler), with options to manage worker nodes too
+  - Your database schema
+  - Nothing
+answer: 1
+hint: The hardest part to operate.
+explanation: |
+  Managed Kubernetes runs the **control plane**: API server, etcd, scheduler and controllers, with upgrades and high availability. You still manage workloads, and often worker nodes, unless you use node-management modes such as GKE Autopilot or EKS Auto Mode.
+learn: /learn/devops
+author: shubhamvyas26

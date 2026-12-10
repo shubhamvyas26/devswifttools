@@ -1,0 +1,16 @@
+id: k8s-service
+category: cloud
+difficulty: medium
+type: choice
+question: Why do you need a Kubernetes Service in front of pods?
+options:
+  - To build images
+  - Pods come and go with changing IPs; a Service gives a stable name and IP and load-balances across matching pods
+  - To store secrets
+  - To schedule jobs
+answer: 1
+hint: Pod IPs are not stable.
+explanation: |
+  Pods are replaced on every rollout or crash and get new IPs. A **Service** selects pods by label and provides a stable virtual IP and DNS name (`orders.default.svc.cluster.local`), spreading traffic across healthy pods. Ingress or Gateway resources expose services externally.
+learn: /learn/devops
+author: shubhamvyas26

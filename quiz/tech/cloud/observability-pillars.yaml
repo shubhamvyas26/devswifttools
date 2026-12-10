@@ -1,0 +1,16 @@
+id: observability-pillars
+category: cloud
+difficulty: medium
+type: choice
+question: What are the three classic pillars of observability?
+options:
+  - CPU, memory, disk
+  - Logs, metrics and traces
+  - Alerts, pages and tickets
+  - Dev, staging, prod
+answer: 1
+hint: Events, numbers over time, and request journeys.
+explanation: |
+  **Logs** are timestamped records of events, **metrics** are numeric measurements over time (cheap to store and alert on), and **traces** follow a single request across services. OpenTelemetry provides a vendor-neutral standard for producing all three.
+learn: /learn/devops
+author: shubhamvyas26

@@ -1,0 +1,16 @@
+id: gitops
+category: cloud
+difficulty: hard
+type: choice
+question: What is the core idea of GitOps?
+options:
+  - Storing code in git
+  - The desired state of the system is declared in git, and an agent in the cluster continuously reconciles the live state to match it
+  - Running git on servers
+  - Deploying by SSH
+answer: 1
+hint: Pull, not push.
+explanation: |
+  In **GitOps**, git holds the declarative desired state, and a controller such as **Argo CD** or **Flux** running in the cluster pulls it and reconciles continuously. Every change is a reviewed commit, drift is corrected automatically, and rolling back is reverting a commit.
+learn: /learn/devops
+author: shubhamvyas26

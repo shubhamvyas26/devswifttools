@@ -1,0 +1,16 @@
+id: region-vs-az
+category: cloud
+difficulty: easy
+type: choice
+question: What is an availability zone?
+options:
+  - A country
+  - One or more isolated data centres within a region, with separate power and networking
+  - A pricing tier
+  - A DNS zone
+answer: 1
+hint: Regions contain several of them.
+explanation: |
+  A **region** is a geographic area (e.g. `eu-west-1`); it contains several **availability zones**, each one or more data centres with independent power, cooling and networking, linked by fast connections. Spreading across zones survives a data-centre failure.
+learn: /learn/devops
+author: shubhamvyas26

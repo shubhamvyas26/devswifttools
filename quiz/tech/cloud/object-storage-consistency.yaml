@@ -1,0 +1,16 @@
+id: object-storage-consistency
+category: cloud
+difficulty: medium
+type: choice
+question: Since December 2020, what consistency does Amazon S3 provide for reading an object right after writing it?
+options:
+  - Eventual consistency only
+  - Strong read-after-write consistency for all operations
+  - No guarantees
+  - Consistency only within one hour
+answer: 1
+hint: It used to be eventual for overwrites.
+explanation: |
+  Amazon S3 now provides **strong read-after-write consistency** for puts, overwrites, removals and list operations, at no extra cost. Before December 2020 overwrites and list results were only eventually consistent, which tripped up many data pipelines.
+learn: /learn/devops
+author: shubhamvyas26

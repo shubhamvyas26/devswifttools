@@ -1,0 +1,16 @@
+id: iaas-paas-saas
+category: cloud
+difficulty: easy
+type: choice
+question: Which is an example of SaaS (software as a service)?
+options:
+  - A virtual machine you manage
+  - Gmail or Slack used through the browser
+  - A Kubernetes cluster you run
+  - A rack server
+answer: 1
+hint: You only use the software.
+explanation: |
+  With **SaaS** you use finished software and the provider runs everything. **PaaS** (Heroku, App Engine) runs your code while managing servers. **IaaS** (EC2, Compute Engine) gives you virtual machines and networking, and you manage the OS and up.
+learn: /learn/devops
+author: shubhamvyas26

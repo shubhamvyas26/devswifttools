@@ -1,0 +1,16 @@
+id: blue-green-deploy
+category: cloud
+difficulty: medium
+type: choice
+question: What is a blue-green deployment?
+options:
+  - Deploying only on weekends
+  - Running the new version alongside the old one and switching all traffic at once, keeping the old one for instant rollback
+  - Deploying to 1% of users
+  - Painting the dashboard
+answer: 1
+hint: Two full environments.
+explanation: |
+  In **blue-green**, the new version (green) is deployed fully next to the current one (blue). After checks pass, traffic switches over, typically at the load balancer or DNS. Rolling back is just switching back. It needs double capacity during the change and care with database migrations.
+learn: /learn/devops
+author: shubhamvyas26

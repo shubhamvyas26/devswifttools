@@ -1,0 +1,16 @@
+id: multi-az-database
+category: cloud
+difficulty: medium
+type: choice
+question: What does a multi-AZ database deployment protect against?
+options:
+  - Bad SQL queries
+  - The failure of one availability zone, by keeping a standby in another zone and failing over automatically
+  - Accidental table changes
+  - High read traffic
+answer: 1
+hint: It is about availability, not backups.
+explanation: |
+  A **multi-AZ** deployment keeps a synchronously replicated **standby** in another zone and fails over automatically if the primary or its zone fails. It does not protect against bad data, because mistakes replicate too; that needs backups and point-in-time recovery.
+learn: /learn/devops
+author: shubhamvyas26

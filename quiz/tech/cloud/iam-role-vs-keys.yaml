@@ -1,0 +1,16 @@
+id: iam-role-vs-keys
+category: cloud
+difficulty: hard
+type: choice
+question: Why should workloads on EC2 or Kubernetes use IAM roles rather than long-lived access keys?
+options:
+  - Roles are faster
+  - Roles provide short-lived, automatically rotated credentials, so nothing permanent can leak from code or images
+  - Keys do not work on EC2
+  - Roles grant admin rights
+answer: 1
+hint: Temporary credentials expire.
+explanation: |
+  An **IAM role** attached to an instance, or mapped to a pod (IRSA or EKS Pod Identity, GKE Workload Identity), gives **temporary credentials** that rotate automatically. Long-lived access keys get copied into code, CI and images, and leaked keys are a leading cause of cloud breaches.
+learn: /learn/devops
+author: shubhamvyas26

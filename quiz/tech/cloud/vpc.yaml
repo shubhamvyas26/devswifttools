@@ -1,0 +1,16 @@
+id: vpc
+category: cloud
+difficulty: easy
+type: choice
+question: What is a VPC?
+options:
+  - A video conferencing tool
+  - A private, isolated network in the cloud where you define IP ranges, subnets and routing
+  - A type of virtual machine
+  - A database
+answer: 1
+hint: Virtual Private Cloud.
+explanation: |
+  A **Virtual Private Cloud** is your own logically isolated network: you choose its CIDR range, split it into **subnets** (public or private), and control routing and firewall rules. Resources such as VMs and databases live inside it.
+learn: /learn/devops
+author: shubhamvyas26

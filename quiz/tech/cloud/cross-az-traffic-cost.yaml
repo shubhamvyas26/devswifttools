@@ -1,0 +1,16 @@
+id: cross-az-traffic-cost
+category: cloud
+difficulty: hard
+type: choice
+question: A microservice architecture's bill shows high "inter-AZ data transfer". What usually causes it?
+options:
+  - Internet downloads
+  - Services and databases spread across zones calling each other constantly, with each cross-zone byte charged
+  - Disk snapshots
+  - IAM calls
+answer: 1
+hint: Zones are free to fail over, not free to chat.
+explanation: |
+  Providers such as AWS charge for traffic **between availability zones**. Chatty services, replication, and load balancers sending requests to other zones add up. Topology-aware routing (keeping calls within a zone when possible) and caching cut it while keeping multi-zone resilience.
+learn: /learn/devops
+author: shubhamvyas26

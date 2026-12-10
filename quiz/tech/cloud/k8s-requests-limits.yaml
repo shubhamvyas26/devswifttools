@@ -1,0 +1,16 @@
+id: k8s-requests-limits
+category: cloud
+difficulty: hard
+type: choice
+question: A pod has a CPU limit but its latency spikes even when the node is mostly idle. What is a likely cause?
+options:
+  - Memory leak
+  - CPU throttling by the CFS quota once the container uses its limit within each period
+  - DNS failure
+  - Readiness probe
+answer: 1
+hint: Limits are enforced per 100 ms period.
+explanation: |
+  CPU **limits** are enforced with CFS quotas: if a multi-threaded container uses its quota early in a 100 ms period, it is **throttled** for the rest, even when the node has idle CPU. Many teams set CPU **requests** for scheduling but leave CPU limits off, while keeping memory limits.
+learn: /learn/devops
+author: shubhamvyas26

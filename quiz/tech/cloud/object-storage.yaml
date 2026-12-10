@@ -1,0 +1,16 @@
+id: object-storage
+category: cloud
+difficulty: easy
+type: choice
+question: What is object storage such as Amazon S3 best for?
+options:
+  - Running a relational database
+  - Storing large amounts of files (images, backups, logs) cheaply and durably, accessed over HTTP
+  - Low-latency block devices for VMs
+  - Caching sessions
+answer: 1
+hint: Buckets and keys.
+explanation: |
+  **Object storage** keeps files as objects in buckets, addressed by key and accessed through an HTTP API. It is extremely durable (S3 is designed for 11 nines), scales without limits and is cheap, but you cannot edit part of an object in place like a disk.
+learn: /learn/devops
+author: shubhamvyas26

@@ -1,0 +1,16 @@
+id: cloud-data-residency
+category: cloud
+difficulty: hard
+type: choice
+question: A regulation requires EU customer data to stay in the EU. Which measure is necessary but not sufficient on its own?
+options:
+  - Encrypting data at rest
+  - Choosing EU regions for storage and processing
+  - Using strong passwords
+  - Enabling MFA
+answer: 1
+hint: Backups, logs and support access count too.
+explanation: |
+  Storing data in **EU regions** is necessary, but **data residency** also covers backups and replicas, logs and analytics pipelines, CDN caches, third-party services and who can access the data from where. Review every flow, and use the provider's organisation policies to restrict allowed regions.
+learn: /learn/devops
+author: shubhamvyas26

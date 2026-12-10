@@ -1,0 +1,16 @@
+id: readiness-vs-liveness
+category: cloud
+difficulty: medium
+type: choice
+question: What is the difference between a readiness probe and a liveness probe in Kubernetes?
+options:
+  - None
+  - Readiness controls whether a pod receives traffic; liveness restarts a container that is stuck
+  - Liveness controls traffic; readiness restarts
+  - They only apply to databases
+answer: 1
+hint: One removes from the load balancer, one restarts.
+explanation: |
+  A failing **readiness** probe takes the pod out of the Service's endpoints, for example during warm-up or while a dependency is down, without restarting it. A failing **liveness** probe makes the kubelet **restart** the container. Pointing liveness at a dependency can cause restart storms.
+learn: /learn/devops
+author: shubhamvyas26

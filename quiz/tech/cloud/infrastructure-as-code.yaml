@@ -1,0 +1,16 @@
+id: infrastructure-as-code
+category: cloud
+difficulty: easy
+type: choice
+question: What is infrastructure as code?
+options:
+  - Writing code on servers
+  - Defining infrastructure (networks, servers, databases) in versioned files that tools apply automatically
+  - A programming language
+  - Hardware drivers
+answer: 1
+hint: Review infrastructure changes like code.
+explanation: |
+  With **infrastructure as code** (Terraform/OpenTofu, CloudFormation, Pulumi), infrastructure is described in files kept in git. Changes are reviewed, repeatable and reproducible across environments, instead of clicking in a console and forgetting what was changed.
+learn: /learn/devops
+author: shubhamvyas26

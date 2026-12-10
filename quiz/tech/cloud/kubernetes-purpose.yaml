@@ -1,0 +1,16 @@
+id: kubernetes-purpose
+category: cloud
+difficulty: easy
+type: choice
+question: What does Kubernetes do?
+options:
+  - Builds container images
+  - "Orchestrates containers: schedules them on machines, restarts failed ones, and scales and connects them"
+  - Replaces Docker images
+  - Hosts websites for free
+answer: 1
+hint: Container orchestration.
+explanation: |
+  **Kubernetes** runs containers across a cluster of machines. You declare the desired state (e.g. 3 replicas of this image) and its controllers keep reality matching: placing pods on nodes, restarting crashed containers, rolling out new versions and wiring up service discovery.
+learn: /learn/devops
+author: shubhamvyas26

@@ -1,0 +1,16 @@
+id: eventual-sqs-fifo
+category: cloud
+difficulty: hard
+type: choice
+question: What does an Amazon SQS standard queue guarantee about ordering and duplicates?
+options:
+  - Exactly-once, strict order
+  - At-least-once delivery and best-effort ordering, so duplicates and reordering can happen
+  - No duplicates, random order
+  - Exactly-once only for small messages
+answer: 1
+hint: FIFO queues exist for a reason.
+explanation: |
+  **Standard** SQS queues offer nearly unlimited throughput with **at-least-once** delivery and **best-effort** ordering. **FIFO** queues add strict ordering within a message group and deduplication, with lower throughput limits. Consumers should still be idempotent.
+learn: /learn/devops
+author: shubhamvyas26

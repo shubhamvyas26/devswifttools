@@ -1,0 +1,16 @@
+id: control-plane-data-plane
+category: cloud
+difficulty: hard
+type: choice
+question: During a cloud provider's control-plane outage, which usually keeps working?
+options:
+  - Creating new VMs
+  - Already-running instances and load balancers serving traffic (the data plane)
+  - Changing IAM policies
+  - Autoscaling up
+answer: 1
+hint: Running versus changing.
+explanation: |
+  Cloud services separate the **control plane** (APIs to create, change and scale resources) from the **data plane** (the resources doing work). Good designs rely only on the data plane during failures: pre-provision capacity and avoid failover plans that need new resources from the API at the worst moment.
+learn: /learn/devops
+author: shubhamvyas26

@@ -1,0 +1,16 @@
+id: dns-failover-route53
+category: cloud
+difficulty: medium
+type: choice
+question: How can DNS route users away from an unhealthy region?
+options:
+  - It cannot
+  - With health-checked DNS records (failover or latency routing) that stop returning the unhealthy endpoint
+  - By restarting resolvers
+  - By changing the domain name
+answer: 1
+hint: DNS answers can depend on health checks.
+explanation: |
+  Managed DNS such as Route 53 or Cloud DNS can attach **health checks** to records and use **failover**, latency-based or geolocation routing, so answers point away from failed endpoints. Client caching means low TTLs are needed for fast failover.
+learn: /learn/devops
+author: shubhamvyas26

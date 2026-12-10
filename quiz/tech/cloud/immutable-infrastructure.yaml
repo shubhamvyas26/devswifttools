@@ -1,0 +1,16 @@
+id: immutable-infrastructure
+category: cloud
+difficulty: medium
+type: choice
+question: What is immutable infrastructure?
+options:
+  - Servers that cannot be turned off
+  - Never patching servers in place; build a new image with the change and replace the old servers
+  - Infrastructure without IAM
+  - Read-only databases
+answer: 1
+hint: Replace, do not repair.
+explanation: |
+  With **immutable infrastructure**, a change means building a new image (AMI or container) and replacing instances, not SSHing in to patch. Every server matches a known, tested image, drift disappears, and rollback is redeploying the previous image.
+learn: /learn/devops
+author: shubhamvyas26

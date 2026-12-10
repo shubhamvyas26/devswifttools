@@ -1,0 +1,16 @@
+id: cloud-cost-reserved
+category: cloud
+difficulty: medium
+type: choice
+question: You run the same database instance 24/7 for years. What usually cuts its cost the most?
+options:
+  - Spot instances
+  - "A commitment discount: reserved instances or savings plans"
+  - Running it only at night
+  - More replicas
+answer: 1
+hint: Commit in exchange for a discount.
+explanation: |
+  **Reserved instances** and **savings plans** (committed use discounts on GCP) give large discounts, often 30-70%, in exchange for committing to steady usage for one or three years. Spot is wrong for a database because it can be reclaimed at any time.
+learn: /learn/devops
+author: shubhamvyas26

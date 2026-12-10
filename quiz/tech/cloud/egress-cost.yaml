@@ -1,0 +1,16 @@
+id: egress-cost
+category: cloud
+difficulty: easy
+type: choice
+question: In most clouds, which data transfer is usually charged?
+options:
+  - Data coming into the cloud from the internet
+  - Data going out of the cloud to the internet (egress)
+  - Data between two processes on one VM
+  - Data stored but never read
+answer: 1
+hint: Leaving costs more than arriving.
+explanation: |
+  Providers generally do not charge for **ingress** but do charge for **egress** to the internet and often for traffic between regions or zones. Large downloads, video and chatty cross-region architectures can make egress a big part of the bill; CDNs and caching reduce it.
+learn: /learn/devops
+author: shubhamvyas26

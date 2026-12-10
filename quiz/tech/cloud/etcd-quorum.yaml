@@ -1,0 +1,16 @@
+id: etcd-quorum
+category: cloud
+difficulty: hard
+type: choice
+question: A Kubernetes control plane has 3 etcd members and 2 fail. What happens?
+options:
+  - Nothing
+  - etcd loses quorum, so the cluster state becomes read-only or unavailable and changes cannot be made
+  - The remaining member becomes leader
+  - Kubernetes switches to SQLite
+answer: 1
+hint: Raft needs a majority.
+explanation: |
+  etcd uses **Raft**, which needs a **majority** (2 of 3) to elect a leader and commit writes. With one member left there is no quorum: the API server cannot store changes, so nothing new can be scheduled, though running workloads keep running. Five members tolerate two failures.
+learn: /learn/devops
+author: shubhamvyas26

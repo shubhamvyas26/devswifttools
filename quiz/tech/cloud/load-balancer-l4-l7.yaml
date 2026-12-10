@@ -1,0 +1,16 @@
+id: load-balancer-l4-l7
+category: cloud
+difficulty: medium
+type: choice
+question: What can a layer-7 (application) load balancer do that a layer-4 one cannot?
+options:
+  - Forward TCP connections
+  - Route by HTTP path, host or headers, and terminate TLS
+  - Balance UDP traffic
+  - Work across zones
+answer: 1
+hint: It understands HTTP.
+explanation: |
+  A **layer-4** load balancer forwards TCP/UDP connections by IP and port, without looking inside, which makes it very fast. A **layer-7** load balancer understands HTTP: it can route `/api` and `/static` differently, use host-based routing, add headers, and terminate TLS.
+learn: /learn/devops
+author: shubhamvyas26

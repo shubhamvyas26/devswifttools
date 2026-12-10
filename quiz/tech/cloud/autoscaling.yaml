@@ -1,0 +1,16 @@
+id: autoscaling
+category: cloud
+difficulty: easy
+type: choice
+question: What does autoscaling do?
+options:
+  - Upgrades software automatically
+  - Adds or removes instances automatically based on load or a schedule
+  - Resizes disks
+  - Backs up databases
+answer: 1
+hint: Capacity follows demand.
+explanation: |
+  **Autoscaling** adjusts the number of instances to demand, using metrics such as CPU, request count or queue length. You pay for more capacity only at busy times, and failed instances are replaced automatically.
+learn: /learn/devops
+author: shubhamvyas26
