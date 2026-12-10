@@ -1,0 +1,15 @@
+id: earth-layers-core
+category: science
+difficulty: easy
+type: choice
+question: What is at the centre of the Earth?
+options:
+  - A hollow space
+  - A solid inner core of mostly iron and nickel
+  - Liquid water
+  - Molten rock that reaches the surface
+answer: 1
+hint: Pressure keeps it solid despite the heat.
+explanation: |
+  Earth has a solid **inner core** of mostly iron and nickel, surrounded by a liquid outer core, the mantle and the crust. The inner core is around 5,000 °C or more, yet stays solid because of enormous pressure. Motion in the liquid outer core generates Earth's magnetic field.
+author: shubhamvyas26

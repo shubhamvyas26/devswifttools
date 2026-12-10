@@ -1,0 +1,15 @@
+id: closest-star
+category: science
+difficulty: easy
+type: choice
+question: What is the closest star to Earth?
+options:
+  - Proxima Centauri
+  - Sirius
+  - The Sun
+  - Polaris
+answer: 2
+hint: You see it every day.
+explanation: |
+  The **Sun** is a star about 150 million km away. The next closest is **Proxima Centauri**, about 4.24 light-years away. Sirius is the brightest star in the night sky, and Polaris is the North Star.
+author: shubhamvyas26

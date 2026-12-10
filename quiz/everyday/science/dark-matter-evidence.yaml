@@ -1,0 +1,15 @@
+id: dark-matter-evidence
+category: science
+difficulty: hard
+type: choice
+question: Which observation is key evidence for dark matter?
+options:
+  - Stars twinkling
+  - Galaxies rotating so fast at their edges that visible matter alone could not hold them together
+  - The colour of the sky
+  - The Moon's phases
+answer: 1
+hint: Vera Rubin measured galaxy rotation.
+explanation: |
+  Vera Rubin and others found that stars far from galactic centres orbit about as fast as those near them, implying much more mass than we can see. Gravitational lensing and the cosmic microwave background support it too. **Dark matter** makes up about 85% of the universe's matter, but its nature is unknown.
+author: shubhamvyas26

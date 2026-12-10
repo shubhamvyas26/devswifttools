@@ -1,0 +1,15 @@
+id: heisenberg-uncertainty
+category: science
+difficulty: hard
+type: choice
+question: What does Heisenberg's uncertainty principle state?
+options:
+  - Measurements are always wrong
+  - You cannot know both a particle's position and momentum with unlimited precision at the same time
+  - Electrons do not exist
+  - Energy is uncertain in chemistry
+answer: 1
+hint: A trade-off between two quantities.
+explanation: |
+  The **uncertainty principle** says the product of the uncertainties in position and momentum has a minimum (Δx·Δp ≥ ħ/2). It is not about clumsy instruments but a basic property of quantum systems, which behave like waves.
+author: shubhamvyas26

@@ -1,0 +1,15 @@
+id: e-mc2-meaning
+category: science
+difficulty: hard
+type: choice
+question: What does E = mc² express?
+options:
+  - Energy equals mass times speed
+  - Mass and energy are equivalent, and a small mass corresponds to a huge amount of energy
+  - Light has mass
+  - Energy is always conserved in chemistry
+answer: 1
+hint: c² is an enormous number.
+explanation: |
+  Einstein's **E = mc²** says mass is a form of energy; *c* is the speed of light, so *c²* is about 9 × 10^16 m²/s². Nuclear fission and fusion convert a tiny fraction of mass into vast energy, which powers the Sun and nuclear reactors.
+author: shubhamvyas26

@@ -1,0 +1,15 @@
+id: noble-gas
+category: science
+difficulty: medium
+type: choice
+question: Which of these is a noble gas?
+options:
+  - Nitrogen
+  - Neon
+  - Chlorine
+  - Oxygen
+answer: 1
+hint: Used in glowing signs.
+explanation: |
+  **Neon** is a noble gas, along with helium, argon, krypton, xenon and radon. Their outer electron shells are full, so they rarely react. Neon glows red-orange in a discharge tube, which is where neon signs got their name.
+author: shubhamvyas26

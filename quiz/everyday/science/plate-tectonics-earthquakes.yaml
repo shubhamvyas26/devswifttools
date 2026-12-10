@@ -1,0 +1,15 @@
+id: plate-tectonics-earthquakes
+category: science
+difficulty: medium
+type: choice
+question: What mostly causes earthquakes?
+options:
+  - The Moon's gravity
+  - Sudden movement of rocks along faults as tectonic plates shift
+  - Underground rivers
+  - Strong winds
+answer: 1
+hint: Stress builds, then releases.
+explanation: |
+  Earth's crust is broken into **tectonic plates** that move a few centimetres a year. Stress builds where they meet, and when rocks suddenly slip along a **fault**, the energy travels as seismic waves. Most quakes happen along plate boundaries such as the Pacific "Ring of Fire".
+author: shubhamvyas26

@@ -1,0 +1,15 @@
+id: magnet-poles
+category: science
+difficulty: easy
+type: choice
+question: What happens when you bring the north poles of two magnets together?
+options:
+  - They attract
+  - They repel
+  - Nothing
+  - They become one magnet
+answer: 1
+hint: Like poles...
+explanation: |
+  **Like poles repel and opposite poles attract.** Two north poles push each other away, while a north and a south pole pull together. A compass needle is a small magnet whose north end points toward Earth's magnetic north, which is actually a south magnetic pole.
+author: shubhamvyas26

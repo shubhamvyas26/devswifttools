@@ -1,0 +1,15 @@
+id: mitosis-result
+category: science
+difficulty: medium
+type: choice
+question: What does mitosis produce?
+options:
+  - Four cells with half the chromosomes
+  - Two genetically identical daughter cells
+  - One larger cell
+  - Sperm and egg cells
+answer: 1
+hint: It is used for growth and repair.
+explanation: |
+  **Mitosis** divides one cell into **two identical daughter cells**, each with the full set of chromosomes, for growth and repair. **Meiosis** produces four cells with half the chromosomes (sperm and eggs), shuffling genes for variety.
+author: shubhamvyas26

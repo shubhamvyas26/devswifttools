@@ -1,0 +1,15 @@
+id: quantum-entanglement
+category: science
+difficulty: hard
+type: choice
+question: What is quantum entanglement?
+options:
+  - Particles stuck together physically
+  - A link where measuring one particle's state instantly correlates with the other's, however far apart
+  - Faster-than-light messaging
+  - A chemical bond
+answer: 1
+hint: Correlations, but no usable signal.
+explanation: |
+  Entangled particles share one quantum state, so measurements on them are **correlated** beyond what classical physics allows, even far apart. It cannot send information faster than light. Experiments confirming this won Aspect, Clauser and Zeilinger the 2022 Nobel Prize in Physics.
+author: shubhamvyas26

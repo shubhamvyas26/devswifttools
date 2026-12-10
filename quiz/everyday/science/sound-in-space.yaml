@@ -1,0 +1,15 @@
+id: sound-in-space
+category: science
+difficulty: easy
+type: choice
+question: Why can't sound travel through space?
+options:
+  - Space is too cold
+  - Sound needs a medium such as air or water, and space is nearly a vacuum
+  - Sound is too slow
+  - Space is too dark
+answer: 1
+hint: Sound is a vibration of particles.
+explanation: |
+  **Sound** is a pressure wave passed from particle to particle, so it needs a **medium** such as air, water or solids. Space is almost empty, so there is nothing to carry the vibrations. Light and radio waves are electromagnetic and need no medium.
+author: shubhamvyas26

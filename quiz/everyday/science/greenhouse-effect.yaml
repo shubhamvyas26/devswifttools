@@ -1,0 +1,15 @@
+id: greenhouse-effect
+category: science
+difficulty: medium
+type: choice
+question: How does the greenhouse effect warm Earth?
+options:
+  - Gases block all sunlight
+  - Gases such as CO2 and water vapour absorb heat radiated by the surface and re-emit some back down
+  - Ozone heats the air
+  - The Sun gets closer
+answer: 1
+hint: Sunlight comes in; heat has trouble getting out.
+explanation: |
+  Sunlight warms the surface, which radiates **infrared**. **Greenhouse gases** absorb that infrared and re-emit part of it back down, keeping Earth about 33 °C warmer than it would be otherwise. Adding more of them, mainly by burning fossil fuels, strengthens the effect and warms the climate.
+author: shubhamvyas26

@@ -1,0 +1,15 @@
+id: acid-base-reaction
+category: science
+difficulty: medium
+type: choice
+question: What do you get when an acid reacts with a base?
+options:
+  - A gas and a metal
+  - A salt and water
+  - Only heat
+  - A stronger acid
+answer: 1
+hint: Neutralisation.
+explanation: |
+  An acid and a base **neutralise** each other to form a **salt and water**: hydrochloric acid plus sodium hydroxide gives sodium chloride (table salt) and water. Antacids work the same way, neutralising excess stomach acid.
+author: shubhamvyas26

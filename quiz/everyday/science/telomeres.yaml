@@ -1,0 +1,15 @@
+id: telomeres
+category: science
+difficulty: hard
+type: choice
+question: What are telomeres?
+options:
+  - Parts of the eye
+  - Protective caps of repeated DNA at the ends of chromosomes that shorten as cells divide
+  - Brain cells
+  - Proteins in muscles
+answer: 1
+hint: Like the plastic tips on shoelaces.
+explanation: |
+  **Telomeres** are repeated DNA sequences capping chromosome ends. They shorten with each division, and very short telomeres stop cells dividing, which is linked to ageing. The enzyme **telomerase** rebuilds them in stem cells and in many cancer cells.
+author: shubhamvyas26

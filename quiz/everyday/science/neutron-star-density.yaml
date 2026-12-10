@@ -1,0 +1,15 @@
+id: neutron-star-density
+category: science
+difficulty: hard
+type: choice
+question: Roughly how heavy would a teaspoon of neutron star material be on Earth?
+options:
+  - About a kilogram
+  - About a tonne
+  - Billions of tonnes
+  - About the same as water
+answer: 2
+hint: A city-sized ball with more mass than the Sun.
+explanation: |
+  A **neutron star** packs more than the Sun's mass into a sphere about 20 km across, so its density is around 10^17 kg per cubic metre. A teaspoon would weigh **billions of tonnes** on Earth. They form when massive stars collapse in supernovae.
+author: shubhamvyas26

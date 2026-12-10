@@ -1,0 +1,15 @@
+id: dna-bases
+category: science
+difficulty: medium
+type: choice
+question: Which base pairs with adenine in DNA?
+options:
+  - Cytosine
+  - Guanine
+  - Thymine
+  - Uracil
+answer: 2
+hint: A with T, C with G.
+explanation: |
+  In DNA, **adenine pairs with thymine** and cytosine with guanine, held together by hydrogen bonds. In RNA, uracil replaces thymine. This complementary pairing lets each strand act as a template when DNA is copied.
+author: shubhamvyas26

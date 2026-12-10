@@ -1,0 +1,15 @@
+id: planck-constant-units
+category: science
+difficulty: hard
+type: choice
+question: The energy of a photon is E = hf. What does f stand for?
+options:
+  - Force
+  - Frequency of the light
+  - Field strength
+  - Focal length
+answer: 1
+hint: Blue light carries more energy per photon than red.
+explanation: |
+  Planck's relation **E = hf** gives a photon's energy as Planck's constant times its **frequency**. Higher-frequency light, such as blue or ultraviolet, carries more energy per photon, which is why UV can damage DNA while red light cannot. Einstein used this to explain the photoelectric effect.
+author: shubhamvyas26

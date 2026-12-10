@@ -1,0 +1,15 @@
+id: herbivore-definition
+category: science
+difficulty: easy
+type: choice
+question: What does a herbivore eat?
+options:
+  - Only meat
+  - Only plants
+  - Both plants and meat
+  - Only insects
+answer: 1
+hint: Cows and rabbits are examples.
+explanation: |
+  A **herbivore** eats plants, a **carnivore** eats other animals, and an **omnivore**, such as humans or bears, eats both. Many herbivores have special digestive systems, like the cow's four-chambered stomach, to break down tough plant cellulose.
+author: shubhamvyas26

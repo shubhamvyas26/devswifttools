@@ -1,0 +1,15 @@
+id: ohms-law
+category: science
+difficulty: medium
+type: choice
+question: According to Ohm's law, what is the voltage across a 10-ohm resistor carrying 2 amps?
+options:
+  - 5 volts
+  - 12 volts
+  - 20 volts
+  - 0.2 volts
+answer: 2
+hint: V = I × R.
+explanation: |
+  **Ohm's law** states V = I × R: 2 A × 10 Ω = **20 V**. Rearranged, current I = V / R and resistance R = V / I. Power dissipated is V × I = 40 watts here.
+author: shubhamvyas26

@@ -1,0 +1,15 @@
+id: cell-powerhouse
+category: science
+difficulty: easy
+type: choice
+question: Which part of the cell is known as its powerhouse?
+options:
+  - Nucleus
+  - Mitochondrion
+  - Ribosome
+  - Cell wall
+answer: 1
+hint: It produces ATP.
+explanation: |
+  **Mitochondria** produce most of the cell's energy as **ATP** through cellular respiration. They have their own small DNA, inherited from the mother, evidence that they descend from bacteria that once lived inside other cells.
+author: shubhamvyas26

@@ -1,0 +1,15 @@
+id: higgs-boson
+category: science
+difficulty: hard
+type: choice
+question: The discovery of which particle was announced at CERN in 2012?
+options:
+  - The neutron
+  - The Higgs boson
+  - The graviton
+  - The quark
+answer: 1
+hint: Linked to how particles get mass.
+explanation: |
+  In 2012 the ATLAS and CMS experiments at the **Large Hadron Collider** announced the **Higgs boson**, confirming the Higgs field that gives fundamental particles their mass. Peter Higgs and François Englert received the 2013 Nobel Prize in Physics. The graviton remains hypothetical.
+author: shubhamvyas26

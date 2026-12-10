@@ -1,0 +1,15 @@
+id: speed-of-sound-vs-light
+category: science
+difficulty: medium
+type: choice
+question: During a thunderstorm, why do you see lightning before you hear thunder?
+options:
+  - Thunder happens later
+  - Light travels far faster than sound
+  - Your eyes are faster than your ears
+  - Thunder echoes first
+answer: 1
+hint: Count the seconds between them.
+explanation: |
+  The flash and the sound happen at the same moment, but light arrives almost instantly while sound travels about 343 m/s. Each **3 seconds** of delay means the strike is roughly 1 km away.
+author: shubhamvyas26

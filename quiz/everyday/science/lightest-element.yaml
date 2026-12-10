@@ -1,0 +1,15 @@
+id: lightest-element
+category: science
+difficulty: easy
+type: choice
+question: Which element is the lightest?
+options:
+  - Helium
+  - Hydrogen
+  - Lithium
+  - Oxygen
+answer: 1
+hint: Atomic number 1.
+explanation: |
+  **Hydrogen** has one proton and usually no neutrons, making it the lightest and most abundant element in the universe, about three-quarters of ordinary matter by mass. Stars shine by fusing hydrogen into helium.
+author: shubhamvyas26

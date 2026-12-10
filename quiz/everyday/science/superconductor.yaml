@@ -1,0 +1,15 @@
+id: superconductor
+category: science
+difficulty: hard
+type: choice
+question: What is special about a superconductor below its critical temperature?
+options:
+  - It becomes magnetic
+  - It conducts electricity with zero resistance and expels magnetic fields
+  - It turns into a gas
+  - It glows
+answer: 1
+hint: Think of MRI magnets and levitating trains.
+explanation: |
+  Below its critical temperature a **superconductor** has **zero electrical resistance**, so current flows without loss, and it expels magnetic fields (the **Meissner effect**). MRI scanners use superconducting magnets cooled by liquid helium; no room-temperature superconductor at normal pressure has been confirmed.
+author: shubhamvyas26

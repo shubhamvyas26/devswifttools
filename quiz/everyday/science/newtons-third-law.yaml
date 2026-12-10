@@ -1,0 +1,15 @@
+id: newtons-third-law
+category: science
+difficulty: medium
+type: choice
+question: Which statement is Newton's third law of motion?
+options:
+  - Force equals mass times acceleration
+  - For every action there is an equal and opposite reaction
+  - An object stays at rest unless acted on
+  - Energy is conserved
+answer: 1
+hint: Rockets rely on it.
+explanation: |
+  **Newton's third law**: when one object pushes on another, the second pushes back with an equal and opposite force. A rocket pushes exhaust backward and the exhaust pushes the rocket forward. F = ma is the second law, and inertia is the first.
+author: shubhamvyas26

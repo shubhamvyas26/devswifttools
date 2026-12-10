@@ -1,0 +1,15 @@
+id: photosynthesis-gas
+category: science
+difficulty: easy
+type: choice
+question: Which gas do plants take in for photosynthesis?
+options:
+  - Oxygen
+  - Nitrogen
+  - Carbon dioxide
+  - Hydrogen
+answer: 2
+hint: They release oxygen as a by-product.
+explanation: |
+  In **photosynthesis**, plants use light energy to turn **carbon dioxide** and water into glucose, releasing **oxygen**. It happens in chloroplasts, where chlorophyll absorbs mostly red and blue light, which is why leaves look green.
+author: shubhamvyas26

@@ -1,0 +1,15 @@
+id: conductor-insulator
+category: science
+difficulty: medium
+type: choice
+question: Which of these is a good electrical conductor?
+options:
+  - Rubber
+  - Glass
+  - Copper
+  - Dry wood
+answer: 2
+hint: Used in household wiring.
+explanation: |
+  Metals such as **copper** have free electrons that move easily, so they conduct electricity well; that is why wires are copper. Rubber, glass and dry wood are **insulators**, used to coat wires and protect people from shocks.
+author: shubhamvyas26

@@ -1,0 +1,15 @@
+id: kinetic-energy-formula
+category: science
+difficulty: medium
+type: choice
+question: If you double a car's speed, what happens to its kinetic energy?
+options:
+  - It doubles
+  - It quadruples
+  - It halves
+  - It stays the same
+answer: 1
+hint: Kinetic energy is ½mv².
+explanation: |
+  Kinetic energy is **½mv²**, so it grows with the **square** of speed: doubling speed gives four times the energy. That is why braking distance grows so quickly with speed and why crashes at higher speeds are much more destructive.
+author: shubhamvyas26

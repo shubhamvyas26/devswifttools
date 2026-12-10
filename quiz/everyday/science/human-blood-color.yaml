@@ -1,0 +1,15 @@
+id: human-blood-color
+category: science
+difficulty: easy
+type: choice
+question: What gives blood its red colour?
+options:
+  - Plasma
+  - Haemoglobin in red blood cells
+  - White blood cells
+  - Salt
+answer: 1
+hint: An iron-containing protein.
+explanation: |
+  **Haemoglobin**, the iron-containing protein in red blood cells, binds oxygen and is red. Blood is bright red when oxygenated and darker red when not. Veins only look blue because of how light passes through the skin.
+author: shubhamvyas26

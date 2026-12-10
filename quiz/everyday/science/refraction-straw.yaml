@@ -1,0 +1,15 @@
+id: refraction-straw
+category: science
+difficulty: medium
+type: choice
+question: Why does a straw in a glass of water look bent?
+options:
+  - The water bends the straw
+  - Light changes speed and direction as it passes from water to air (refraction)
+  - Reflection from the glass
+  - An optical illusion caused by the eye only
+answer: 1
+hint: Light slows down in water.
+explanation: |
+  Light travels more slowly in water than in air, so it **refracts**, changing direction at the surface. Your brain assumes light travels in straight lines, so the underwater part of the straw appears shifted. Lenses use the same effect to focus light.
+author: shubhamvyas26

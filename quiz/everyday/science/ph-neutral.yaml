@@ -1,0 +1,15 @@
+id: ph-neutral
+category: science
+difficulty: medium
+type: choice
+question: What is the pH of pure water at 25 °C?
+options:
+  - "0"
+  - "7"
+  - "10"
+  - "14"
+answer: 1
+hint: Neither acidic nor basic.
+explanation: |
+  Pure water at 25 °C has a pH of **7**, neutral. Lower values are acidic (lemon juice is about 2) and higher values are basic (bleach is about 12-13). The scale is logarithmic: each step is a tenfold change in hydrogen ion concentration.
+author: shubhamvyas26

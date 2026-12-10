@@ -1,0 +1,15 @@
+id: chirality
+category: science
+difficulty: hard
+type: choice
+question: What does it mean for a molecule to be chiral?
+options:
+  - It contains chlorine
+  - It cannot be superimposed on its mirror image, like a left and right hand
+  - It has no charge
+  - It is a ring
+answer: 1
+hint: Handedness.
+explanation: |
+  A **chiral** molecule exists in two mirror-image forms (enantiomers) that cannot be overlapped, like hands. They can behave very differently in the body: one form of thalidomide eased morning sickness while the other caused birth defects, which changed drug regulation.
+author: shubhamvyas26

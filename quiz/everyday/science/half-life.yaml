@@ -1,0 +1,15 @@
+id: half-life
+category: science
+difficulty: medium
+type: choice
+question: A radioactive sample has a half-life of 10 years. What fraction remains after 30 years?
+options:
+  - One half
+  - One third
+  - One eighth
+  - None
+answer: 2
+hint: Halve it three times.
+explanation: |
+  Every **half-life**, half the remaining atoms decay. After 30 years, three half-lives: ½ × ½ × ½ = **1/8** remains. Decay is random for each atom, but over huge numbers of atoms the rate is extremely predictable.
+author: shubhamvyas26

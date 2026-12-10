@@ -1,0 +1,15 @@
+id: evolution-natural-selection
+category: science
+difficulty: medium
+type: choice
+question: What is natural selection?
+options:
+  - Animals choosing to change
+  - Individuals with traits better suited to their environment tend to survive and reproduce more, so those traits become more common
+  - Random extinction
+  - Humans breeding animals
+answer: 1
+hint: Proposed by Darwin and Wallace.
+explanation: |
+  **Natural selection**, described by Charles Darwin and Alfred Russel Wallace, works on inherited variation: traits that improve survival and reproduction are passed on more often. Over many generations populations adapt, and new species can form.
+author: shubhamvyas26

@@ -1,0 +1,15 @@
+id: ozone-layer
+category: science
+difficulty: hard
+type: choice
+question: Which treaty is helping the ozone layer recover, and which chemicals had damaged it?
+options:
+  - The Paris Agreement; carbon dioxide
+  - The Montreal Protocol; chlorofluorocarbons (CFCs)
+  - The Kyoto Protocol; methane
+  - The Geneva Convention; nitrogen
+answer: 1
+hint: An international treaty from 1987.
+explanation: |
+  **CFCs** from fridges and aerosols released chlorine in the stratosphere that destroys ozone, creating the Antarctic ozone hole. The **Montreal Protocol** (1987) phased them out, and the ozone layer is expected to recover to 1980 levels around the middle of this century.
+author: shubhamvyas26

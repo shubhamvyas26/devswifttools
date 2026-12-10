@@ -1,0 +1,15 @@
+id: water-formula
+category: science
+difficulty: easy
+type: choice
+question: What is the chemical formula for water?
+options:
+  - CO2
+  - H2O
+  - O2
+  - NaCl
+answer: 1
+hint: Two hydrogens, one oxygen.
+explanation: |
+  A water molecule has **two hydrogen atoms** bonded to **one oxygen atom**: H2O. Its bent shape makes it polar, which explains why water dissolves so many substances and has an unusually high boiling point for its size.
+author: shubhamvyas26

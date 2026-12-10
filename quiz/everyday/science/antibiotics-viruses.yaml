@@ -1,0 +1,15 @@
+id: antibiotics-viruses
+category: science
+difficulty: medium
+type: choice
+question: Why don't antibiotics work against the common cold?
+options:
+  - Colds are too mild
+  - Colds are caused by viruses, and antibiotics target bacteria
+  - Antibiotics only work in children
+  - The cold virus is too big
+answer: 1
+hint: Different kinds of germ.
+explanation: |
+  Antibiotics attack structures and processes found in **bacteria**, such as their cell walls. Colds are caused by **viruses**, which have none of these and replicate inside our cells. Unnecessary antibiotic use also drives **antibiotic resistance**.
+author: shubhamvyas26

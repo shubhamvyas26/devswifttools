@@ -1,0 +1,15 @@
+id: avogadro-number
+category: science
+difficulty: hard
+type: choice
+question: Approximately what is Avogadro's number?
+options:
+  - 6.02 × 10^23
+  - 3.00 × 10^8
+  - "9.81"
+  - 1.60 × 10^-19
+answer: 0
+hint: The number of particles in a mole.
+explanation: |
+  Avogadro's number, about **6.022 × 10^23**, is the number of particles in one **mole**, linking atomic masses to grams: 12 g of carbon-12 has about that many atoms. 3.00 × 10^8 m/s is light's speed, 9.81 m/s² is gravity, and 1.60 × 10^-19 C is the electron's charge.
+author: shubhamvyas26

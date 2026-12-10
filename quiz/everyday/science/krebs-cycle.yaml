@@ -1,0 +1,15 @@
+id: krebs-cycle
+category: science
+difficulty: hard
+type: choice
+question: Where in the cell does the citric acid (Krebs) cycle take place?
+options:
+  - Nucleus
+  - Mitochondrial matrix
+  - Cell membrane
+  - Ribosomes
+answer: 1
+hint: Inside the powerhouse.
+explanation: |
+  The **citric acid cycle** runs in the **mitochondrial matrix**. It oxidises acetyl-CoA from food, releasing CO2 and loading carriers (NADH, FADH2) that feed the electron transport chain on the inner membrane, where most ATP is made.
+author: shubhamvyas26

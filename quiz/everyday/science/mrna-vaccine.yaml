@@ -1,0 +1,15 @@
+id: mrna-vaccine
+category: science
+difficulty: hard
+type: choice
+question: How do mRNA vaccines work?
+options:
+  - They inject a weakened virus
+  - They deliver instructions so your cells briefly make a harmless viral protein, which trains the immune system
+  - They change your DNA
+  - They contain antibodies
+answer: 1
+hint: The message is temporary.
+explanation: |
+  **mRNA vaccines** carry a messenger RNA, protected in lipid nanoparticles, that tells cells to make a viral protein such as the coronavirus spike. The immune system learns to recognise it. The mRNA never enters the nucleus and breaks down within days. Katalin Karikó and Drew Weissman won the 2023 Nobel Prize for the underlying work.
+author: shubhamvyas26

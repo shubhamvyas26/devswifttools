@@ -1,0 +1,15 @@
+id: states-of-matter
+category: science
+difficulty: easy
+type: choice
+question: Which are the three common states of matter in everyday life?
+options:
+  - Solid, liquid, gas
+  - Hot, warm, cold
+  - Metal, wood, plastic
+  - Atom, molecule, cell
+answer: 0
+hint: Think of ice, water and steam.
+explanation: |
+  Everyday matter is **solid**, **liquid** or **gas**: ice, water and steam are the same substance in different states. **Plasma**, an ionised gas found in stars and lightning, is often called the fourth state.
+author: shubhamvyas26

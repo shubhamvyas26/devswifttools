@@ -1,0 +1,15 @@
+id: enzyme-role
+category: science
+difficulty: medium
+type: choice
+question: What do enzymes do?
+options:
+  - Store genetic information
+  - Speed up chemical reactions without being used up
+  - Carry oxygen
+  - Fight infections directly
+answer: 1
+hint: Biological catalysts.
+explanation: |
+  **Enzymes** are proteins (and some RNAs) that act as **catalysts**, lowering the energy needed for reactions so they run millions of times faster. Each fits its substrate like a lock and key. Heat and pH changes can denature them, which is why high fevers are dangerous.
+author: shubhamvyas26

@@ -1,0 +1,15 @@
+id: crispr
+category: science
+difficulty: hard
+type: choice
+question: What is CRISPR-Cas9 used for?
+options:
+  - Measuring earthquakes
+  - Editing DNA at precise locations
+  - Detecting dark matter
+  - Making vaccines from eggs
+answer: 1
+hint: Molecular scissors guided by RNA.
+explanation: |
+  **CRISPR-Cas9** uses a guide RNA to lead the Cas9 enzyme to a matching DNA sequence, where it cuts; the cell's repair then disables or alters the gene. Adapted from a bacterial immune system, it earned Emmanuelle Charpentier and Jennifer Doudna the 2020 Nobel Prize in Chemistry.
+author: shubhamvyas26

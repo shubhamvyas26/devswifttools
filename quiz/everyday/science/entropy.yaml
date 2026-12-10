@@ -1,0 +1,15 @@
+id: entropy
+category: science
+difficulty: hard
+type: choice
+question: According to the second law of thermodynamics, what happens to the entropy of an isolated system over time?
+options:
+  - It decreases
+  - It stays the same or increases
+  - It always drops to zero
+  - It oscillates
+answer: 1
+hint: Disorder tends to grow.
+explanation: |
+  The **second law** says the total **entropy** of an isolated system never decreases: heat flows from hot to cold, and energy spreads out. Local order, like a living cell or a freezer, is possible only by increasing entropy elsewhere.
+author: shubhamvyas26

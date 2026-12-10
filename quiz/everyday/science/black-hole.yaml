@@ -1,0 +1,15 @@
+id: black-hole
+category: science
+difficulty: medium
+type: choice
+question: What is a black hole?
+options:
+  - A hole in space with nothing in it
+  - A region where gravity is so strong that nothing, not even light, can escape
+  - A dead planet
+  - A dark cloud of gas
+answer: 1
+hint: Its boundary is the event horizon.
+explanation: |
+  A **black hole** forms when mass is squeezed into a tiny region, for example when a massive star collapses. Inside the **event horizon**, escape would require moving faster than light. In 2019 the Event Horizon Telescope produced the first image of one, in galaxy M87.
+author: shubhamvyas26

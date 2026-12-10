@@ -1,0 +1,15 @@
+id: rainbow-cause
+category: science
+difficulty: easy
+type: choice
+question: What causes a rainbow?
+options:
+  - Clouds reflecting the sea
+  - Sunlight being refracted, reflected and dispersed by water droplets
+  - Pollution in the air
+  - Moonlight
+answer: 1
+hint: Different colours bend by different amounts.
+explanation: |
+  Sunlight entering raindrops is **refracted**, reflected inside the drop and refracted again as it leaves. Each wavelength bends a slightly different amount (**dispersion**), splitting white light into colours. You see a rainbow with the sun behind you.
+author: shubhamvyas26

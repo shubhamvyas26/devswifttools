@@ -1,0 +1,15 @@
+id: gravity-discoverer
+category: science
+difficulty: easy
+type: choice
+question: Who formulated the law of universal gravitation?
+options:
+  - Albert Einstein
+  - Isaac Newton
+  - Galileo Galilei
+  - Nikola Tesla
+answer: 1
+hint: The story involves an apple.
+explanation: |
+  **Isaac Newton** published the law of universal gravitation in 1687 in the *Principia*: every mass attracts every other with a force proportional to their masses and inversely proportional to the square of the distance. Einstein's general relativity later refined it.
+author: shubhamvyas26
