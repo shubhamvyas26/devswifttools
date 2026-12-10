@@ -1,0 +1,14 @@
+{
+  "name": "devswifttools-community",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test scripts/*.test.mjs",
+    "quiz": "node scripts/build-quiz.mjs",
+    "quiz:check": "node scripts/build-quiz.mjs --check",
+    "quiz:run": "node scripts/run-code.mjs"
+  },
+  "dependencies": {
+    "yaml": "^2.8.2"
+  }
+}
