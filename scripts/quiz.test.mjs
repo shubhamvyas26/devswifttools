@@ -68,3 +68,17 @@ test('buildQuiz finds duplicate questions and ids', () => {
   assert.ok(errors.some((e) => /duplicate question/.test(e)), errors.join('\n'));
   assert.ok(errors.some((e) => /also used by/.test(e)), errors.join('\n'));
 });
+
+import { execFileSync } from 'node:child_process';
+import { runSnippet, matchesAnswer } from './run-code.mjs';
+const hasGo = (() => { try { execFileSync('go', ['version']); return true; } catch { return false; } })();
+
+test('runSnippet runs JavaScript', async () => assert.equal((await runSnippet('javascript', 'console.log([1,2,3].at(-1))')).out, '3'));
+test('runSnippet runs Go, deadlock included', { skip: !hasGo }, async () =>
+  assert.match((await runSnippet('go', 'package main\nfunc main(){ var ch chan int; ch <- 1 }')).out, /all goroutines are asleep/));
+test('runSnippet stops a runaway snippet', async () => assert.rejects(runSnippet('javascript', 'for(;;){}', 500), /timed out/));
+test('matchesAnswer compares the real output', () => {
+  assert.equal(matchesAnswer('fatal error: all goroutines are asleep - deadlock!\n\ngoroutine 1 [chan send (nil chan)]:', 'Blocks forever (fatal error: all goroutines are asleep - deadlock!)'), true);
+  assert.equal(matchesAnswer('3', '2'), false);
+  assert.equal(matchesAnswer('1\n2\n3', '1 2 3'), true);
+});
