@@ -1,0 +1,27 @@
+id: string-len-bytes
+category: go
+difficulty: easy
+type: output
+question: What does this program print?
+code: |
+  package main
+
+  import (
+    "fmt"
+  )
+
+  func main() {
+    fmt.Println(len("héllo"))
+  }
+lang: go
+options:
+  - "5"
+  - "6"
+  - "10"
+  - "4"
+answer: 1
+hint: "`len` on a string does not count characters."
+explanation: |
+  `len` on a string returns the number of **bytes**, not characters. Go source is UTF-8, and `é` takes two bytes, so `"héllo"` is 6 bytes long. To count characters (runes) use `utf8.RuneCountInString(s)` or `len([]rune(s))`, which give 5.
+learn: /learn/go
+author: shubhamvyas26

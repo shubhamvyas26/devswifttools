@@ -1,0 +1,33 @@
+id: nil-pointer-in-interface
+category: go
+difficulty: medium
+type: output
+question: What does this program print?
+code: |
+  package main
+
+  import (
+    "fmt"
+  )
+
+  type MyErr struct{}
+
+  func (*MyErr) Error() string { return "boom" }
+
+  func main() {
+    var p *MyErr
+    var err error = p
+    fmt.Println(p == nil, err == nil)
+  }
+lang: go
+options:
+  - true true
+  - true false
+  - false false
+  - false true
+answer: 1
+hint: "An interface value has two parts: a type and a value."
+explanation: |
+  An interface is `nil` only when **both** its type and its value are nil. Assigning a nil `*MyErr` to `err` gives the interface a type (`*MyErr`) with a nil value, so `err == nil` is **false** while `p == nil` is true. This is why functions should `return nil` directly, not a nil typed pointer.
+learn: /learn/go
+author: shubhamvyas26

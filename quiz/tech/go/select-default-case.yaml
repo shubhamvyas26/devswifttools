@@ -1,0 +1,16 @@
+id: select-default-case
+category: go
+difficulty: medium
+type: choice
+question: What does a `default` case do in a `select` statement?
+options:
+  - Runs after all other cases have run
+  - Runs immediately if no other case is ready, so `select` never blocks
+  - Runs only when a channel is closed
+  - Sets a timeout of one second
+answer: 1
+hint: Without `default`, `select` waits.
+explanation: |
+  A `select` with a `default` case is **non-blocking**: if no channel operation is ready right now, `default` runs. Without `default`, `select` blocks until some case is ready. This is how you write "try to send, and skip it if the channel is full".
+learn: /learn/go
+author: shubhamvyas26

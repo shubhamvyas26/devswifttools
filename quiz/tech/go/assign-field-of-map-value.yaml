@@ -1,0 +1,16 @@
+id: assign-field-of-map-value
+category: go
+difficulty: hard
+type: choice
+question: 'With `m := map[string]Point{"a": {1, 2}}`, what does `m["a"].X = 5` do?'
+options:
+  - Sets X to 5
+  - Panics at run time
+  - 'Compile error: cannot assign to struct field m["a"].X in map'
+  - Changes a copy and has no effect
+answer: 2
+hint: Map values are not addressable.
+explanation: |
+  Map elements are **not addressable**, because the map may move them when it grows, so assigning to a field of a struct stored in a map is a **compile error**. Copy, change and store it back (`p := m["a"]; p.X = 5; m["a"] = p`), or store pointers: `map[string]*Point`.
+learn: /learn/go
+author: shubhamvyas26

@@ -1,0 +1,16 @@
+id: gofmt
+category: go
+difficulty: easy
+type: choice
+question: Which command formats Go source code in the standard style?
+options:
+  - "`go lint`"
+  - "`go fmt`"
+  - "`go style`"
+  - "`go tidy`"
+answer: 1
+hint: It runs the tool `gofmt` over your packages.
+explanation: |
+  `go fmt` runs **gofmt** on the packages you name and rewrites the files in the one official style: tabs for indentation, aligned comments, sorted imports within groups. Because almost all Go code is formatted the same way, there are no style debates. `go mod tidy` is about dependencies, not formatting.
+learn: /learn/go
+author: shubhamvyas26

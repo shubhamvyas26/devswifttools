@@ -1,0 +1,31 @@
+id: clear-builtin
+category: go
+difficulty: medium
+type: output
+question: What does this program print?
+code: |
+  package main
+
+  import (
+    "fmt"
+  )
+
+  func main() {
+    m := map[string]int{"a": 1, "b": 2}
+    s := []int{1, 2, 3}
+    clear(m)
+    clear(s)
+    fmt.Println(len(m), s)
+  }
+lang: go
+options:
+  - 0 []
+  - 0 [0 0 0]
+  - 2 [0 0 0]
+  - "Compile error: clear is undefined"
+answer: 1
+hint: "`clear` treats maps and slices differently."
+explanation: |
+  The **`clear`** built-in (Go 1.21) deletes every entry of a **map**, so `len(m)` becomes 0. For a **slice** it sets every element to the zero value but keeps the length, so `s` is `[0 0 0]`. To empty a slice instead, reslice it: `s = s[:0]`.
+learn: /learn/go
+author: shubhamvyas26

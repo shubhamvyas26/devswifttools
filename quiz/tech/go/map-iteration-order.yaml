@@ -1,0 +1,16 @@
+id: map-iteration-order
+category: go
+difficulty: medium
+type: choice
+question: In what order does `for k, v := range m` visit the entries of a map?
+options:
+  - Insertion order
+  - Sorted by key
+  - Unspecified, and it can change between runs
+  - Reverse insertion order
+answer: 2
+hint: The runtime deliberately avoids giving you a guarantee here.
+explanation: |
+  Map iteration order is **unspecified**, and the runtime randomises it so code cannot come to depend on it. To visit entries in a stable order, collect the keys, sort them (`slices.Sorted(maps.Keys(m))` since Go 1.23), and range over the sorted keys.
+learn: /learn/go
+author: shubhamvyas26

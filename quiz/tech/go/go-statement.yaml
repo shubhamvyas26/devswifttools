@@ -1,0 +1,16 @@
+id: go-statement
+category: go
+difficulty: easy
+type: choice
+question: What does the statement `go work()` do?
+options:
+  - Calls `work` and waits for it to finish
+  - Runs `work` in a new goroutine and carries on immediately
+  - Starts a new OS process
+  - Schedules `work` to run when `main` returns
+answer: 1
+hint: Think of it as "start this, don't wait".
+explanation: |
+  The `go` keyword starts the call in a new **goroutine**, a lightweight thread managed by the Go runtime, and the current function continues without waiting. If `main` returns, the program ends even if goroutines are still running, so you coordinate them with channels, `sync.WaitGroup` or similar.
+learn: /learn/go
+author: shubhamvyas26

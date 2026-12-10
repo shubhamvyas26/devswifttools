@@ -1,0 +1,16 @@
+id: struct-embedding
+category: go
+difficulty: medium
+type: choice
+question: If `type Admin struct { User }` and `User` has a method `Name()`, what does `admin.Name()` do?
+options:
+  - "A compile error: Admin has no method Name"
+  - Calls `admin.User.Name()`
+  - Calls `Name` on a new zero `User`
+  - Admin inherits from User like a class
+answer: 1
+hint: Embedded fields promote their methods.
+explanation: |
+  **Embedding** a type promotes its fields and methods to the outer struct, so `admin.Name()` is shorthand for `admin.User.Name()`. It is composition, not inheritance: the method still receives the `User`, not the `Admin`, and `Admin` is not a `User` for type checks. `Admin` does satisfy interfaces that `User`'s promoted methods satisfy.
+learn: /learn/go
+author: shubhamvyas26

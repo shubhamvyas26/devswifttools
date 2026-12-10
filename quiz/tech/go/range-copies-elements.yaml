@@ -1,0 +1,33 @@
+id: range-copies-elements
+category: go
+difficulty: medium
+type: output
+question: What does this program print?
+code: |
+  package main
+
+  import (
+    "fmt"
+  )
+
+  type T struct{ n int }
+
+  func main() {
+    ts := []T{{1}, {2}}
+    for _, t := range ts {
+      t.n *= 10
+    }
+    fmt.Println(ts)
+  }
+lang: go
+options:
+  - "[{10} {20}]"
+  - "[{1} {2}]"
+  - "[{10} {2}]"
+  - Compile error
+answer: 1
+hint: What is `t` on each iteration?
+explanation: |
+  In `for _, t := range ts`, `t` is a **copy** of each element, so changing `t.n` does not touch the slice and it prints `[{1} {2}]`. To modify elements in place, index the slice: `for i := range ts { ts[i].n *= 10 }`.
+learn: /learn/go
+author: shubhamvyas26

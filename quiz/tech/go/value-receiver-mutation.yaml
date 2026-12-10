@@ -1,0 +1,23 @@
+id: value-receiver-mutation
+category: go
+difficulty: medium
+type: bug
+question: Calling `c.Inc()` never changes `c.n`. What is wrong?
+code: |
+  type Counter struct{ n int }
+
+  func (c Counter) Inc() {
+    c.n++
+  }
+lang: go
+options:
+  - "`n` must be exported as `N`"
+  - "`Inc` has a value receiver, so it changes a copy"
+  - "`++` does not work on struct fields"
+  - The method must return the counter
+answer: 1
+hint: What exactly does `c` refer to inside the method?
+explanation: |
+  A **value receiver** `(c Counter)` gets a copy of the struct, so `c.n++` changes the copy and the caller's counter stays the same. Use a **pointer receiver** `(c *Counter)` for methods that modify state. A good rule: if any method needs a pointer receiver, give all of the type's methods pointer receivers.
+learn: /learn/go
+author: shubhamvyas26

@@ -1,0 +1,30 @@
+id: append-shares-backing-array
+category: go
+difficulty: medium
+type: output
+question: What does this program print?
+code: |
+  package main
+
+  import (
+    "fmt"
+  )
+
+  func main() {
+    a := []int{1, 2, 3, 4}
+    b := a[:2]
+    b = append(b, 9)
+    fmt.Println(a)
+  }
+lang: go
+options:
+  - "[1 2 3 4]"
+  - "[1 2 9 4]"
+  - "[1 2 9]"
+  - "[1 2 3 4 9]"
+answer: 1
+hint: How much capacity does `b` have?
+explanation: |
+  `b := a[:2]` has length 2 but **capacity 4**, because it shares `a`'s backing array. `append` has room, so it writes `9` into index 2 of that same array instead of allocating. `a` sees the change: `[1 2 9 4]`. Use `slices.Clone` or a full slice expression `a[:2:2]` to stop sharing.
+learn: /learn/go
+author: shubhamvyas26

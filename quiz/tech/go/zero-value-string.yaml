@@ -1,0 +1,16 @@
+id: zero-value-string
+category: go
+difficulty: easy
+type: choice
+question: What does `var s string` hold before you assign anything?
+options:
+  - nil
+  - An empty string ""
+  - A single space
+  - It does not compile without a value
+answer: 1
+hint: Strings are values in Go, not pointers.
+explanation: |
+  A string's zero value is the empty string `""`. A Go `string` is a value type and can never be `nil`; comparing a string to `nil` is a compile error. That is why checking `s == ""` is the idiomatic way to test for "no text".
+learn: /learn/go
+author: shubhamvyas26

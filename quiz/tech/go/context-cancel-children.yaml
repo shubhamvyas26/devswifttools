@@ -1,0 +1,16 @@
+id: context-cancel-children
+category: go
+difficulty: hard
+type: choice
+question: You cancel a parent `context.Context`. What happens to contexts derived from it with `WithTimeout` or `WithCancel`?
+options:
+  - Nothing, each child has its own lifetime
+  - They are all cancelled too
+  - Only the most recent child is cancelled
+  - They are cancelled after their own timeouts expire
+answer: 1
+hint: Contexts form a tree.
+explanation: |
+  Contexts form a **tree**: cancelling a parent cancels every context derived from it, and their `Done` channels close. Cancelling a child never affects the parent. Always call the `cancel` function returned by `WithCancel`/`WithTimeout` (usually with `defer`), or the child's resources stay alive until the parent ends.
+learn: /learn/go
+author: shubhamvyas26

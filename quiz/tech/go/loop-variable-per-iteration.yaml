@@ -1,0 +1,33 @@
+id: loop-variable-per-iteration
+category: go
+difficulty: medium
+type: output
+question: With Go 1.22 or later, what does this program print?
+code: |
+  package main
+
+  import (
+    "fmt"
+  )
+
+  func main() {
+    var fs []func()
+    for i := 0; i < 3; i++ {
+      fs = append(fs, func() { fmt.Print(i) })
+    }
+    for _, f := range fs {
+      f()
+    }
+  }
+lang: go
+options:
+  - "012"
+  - "333"
+  - "222"
+  - "000"
+answer: 0
+hint: Go 1.22 changed what a loop variable is.
+explanation: |
+  Since **Go 1.22**, each iteration of a `for` loop gets its **own copy** of the loop variable, so each closure captures a different `i` and it prints `012`. Before 1.22 all closures shared one `i` and printed `333`, a classic bug. The new behaviour applies to modules that declare `go 1.22` or later.
+learn: /learn/go
+author: shubhamvyas26

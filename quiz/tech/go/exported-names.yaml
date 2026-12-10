@@ -1,0 +1,16 @@
+id: exported-names
+category: go
+difficulty: easy
+type: choice
+question: How does Go decide whether a function can be used from another package?
+options:
+  - The `public` keyword
+  - Its name starts with a capital letter
+  - It is listed in an `export` block
+  - It is in a file named `api.go`
+answer: 1
+hint: Look at the first letter of `fmt.Println`.
+explanation: |
+  Go has no `public` or `private` keywords. A name is **exported** when it starts with an upper-case letter (`Println`, `Reader`) and unexported when it starts with a lower-case letter. The rule applies to functions, types, struct fields, methods, constants and variables alike.
+learn: /learn/go
+author: shubhamvyas26

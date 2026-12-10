@@ -1,0 +1,16 @@
+id: unused-import
+category: go
+difficulty: easy
+type: choice
+question: What happens if a Go file imports a package it never uses?
+options:
+  - Nothing, it is ignored
+  - A warning at build time
+  - A compile error
+  - The package is loaded lazily at run time
+answer: 2
+hint: Go is strict about unused things.
+explanation: |
+  An unused import is a **compile error** ("imported and not used"), and so is an unused local variable. The rule keeps builds fast and code tidy. If you need a package only for its side effects (its `init` functions), import it with the blank identifier: `import _ "image/png"`.
+learn: /learn/go
+author: shubhamvyas26

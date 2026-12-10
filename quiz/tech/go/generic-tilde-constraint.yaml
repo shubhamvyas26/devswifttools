@@ -1,0 +1,16 @@
+id: generic-tilde-constraint
+category: go
+difficulty: hard
+type: choice
+question: In a type constraint, what does `~int` mean?
+options:
+  - Any integer type
+  - Exactly `int` and nothing else
+  - Any type whose underlying type is `int`
+  - The bitwise NOT of int
+answer: 2
+hint: Think of `type UserID int`.
+explanation: |
+  `~int` matches every type whose **underlying type** is `int`, such as `type UserID int`. A plain `int` in a constraint matches only `int` itself. Constraints like `cmp.Ordered` use `~` throughout so generic functions work on your own named types too.
+learn: /learn/go
+author: shubhamvyas26

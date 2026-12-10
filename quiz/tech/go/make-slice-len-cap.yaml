@@ -1,0 +1,28 @@
+id: make-slice-len-cap
+category: go
+difficulty: easy
+type: output
+question: What does this program print?
+code: |
+  package main
+
+  import (
+    "fmt"
+  )
+
+  func main() {
+    s := make([]int, 3, 10)
+    fmt.Println(len(s), cap(s))
+  }
+lang: go
+options:
+  - 3 10
+  - 10 3
+  - 3 3
+  - 0 10
+answer: 0
+hint: make takes the type, then the length, then the capacity.
+explanation: |
+  `make([]int, 3, 10)` creates a slice with **length 3** (three zeroed elements you can index right now) backed by an array with **capacity 10** (room to `append` seven more without reallocating). `len` reports the first, `cap` the second, so it prints `3 10`.
+learn: /learn/go
+author: shubhamvyas26

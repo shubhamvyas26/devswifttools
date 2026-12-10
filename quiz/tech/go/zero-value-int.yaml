@@ -1,0 +1,16 @@
+id: zero-value-int
+category: go
+difficulty: easy
+type: choice
+question: What is the value of `n` after `var n int`?
+options:
+  - "0"
+  - nil
+  - Undefined until assigned
+  - "-1"
+answer: 0
+hint: Go never leaves a variable uninitialised.
+explanation: |
+  Every variable in Go starts at its type's **zero value**: `0` for numbers, `""` for strings, `false` for bools, and `nil` for pointers, slices, maps, channels, functions and interfaces. There is no "undefined" state, which is why `var n int` is ready to use straight away.
+learn: /learn/go
+author: shubhamvyas26

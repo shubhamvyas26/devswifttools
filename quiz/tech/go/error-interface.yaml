@@ -1,0 +1,16 @@
+id: error-interface
+category: go
+difficulty: easy
+type: choice
+question: What is the built-in `error` type?
+options:
+  - A struct with a `Message` field
+  - An interface with one method, `Error() string`
+  - An alias for `string`
+  - An exception class
+answer: 1
+hint: Anything with the right method can be an error.
+explanation: |
+  `error` is a predeclared **interface**: `type error interface { Error() string }`. Any type with an `Error() string` method is an error. Functions return errors as ordinary values (usually the last result), and callers check `if err != nil`, rather than catching exceptions.
+learn: /learn/go
+author: shubhamvyas26

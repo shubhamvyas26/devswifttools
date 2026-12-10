@@ -1,0 +1,28 @@
+id: goroutine-leak-on-timeout
+category: go
+difficulty: hard
+type: bug
+question: Under load this function slowly leaks goroutines. Why?
+code: |
+  func fetch(ctx context.Context) (string, error) {
+    ch := make(chan string)
+    go func() { ch <- slowCall() }()
+    select {
+    case s := <-ch:
+      return s, nil
+    case <-ctx.Done():
+      return "", ctx.Err()
+    }
+  }
+lang: go
+options:
+  - "`select` cannot wait on `ctx.Done()`"
+  - On timeout nobody receives from the unbuffered `ch`, so the goroutine blocks forever on its send
+  - "`slowCall` runs twice"
+  - "`ctx.Err()` is always nil"
+answer: 1
+hint: Follow the goroutine after the context times out.
+explanation: |
+  When the context wins, `fetch` returns and nothing ever reads `ch`. The goroutine finishes `slowCall` and then **blocks forever** on `ch <- ...` because the channel is unbuffered, so it is never collected. Make the channel buffered with room for one value, `make(chan string, 1)`, so the send always completes.
+learn: /learn/go
+author: shubhamvyas26

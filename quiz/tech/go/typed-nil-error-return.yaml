@@ -1,0 +1,29 @@
+id: typed-nil-error-return
+category: go
+difficulty: hard
+type: bug
+question: "`err != nil` is always true after calling `check`, even when it succeeds. Why?"
+code: |
+  type ValidationError struct{ Field string }
+
+  func (e *ValidationError) Error() string { return e.Field + " is invalid" }
+
+  func check(ok bool) error {
+    var err *ValidationError
+    if !ok {
+      err = &ValidationError{Field: "name"}
+    }
+    return err
+  }
+lang: go
+options:
+  - "`Error` needs a value receiver"
+  - It returns a nil `*ValidationError` wrapped in a non-nil `error` interface
+  - "`err` is shadowed"
+  - Struct errors cannot be compared with nil
+answer: 1
+hint: What are the type and the value inside the returned interface?
+explanation: |
+  Returning `err` converts a nil `*ValidationError` to the `error` interface. The interface then holds a **type** (`*ValidationError`) and a nil value, and an interface with a type is **not nil**. Return the literal `nil` on success: `if ok { return nil }`. Declaring the variable as `error` avoids this too.
+learn: /learn/go
+author: shubhamvyas26

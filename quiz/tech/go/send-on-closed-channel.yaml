@@ -1,0 +1,16 @@
+id: send-on-closed-channel
+category: go
+difficulty: medium
+type: choice
+question: What happens when a goroutine sends on a channel that has been closed?
+options:
+  - The value is silently dropped
+  - The send blocks forever
+  - It panics
+  - It reopens the channel
+answer: 2
+hint: Closing is a signal from the sender side.
+explanation: |
+  Sending on a closed channel **panics** ("send on closed channel"), and so does closing a channel twice. That is why the rule of thumb is that only the **sender** closes a channel, and only when it is sure no more sends will happen. Receivers never need to close.
+learn: /learn/go
+author: shubhamvyas26

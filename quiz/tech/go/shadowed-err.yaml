@@ -1,0 +1,28 @@
+id: shadowed-err
+category: go
+difficulty: hard
+type: bug
+question: The function returns nil even when `save` fails. Why?
+code: |
+  func run() error {
+    var err error
+    if ready() {
+      data, err := load()
+      if err == nil {
+        err = save(data)
+      }
+    }
+    return err
+  }
+lang: go
+options:
+  - "`save` cannot return an error"
+  - "`:=` inside the `if` declares a new `err` that hides the outer one"
+  - "`var err error` is not allowed"
+  - "`return err` must be `return nil`"
+answer: 1
+hint: How many variables named `err` are there?
+explanation: |
+  `data, err := load()` declares a **new** `err` scoped to the `if` block, which **shadows** the outer one. `save`'s error goes into the inner variable and is lost when the block ends, so `run` returns the outer `err`, still nil. Declare `data` with `var` and use `=`, or return inside the block. The `shadow` vet analyzer catches this.
+learn: /learn/go
+author: shubhamvyas26

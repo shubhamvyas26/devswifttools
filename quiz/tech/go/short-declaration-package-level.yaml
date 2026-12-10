@@ -1,0 +1,16 @@
+id: short-declaration-package-level
+category: go
+difficulty: easy
+type: choice
+question: Where can you use the short variable declaration `x := 1`?
+options:
+  - Anywhere, including at package level
+  - Only inside functions
+  - Only inside `for` loops
+  - Only for constants
+answer: 1
+hint: At package level every statement must start with a keyword.
+explanation: |
+  `:=` is only allowed **inside function bodies**. At package level every declaration must begin with a keyword such as `var`, `const`, `func` or `type`, so you write `var x = 1` there instead. Inside functions `:=` declares and initialises in one step, inferring the type.
+learn: /learn/go
+author: shubhamvyas26

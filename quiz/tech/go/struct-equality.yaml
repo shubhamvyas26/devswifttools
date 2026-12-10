@@ -1,0 +1,16 @@
+id: struct-equality
+category: go
+difficulty: medium
+type: choice
+question: When can two values of the same struct type be compared with `==`?
+options:
+  - Always
+  - Only if the struct has no pointer fields
+  - Only if every field type is comparable
+  - Never, you must write an `Equal` method
+answer: 2
+hint: Which field types cannot be compared with `==`?
+explanation: |
+  Structs are comparable when **all their fields are comparable**; `==` then compares field by field. Slices, maps and functions are not comparable, so a struct containing one of them fails to compile with `==`. Pointers are comparable, but they compare addresses, not what they point to.
+learn: /learn/go
+author: shubhamvyas26

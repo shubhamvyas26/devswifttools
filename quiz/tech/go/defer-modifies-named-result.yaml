@@ -1,0 +1,32 @@
+id: defer-modifies-named-result
+category: go
+difficulty: medium
+type: output
+question: What does this program print?
+code: |
+  package main
+
+  import (
+    "fmt"
+  )
+
+  func f() (n int) {
+    defer func() { n++ }()
+    return 1
+  }
+
+  func main() {
+    fmt.Println(f())
+  }
+lang: go
+options:
+  - "1"
+  - "2"
+  - "0"
+  - Compile error
+answer: 1
+hint: "`return 1` assigns to `n` before deferred functions run."
+explanation: |
+  With a **named result**, `return 1` first sets `n = 1`, then deferred functions run, then the function returns `n`. The deferred closure increments `n`, so `f()` returns `2`. This is how deferred code can change a function's result, for example to wrap a returned error.
+learn: /learn/go
+author: shubhamvyas26

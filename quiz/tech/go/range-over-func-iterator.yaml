@@ -1,0 +1,16 @@
+id: range-over-func-iterator
+category: go
+difficulty: hard
+type: choice
+question: Since Go 1.23 you can `range` over a function. Which signature does `for v := range seq` accept?
+options:
+  - "`func() (V, bool)`"
+  - "`func(yield func(V) bool)`"
+  - "`func() <-chan V`"
+  - "`func(V) error`"
+answer: 1
+hint: The loop body is handed to the function as a callback.
+explanation: |
+  A **push iterator** has the form `func(yield func(V) bool)`, named `iter.Seq[V]`. The function calls `yield` for each value; the loop body runs inside `yield`, and `yield` returns `false` when the loop breaks, so the iterator must stop. `iter.Seq2[K, V]` passes two values, like ranging over a map.
+learn: /learn/go
+author: shubhamvyas26

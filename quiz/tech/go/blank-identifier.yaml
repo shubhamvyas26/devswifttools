@@ -1,0 +1,16 @@
+id: blank-identifier
+category: go
+difficulty: easy
+type: choice
+question: A function returns two values and you only need the second. How do you ignore the first?
+options:
+  - "`nil, v := f()`"
+  - "`_, v := f()`"
+  - "`v := f()[1]`"
+  - "`skip, v := f()`"
+answer: 1
+hint: There is one identifier you can assign to but never read.
+explanation: |
+  The **blank identifier** `_` discards a value: `_, v := f()`. You cannot index a multi-value call like `f()[1]`, and a named variable you never use (`skip`) would be a compile error. `_` is also used for unused imports and loop indexes.
+learn: /learn/go
+author: shubhamvyas26

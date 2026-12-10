@@ -1,0 +1,16 @@
+id: type-switch
+category: go
+difficulty: medium
+type: choice
+question: "In `switch v := x.(type) { case int: ... }`, what is the type of `v` inside `case int`?"
+options:
+  - "`any`"
+  - "`int`"
+  - "`reflect.Type`"
+  - The type of `x`
+answer: 1
+hint: The type switch gives you the value already converted.
+explanation: |
+  In a **type switch**, `v` has the type named by the case, so inside `case int:` it is an `int` you can use directly. In a case that lists several types (`case int, int64:`) or in `default`, `v` keeps the interface type of `x`, because the compiler cannot pick one type.
+learn: /learn/go
+author: shubhamvyas26

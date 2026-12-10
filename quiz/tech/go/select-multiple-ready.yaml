@@ -1,0 +1,16 @@
+id: select-multiple-ready
+category: go
+difficulty: hard
+type: choice
+question: Two cases of a `select` are ready at the same moment. Which one runs?
+options:
+  - The first one in source order
+  - The last one in source order
+  - One chosen at random
+  - Both, one after the other
+answer: 2
+hint: Go avoids letting one channel starve another.
+explanation: |
+  When several cases are ready, `select` picks one **uniformly at random**. That prevents the first case from starving the others, but it also means `select` has no priority. If one channel must win, for example a stop signal, check it first in its own non-blocking `select` or restructure the loop.
+learn: /learn/go
+author: shubhamvyas26

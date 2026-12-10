@@ -1,0 +1,28 @@
+id: copied-mutex
+category: go
+difficulty: hard
+type: bug
+question: Two goroutines call `Add` on the same `Stats` value and the data still gets corrupted. Why?
+code: |
+  type Stats struct {
+    mu    sync.Mutex
+    total int
+  }
+
+  func (s Stats) Add(n int) {
+    s.mu.Lock()
+    defer s.mu.Unlock()
+    s.total += n
+  }
+lang: go
+options:
+  - "`defer` unlocks too early"
+  - The value receiver copies the struct, including the mutex, so each call locks its own copy
+  - A `sync.Mutex` must be a pointer field
+  - "`Lock` is not safe to call from goroutines"
+answer: 1
+hint: What does `s` refer to inside `Add`?
+explanation: |
+  With a **value receiver**, every call works on a **copy** of `Stats`, mutex included, so the lock protects nothing and `total` changes on the copy anyway. Use a pointer receiver `(s *Stats)`. A `sync.Mutex` must never be copied after first use; `go vet` reports this as "passes lock by value".
+learn: /learn/go
+author: shubhamvyas26

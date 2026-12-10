@@ -1,0 +1,30 @@
+id: append-aliasing-two-slices
+category: go
+difficulty: hard
+type: output
+question: What does this program print?
+code: |
+  package main
+
+  import (
+    "fmt"
+  )
+
+  func main() {
+    a := make([]int, 3, 4)
+    b := append(a, 1)
+    c := append(a, 2)
+    fmt.Println(b[3], c[3])
+  }
+lang: go
+options:
+  - 1 2
+  - 2 2
+  - 1 1
+  - "Panics: index out of range"
+answer: 1
+hint: Both appends have spare capacity in the same array.
+explanation: |
+  `a` has length 3 and capacity 4, so both `append` calls write index 3 of the **same backing array** without allocating. The second append overwrites the first, so `b[3]` and `c[3]` are both `2`. Appending to a slice you do not own is risky; clone it first when the result must be independent.
+learn: /learn/go
+author: shubhamvyas26

@@ -1,0 +1,16 @@
+id: string-immutable
+category: go
+difficulty: medium
+type: choice
+question: What happens with `s := "hello"; s[0] = 'H'`?
+options:
+  - '`s` becomes "Hello"'
+  - A run-time panic
+  - "A compile error: strings are immutable"
+  - Only the local copy changes
+answer: 2
+hint: Can you assign to a byte of a string?
+explanation: |
+  Go strings are **immutable**, so assigning to `s[0]` is a **compile error** ("cannot assign to s[0]"). To change characters, convert to a byte or rune slice, modify it, and convert back: `b := []byte(s); b[0] = 'H'; s = string(b)`. Each conversion copies the data.
+learn: /learn/go
+author: shubhamvyas26

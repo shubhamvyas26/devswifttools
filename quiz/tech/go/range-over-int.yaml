@@ -1,0 +1,29 @@
+id: range-over-int
+category: go
+difficulty: easy
+type: output
+question: What does this program print?
+code: |
+  package main
+
+  import (
+    "fmt"
+  )
+
+  func main() {
+    for i := range 3 {
+      fmt.Print(i)
+    }
+  }
+lang: go
+options:
+  - "012"
+  - "123"
+  - "0123"
+  - "Compile error: cannot range over 3"
+answer: 0
+hint: This became legal in Go 1.22.
+explanation: |
+  Since **Go 1.22** you can `range` over an integer: `for i := range n` runs with `i` from `0` to `n-1`. It is shorthand for `for i := 0; i < n; i++`. Before 1.22 this line did not compile, which is why older code always spells out the three-part loop.
+learn: /learn/go
+author: shubhamvyas26

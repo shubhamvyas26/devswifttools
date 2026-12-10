@@ -1,0 +1,29 @@
+id: range-string-runes
+category: go
+difficulty: hard
+type: output
+question: What does this program print?
+code: |
+  package main
+
+  import (
+    "fmt"
+  )
+
+  func main() {
+    for i, r := range "aé!" {
+      fmt.Print(i, string(r), " ")
+    }
+  }
+lang: go
+options:
+  - 0a 1é 2!
+  - 0a 1é 3!
+  - 0a 2é 3!
+  - 0a 1Ã 2©
+answer: 1
+hint: The index is a byte offset.
+explanation: |
+  Ranging over a string decodes **runes** (UTF-8 characters), but `i` is the **byte offset** where each rune starts. `a` is 1 byte at offset 0, `é` is 2 bytes at offset 1, so `!` starts at offset 3. Output: `0a 1é 3!`. Indexing `s[i]` instead would give single bytes.
+learn: /learn/go
+author: shubhamvyas26

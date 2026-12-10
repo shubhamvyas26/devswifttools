@@ -1,0 +1,33 @@
+id: receive-from-closed-channel
+category: go
+difficulty: medium
+type: output
+question: What does this program print?
+code: |
+  package main
+
+  import (
+    "fmt"
+  )
+
+  func main() {
+    ch := make(chan int, 1)
+    ch <- 5
+    close(ch)
+    v, ok := <-ch
+    fmt.Println(v, ok)
+    v, ok = <-ch
+    fmt.Println(v, ok)
+  }
+lang: go
+options:
+  - 5 true 0 false
+  - 5 false 0 false
+  - 5 true then a panic
+  - 0 false 0 false
+answer: 0
+hint: Closing a channel does not throw away what is already buffered.
+explanation: |
+  Closing a channel lets receivers **drain the buffered values first**: the first receive gets `5` with `ok == true`. Once the buffer is empty, receives return immediately with the zero value and `ok == false`. Receiving from a closed channel never panics; **sending** to one does.
+learn: /learn/go
+author: shubhamvyas26

@@ -1,0 +1,29 @@
+id: nil-map-write
+category: go
+difficulty: medium
+type: output
+question: What happens when this program runs?
+code: |
+  package main
+
+  import (
+    "fmt"
+  )
+
+  func main() {
+    var m map[string]int
+    m["a"] = 1
+    fmt.Println(m)
+  }
+lang: go
+options:
+  - map[a:1]
+  - "Panics (panic: assignment to entry in nil map)"
+  - Compile error
+  - map[]
+answer: 1
+hint: Reading a nil map is fine. Writing is a different story.
+explanation: |
+  `var m map[string]int` declares a **nil map**. You can read from it (you get zero values) and `len` is 0, but writing **panics**: `assignment to entry in nil map`. Create the map first with `make(map[string]int)` or a literal `map[string]int{}`.
+learn: /learn/go
+author: shubhamvyas26

@@ -1,0 +1,29 @@
+id: defer-inside-loop
+category: go
+difficulty: hard
+type: bug
+question: Processing 10,000 files, this fails with "too many open files". Why?
+code: |
+  func processAll(paths []string) error {
+    for _, p := range paths {
+      f, err := os.Open(p)
+      if err != nil {
+        return err
+      }
+      defer f.Close()
+      process(f)
+    }
+    return nil
+  }
+lang: go
+options:
+  - "`os.Open` leaks a file descriptor on error"
+  - "`defer` runs at function return, so every file stays open until the loop ends"
+  - "`f` is shadowed"
+  - "`process` closes the file twice"
+answer: 1
+hint: When does a deferred call run?
+explanation: |
+  `defer` runs when the **function** returns, not at the end of each loop iteration, so all 10,000 files stay open until `processAll` finishes. Move the body into its own function (`func handle(p string) error { ...; defer f.Close(); ... }`) and call it in the loop, so each file closes as soon as it is done.
+learn: /learn/go
+author: shubhamvyas26

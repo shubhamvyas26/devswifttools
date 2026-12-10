@@ -1,0 +1,29 @@
+id: unsynchronised-counter
+category: go
+difficulty: hard
+type: bug
+question: This often prints less than 1000. What is wrong?
+code: |
+  var count int
+  var wg sync.WaitGroup
+  for range 1000 {
+    wg.Add(1)
+    go func() {
+      defer wg.Done()
+      count++
+    }()
+  }
+  wg.Wait()
+  fmt.Println(count)
+lang: go
+options:
+  - "`wg.Add` must be called inside the goroutine"
+  - "`count++` is a data race: the read, add and write from many goroutines overlap"
+  - "`range 1000` only runs 999 times"
+  - "`defer` delays `Done` too long"
+answer: 1
+hint: "`count++` is three steps, not one."
+explanation: |
+  `count++` reads, adds and writes back, and goroutines running in parallel interleave those steps, so increments get lost. This is a **data race**; `go run -race` reports it. Protect the counter with a `sync.Mutex` or use `atomic.Int64` and its `Add` method. Calling `wg.Add(1)` before `go` is correct.
+learn: /learn/go
+author: shubhamvyas26

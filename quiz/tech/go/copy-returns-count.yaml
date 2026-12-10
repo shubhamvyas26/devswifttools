@@ -1,0 +1,29 @@
+id: copy-returns-count
+category: go
+difficulty: medium
+type: output
+question: What does this program print?
+code: |
+  package main
+
+  import (
+    "fmt"
+  )
+
+  func main() {
+    dst := make([]int, 2)
+    n := copy(dst, []int{1, 2, 3})
+    fmt.Println(n, dst)
+  }
+lang: go
+options:
+  - 3 [1 2 3]
+  - 2 [1 2]
+  - 2 [1 2 3]
+  - "Panics: dst is too short"
+answer: 1
+hint: "`copy` never grows the destination."
+explanation: |
+  `copy(dst, src)` copies **min(len(dst), len(src))** elements and returns that count. `dst` has length 2, so only two values fit: it returns `2` and `dst` is `[1 2]`. `copy` never allocates or panics on a length mismatch; use `append` when you need the destination to grow.
+learn: /learn/go
+author: shubhamvyas26

@@ -1,0 +1,27 @@
+id: min-max-builtins
+category: go
+difficulty: medium
+type: output
+question: What does this program print?
+code: |
+  package main
+
+  import (
+    "fmt"
+  )
+
+  func main() {
+    fmt.Println(min(3, 1, 2), max(2.5, 1))
+  }
+lang: go
+options:
+  - 1 2.5
+  - "Compile error: min is undefined"
+  - 1 2
+  - 3 2.5
+answer: 0
+hint: Go 1.21 added a few built-in functions.
+explanation: |
+  Since **Go 1.21**, `min` and `max` are **built-in functions** that take one or more values of an ordered type. `min(3, 1, 2)` is `1`, and `max(2.5, 1)` treats the untyped constant `1` as a float, giving `2.5`. Before 1.21 you had to write your own or use `math.Min` for floats.
+learn: /learn/go
+author: shubhamvyas26

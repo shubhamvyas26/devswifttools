@@ -1,0 +1,33 @@
+id: iota-constants
+category: go
+difficulty: easy
+type: output
+question: What does this program print?
+code: |
+  package main
+
+  import (
+    "fmt"
+  )
+
+  const (
+    A = iota
+    B
+    C
+  )
+
+  func main() {
+    fmt.Println(A, B, C)
+  }
+lang: go
+options:
+  - 0 1 2
+  - 1 2 3
+  - 0 0 0
+  - "Compile error: B and C have no value"
+answer: 0
+hint: Inside a `const` block an empty line repeats the previous expression.
+explanation: |
+  `iota` is the index of the line within a `const` block, starting at **0**. A constant with no expression repeats the previous one, so `B` is `iota` again (now 1) and `C` is 2. It prints `0 1 2`. This is how Go writes enumerations.
+learn: /learn/go
+author: shubhamvyas26

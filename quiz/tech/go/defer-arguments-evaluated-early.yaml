@@ -1,0 +1,29 @@
+id: defer-arguments-evaluated-early
+category: go
+difficulty: medium
+type: output
+question: What does this program print?
+code: |
+  package main
+
+  import (
+    "fmt"
+  )
+
+  func main() {
+    x := 1
+    defer fmt.Println(x)
+    x = 2
+  }
+lang: go
+options:
+  - "1"
+  - "2"
+  - "0"
+  - Nothing
+answer: 0
+hint: When are a deferred call's arguments worked out?
+explanation: |
+  A `defer` statement **evaluates its arguments immediately** and only delays the call. `fmt.Println(x)` is set up with `x == 1`, so changing `x` afterwards does not matter: it prints `1`. To see the final value, defer a closure instead: `defer func() { fmt.Println(x) }()`.
+learn: /learn/go
+author: shubhamvyas26

@@ -1,0 +1,16 @@
+id: gomaxprocs-default
+category: go
+difficulty: hard
+type: choice
+question: What is `GOMAXPROCS` by default in current Go releases?
+options:
+  - Always 1
+  - The number of goroutines
+  - The number of CPUs the program may use, which since Go 1.25 also respects container CPU limits
+  - "256"
+answer: 2
+hint: It limits how many threads run Go code at once.
+explanation: |
+  `GOMAXPROCS` caps how many OS threads execute Go code simultaneously. It defaults to the number of **logical CPUs**, and since **Go 1.25** the runtime also reads Linux cgroup **CPU limits**, so a container limited to 2 CPUs gets 2 instead of the host's core count. You can still override it with the environment variable.
+learn: /learn/go
+author: shubhamvyas26

@@ -1,0 +1,28 @@
+id: map-missing-key
+category: go
+difficulty: easy
+type: output
+question: What does this program print?
+code: |
+  package main
+
+  import (
+    "fmt"
+  )
+
+  func main() {
+    m := map[string]int{"a": 1}
+    fmt.Println(m["b"])
+  }
+lang: go
+options:
+  - "0"
+  - nil
+  - "panic: key not found"
+  - "false"
+answer: 0
+hint: Reading a missing key does not fail.
+explanation: |
+  Reading a key that is not in a map returns the **zero value** of the value type, here `0`, and never panics. To tell "missing" apart from "stored a zero", use the two-value form: `v, ok := m["b"]`, where `ok` is `false` for a missing key.
+learn: /learn/go
+author: shubhamvyas26

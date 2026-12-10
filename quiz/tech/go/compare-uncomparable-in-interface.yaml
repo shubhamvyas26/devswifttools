@@ -1,0 +1,28 @@
+id: compare-uncomparable-in-interface
+category: go
+difficulty: hard
+type: output
+question: What happens when this program runs?
+code: |
+  package main
+
+  import (
+    "fmt"
+  )
+
+  func main() {
+    var a, b any = []int{1}, []int{1}
+    fmt.Println(a == b)
+  }
+lang: go
+options:
+  - "true"
+  - "false"
+  - "Compile error: slices cannot be compared"
+  - Panics (comparing uncomparable type []int)
+answer: 3
+hint: The compiler only sees two `any` values.
+explanation: |
+  Comparing two interfaces with `==` compiles, because the compiler cannot know what they hold. At run time Go finds two `[]int` values, and slices are not comparable, so it **panics**: `runtime error: comparing uncomparable type []int`. Use `slices.Equal` or `reflect.DeepEqual` to compare slices.
+learn: /learn/go
+author: shubhamvyas26

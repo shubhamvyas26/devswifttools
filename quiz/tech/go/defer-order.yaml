@@ -1,0 +1,29 @@
+id: defer-order
+category: go
+difficulty: easy
+type: output
+question: What does this program print?
+code: |
+  package main
+
+  import (
+    "fmt"
+  )
+
+  func main() {
+    for i := 0; i < 3; i++ {
+      defer fmt.Print(i)
+    }
+  }
+lang: go
+options:
+  - "012"
+  - "210"
+  - "333"
+  - "222"
+answer: 1
+hint: Deferred calls are kept on a stack.
+explanation: |
+  Deferred calls run when the surrounding function returns, in **last-in, first-out** order, like a stack. The arguments are evaluated when `defer` runs, so the calls are `Print(0)`, `Print(1)`, `Print(2)`, and they execute in reverse: `210`.
+learn: /learn/go
+author: shubhamvyas26

@@ -1,0 +1,32 @@
+id: recover-runtime-panic
+category: go
+difficulty: hard
+type: output
+question: What does this program print?
+code: |
+  package main
+
+  import (
+    "fmt"
+  )
+
+  func main() {
+    defer func() {
+      fmt.Println("recovered:", recover())
+    }()
+    var a []int
+    _ = a[5]
+    fmt.Println("after")
+  }
+lang: go
+options:
+  - after
+  - "recovered: runtime error: index out of range [5] with length 0"
+  - "recovered: <nil>"
+  - The program crashes; runtime panics cannot be recovered
+answer: 1
+hint: Code after the panic never runs, but deferred calls do.
+explanation: |
+  The out-of-range index **panics**, so `"after"` never prints. The deferred function still runs, and `recover()` inside it stops the panic and returns the panic value, here a `runtime.Error` whose message is `index out of range [5] with length 0`. `recover` only works when called directly in a deferred function.
+learn: /learn/go
+author: shubhamvyas26
