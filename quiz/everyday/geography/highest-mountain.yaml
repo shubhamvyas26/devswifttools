@@ -1,0 +1,15 @@
+id: highest-mountain
+category: geography
+difficulty: easy
+type: choice
+question: What is the highest mountain above sea level?
+options:
+  - K2
+  - Kangchenjunga
+  - Mount Everest
+  - Mont Blanc
+answer: 2
+hint: On the border of Nepal and China.
+explanation: |
+  **Mount Everest** rises 8,849 m above sea level, as measured jointly by Nepal and China in 2020. K2 (8,611 m) is second. Measured from base to peak, Hawaii's Mauna Kea is taller, but most of it is under the sea.
+author: shubhamvyas26

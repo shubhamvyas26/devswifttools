@@ -1,0 +1,15 @@
+id: most-populous-country
+category: geography
+difficulty: easy
+type: choice
+question: Which country has the largest population?
+options:
+  - China
+  - India
+  - United States
+  - Indonesia
+answer: 1
+hint: It overtook its neighbour in 2023.
+explanation: |
+  According to UN estimates, **India** overtook China as the most populous country in **2023**, with over 1.4 billion people. China is now second, followed by the United States and Indonesia.
+author: shubhamvyas26

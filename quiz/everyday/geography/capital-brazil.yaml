@@ -1,0 +1,15 @@
+id: capital-brazil
+category: geography
+difficulty: easy
+type: choice
+question: What is the capital of Brazil?
+options:
+  - Rio de Janeiro
+  - São Paulo
+  - Brasília
+  - Salvador
+answer: 2
+hint: Built from scratch in the 1950s.
+explanation: |
+  **Brasília** was built inland and became the capital in 1960, replacing **Rio de Janeiro**, to develop the interior. Its plan, by Lúcio Costa with buildings by Oscar Niemeyer, is shaped like an aeroplane. São Paulo is the largest city.
+author: shubhamvyas26

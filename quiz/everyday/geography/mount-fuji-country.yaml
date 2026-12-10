@@ -1,0 +1,15 @@
+id: mount-fuji-country
+category: geography
+difficulty: easy
+type: choice
+question: In which country is Mount Fuji?
+options:
+  - China
+  - South Korea
+  - Japan
+  - Nepal
+answer: 2
+hint: Its highest peak.
+explanation: |
+  **Mount Fuji** (3,776 m) is **Japan's** highest mountain, an active stratovolcano that last erupted in 1707. Its near-symmetrical cone is a national symbol, and it became a UNESCO World Heritage Site in 2013.
+author: shubhamvyas26

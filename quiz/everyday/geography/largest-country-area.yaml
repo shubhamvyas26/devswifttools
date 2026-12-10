@@ -1,0 +1,15 @@
+id: largest-country-area
+category: geography
+difficulty: easy
+type: choice
+question: Which is the largest country by area?
+options:
+  - Canada
+  - China
+  - Russia
+  - United States
+answer: 2
+hint: It spans eleven time zones.
+explanation: |
+  **Russia** covers about 17.1 million km², nearly twice Canada (second). It stretches across Europe and Asia and spans eleven time zones. China and the United States are third and fourth, depending on how disputed areas and waters are counted.
+author: shubhamvyas26

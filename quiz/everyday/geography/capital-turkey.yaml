@@ -1,0 +1,15 @@
+id: capital-turkey
+category: geography
+difficulty: medium
+type: choice
+question: What is the capital of Turkey?
+options:
+  - Istanbul
+  - Ankara
+  - Izmir
+  - Antalya
+answer: 1
+hint: Chosen by Atatürk in 1923.
+explanation: |
+  **Ankara** became the capital of the new Republic of Turkey in 1923, chosen by Mustafa Kemal Atatürk for its central, defensible position. **Istanbul**, the former Ottoman capital, is still the largest city and the economic centre.
+author: shubhamvyas26

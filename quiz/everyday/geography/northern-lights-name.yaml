@@ -1,0 +1,15 @@
+id: northern-lights-name
+category: geography
+difficulty: easy
+type: choice
+question: What is another name for the northern lights?
+options:
+  - Aurora borealis
+  - Aurora australis
+  - Milky Way
+  - Zodiacal light
+answer: 0
+hint: The southern version is "australis".
+explanation: |
+  The northern lights are the **aurora borealis**; the southern lights are the **aurora australis**. They appear when charged particles from the Sun hit gases in the upper atmosphere, mostly near the poles, glowing green from oxygen and red or purple from nitrogen.
+author: shubhamvyas26

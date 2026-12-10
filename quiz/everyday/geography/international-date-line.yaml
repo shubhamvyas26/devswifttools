@@ -1,0 +1,15 @@
+id: international-date-line
+category: geography
+difficulty: hard
+type: choice
+question: Roughly along which line of longitude does the International Date Line run?
+options:
+  - 0°
+  - 90° E
+  - 180°
+  - 90° W
+answer: 2
+hint: Opposite the Prime Meridian.
+explanation: |
+  The **International Date Line** roughly follows the **180° meridian** through the Pacific, zigzagging around countries such as Kiribati so they share one date. Crossing it westward adds a day. In 2011, Samoa moved to the west side and skipped 30 December.
+author: shubhamvyas26

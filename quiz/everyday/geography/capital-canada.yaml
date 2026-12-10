@@ -1,0 +1,15 @@
+id: capital-canada
+category: geography
+difficulty: easy
+type: choice
+question: What is the capital of Canada?
+options:
+  - Toronto
+  - Vancouver
+  - Ottawa
+  - Montreal
+answer: 2
+hint: On the border of Ontario and Quebec.
+explanation: |
+  **Ottawa**, in Ontario on the Ottawa River across from Quebec, was chosen as capital by Queen Victoria in 1857. **Toronto** is Canada's largest city, and Montreal the second largest.
+author: shubhamvyas26

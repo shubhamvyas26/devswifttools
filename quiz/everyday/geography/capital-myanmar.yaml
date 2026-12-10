@@ -1,0 +1,15 @@
+id: capital-myanmar
+category: geography
+difficulty: hard
+type: choice
+question: What has been the capital of Myanmar since 2005-2006?
+options:
+  - Yangon
+  - Mandalay
+  - Naypyidaw
+  - Bagan
+answer: 2
+hint: A purpose-built city.
+explanation: |
+  Myanmar's military government moved the capital from **Yangon** to **Naypyidaw**, a purpose-built city, in 2005-2006. Naypyidaw is known for huge, often nearly empty roads. Yangon remains the largest city and commercial centre.
+author: shubhamvyas26

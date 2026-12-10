@@ -1,0 +1,15 @@
+id: equator-definition
+category: geography
+difficulty: easy
+type: choice
+question: What is the equator?
+options:
+  - The line where the date changes
+  - An imaginary line around Earth halfway between the North and South Poles
+  - The border between Europe and Asia
+  - The line of 0° longitude
+answer: 1
+hint: Latitude 0°.
+explanation: |
+  The **equator** is latitude 0°, dividing Earth into the Northern and Southern Hemispheres. It runs through 13 countries, including Ecuador, which is named after it. The line of 0° longitude is the **Prime Meridian** through Greenwich.
+author: shubhamvyas26

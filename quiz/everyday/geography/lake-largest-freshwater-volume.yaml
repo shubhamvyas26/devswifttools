@@ -1,0 +1,15 @@
+id: lake-largest-freshwater-volume
+category: geography
+difficulty: medium
+type: choice
+question: Which lake holds the most fresh water?
+options:
+  - Lake Superior
+  - Lake Baikal
+  - Lake Victoria
+  - Lake Tanganyika
+answer: 1
+hint: Deep, ancient and in Siberia.
+explanation: |
+  Russia's **Lake Baikal** is about 1,640 m deep and holds roughly 20% of the world's unfrozen surface fresh water, more than all the North American Great Lakes combined. **Lake Superior** has the largest surface area of any freshwater lake.
+author: shubhamvyas26

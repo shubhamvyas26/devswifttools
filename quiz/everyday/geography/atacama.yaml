@@ -1,0 +1,15 @@
+id: atacama
+category: geography
+difficulty: hard
+type: choice
+question: Which non-polar desert is the driest in the world?
+options:
+  - Sahara
+  - Gobi
+  - Atacama
+  - Kalahari
+answer: 2
+hint: In northern Chile.
+explanation: |
+  The **Atacama** in northern Chile is the driest non-polar desert; some weather stations have never recorded rain. It sits between two mountain ranges that block moisture, and its clear, dry skies make it home to major observatories.
+author: shubhamvyas26

@@ -1,0 +1,15 @@
+id: smallest-country
+category: geography
+difficulty: medium
+type: choice
+question: What is the smallest country in the world by area?
+options:
+  - Monaco
+  - Vatican City
+  - San Marino
+  - Liechtenstein
+answer: 1
+hint: Inside Rome.
+explanation: |
+  **Vatican City**, about 0.44 km², is the smallest independent state, inside Rome and ruled by the Pope. Monaco (about 2 km²) is second. Vatican City also has one of the smallest populations, around 800 people.
+author: shubhamvyas26

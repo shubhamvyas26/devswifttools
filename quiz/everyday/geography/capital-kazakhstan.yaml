@@ -1,0 +1,15 @@
+id: capital-kazakhstan
+category: geography
+difficulty: hard
+type: choice
+question: What is the capital of Kazakhstan?
+options:
+  - Almaty
+  - Astana
+  - Tashkent
+  - Bishkek
+answer: 1
+hint: It has been renamed more than once.
+explanation: |
+  **Astana** has been the capital since 1997, when it replaced **Almaty**. It was renamed Nur-Sultan in 2019 and changed back to Astana in 2022. Tashkent is Uzbekistan's capital, and Bishkek is Kyrgyzstan's.
+author: shubhamvyas26

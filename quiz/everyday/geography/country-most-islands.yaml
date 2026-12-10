@@ -1,0 +1,15 @@
+id: country-most-islands
+category: geography
+difficulty: medium
+type: choice
+question: Which country is usually said to have the most islands?
+options:
+  - Indonesia
+  - Philippines
+  - Sweden
+  - Japan
+answer: 2
+hint: It is in Scandinavia.
+explanation: |
+  By most counts **Sweden** has the most islands, around 267,000, most of them small and uninhabited. Norway and Finland also have huge numbers. Indonesia is the largest **archipelagic** country, with about 17,000 islands.
+author: shubhamvyas26

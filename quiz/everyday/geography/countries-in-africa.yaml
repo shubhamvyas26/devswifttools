@@ -1,0 +1,15 @@
+id: countries-in-africa
+category: geography
+difficulty: medium
+type: choice
+question: Roughly how many internationally recognised sovereign countries are there in Africa?
+options:
+  - About 24
+  - About 54
+  - About 74
+  - About 104
+answer: 1
+hint: South Sudan was the latest, in 2011.
+explanation: |
+  Africa has **54** UN-member countries, more than any other continent. The newest is **South Sudan**, independent since 2011. The status of Western Sahara is disputed.
+author: shubhamvyas26

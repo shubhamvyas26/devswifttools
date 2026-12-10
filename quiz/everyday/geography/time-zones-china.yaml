@@ -1,0 +1,15 @@
+id: time-zones-china
+category: geography
+difficulty: medium
+type: choice
+question: How many official time zones does China use?
+options:
+  - One
+  - Three
+  - Five
+  - Seven
+answer: 0
+hint: Despite its width.
+explanation: |
+  China spans roughly five geographical time zones but uses **one** official time, Beijing Time (UTC+8). In the far west, in Xinjiang, the sun can rise around 10 a.m., and many locals unofficially use a local time two hours behind.
+author: shubhamvyas26

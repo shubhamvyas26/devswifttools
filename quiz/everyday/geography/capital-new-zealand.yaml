@@ -1,0 +1,15 @@
+id: capital-new-zealand
+category: geography
+difficulty: medium
+type: choice
+question: What is the capital of New Zealand?
+options:
+  - Auckland
+  - Wellington
+  - Christchurch
+  - Queenstown
+answer: 1
+hint: At the southern tip of the North Island.
+explanation: |
+  **Wellington** has been the capital since 1865, chosen for its central location. **Auckland** is the largest city. Wellington is often called the world's southernmost capital of a sovereign state.
+author: shubhamvyas26

@@ -1,0 +1,15 @@
+id: landlocked-double
+category: geography
+difficulty: hard
+type: choice
+question: Which of these countries is doubly landlocked, meaning it is surrounded only by landlocked countries?
+options:
+  - Switzerland
+  - Liechtenstein
+  - Austria
+  - Mongolia
+answer: 1
+hint: There are only two in the world.
+explanation: |
+  A **doubly landlocked** country must cross at least two borders to reach the sea. Only **Liechtenstein** (bordered by Switzerland and Austria) and **Uzbekistan** qualify. Switzerland, Austria and Mongolia are landlocked but border countries with coastlines.
+author: shubhamvyas26

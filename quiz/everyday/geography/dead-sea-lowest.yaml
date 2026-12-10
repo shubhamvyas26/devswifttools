@@ -1,0 +1,15 @@
+id: dead-sea-lowest
+category: geography
+difficulty: medium
+type: choice
+question: Which is the lowest point on dry land on Earth?
+options:
+  - Death Valley
+  - The shore of the Dead Sea
+  - The Caspian Depression
+  - Lake Assal
+answer: 1
+hint: Its water is so salty you float.
+explanation: |
+  The **Dead Sea** shore, between Jordan, Israel and the West Bank, lies about 430 m below sea level and is dropping as the sea shrinks. The water is roughly ten times saltier than the ocean. Death Valley's lowest point is about 86 m below sea level.
+author: shubhamvyas26

@@ -1,0 +1,15 @@
+id: capital-france
+category: geography
+difficulty: easy
+type: choice
+question: What is the capital of France?
+options:
+  - Lyon
+  - Paris
+  - Marseille
+  - Nice
+answer: 1
+hint: The Eiffel Tower is there.
+explanation: |
+  **Paris** is France's capital and largest city, on the river Seine. Its metropolitan area has over 12 million people. Marseille and Lyon are the next largest cities.
+author: shubhamvyas26

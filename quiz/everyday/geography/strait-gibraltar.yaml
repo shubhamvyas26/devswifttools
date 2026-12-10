@@ -1,0 +1,15 @@
+id: strait-gibraltar
+category: geography
+difficulty: medium
+type: choice
+question: The Strait of Gibraltar separates which two continents?
+options:
+  - Asia and Europe
+  - Europe and Africa
+  - Africa and Asia
+  - North and South America
+answer: 1
+hint: Spain on one side, Morocco on the other.
+explanation: |
+  The **Strait of Gibraltar**, about 14 km wide at its narrowest, separates Spain in **Europe** from Morocco in **Africa** and links the Atlantic with the Mediterranean. The Bosphorus in Istanbul divides Europe and Asia.
+author: shubhamvyas26

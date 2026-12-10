@@ -1,0 +1,15 @@
+id: mariana-trench
+category: geography
+difficulty: medium
+type: choice
+question: In which ocean is the Mariana Trench, the deepest part of the ocean?
+options:
+  - Atlantic
+  - Indian
+  - Pacific
+  - Southern
+answer: 2
+hint: Near Guam.
+explanation: |
+  The **Mariana Trench** is in the western **Pacific**, near Guam. Its deepest point, the **Challenger Deep**, is roughly 10,900 m below the surface; if Everest were placed there, its peak would still be about 2 km under water.
+author: shubhamvyas26

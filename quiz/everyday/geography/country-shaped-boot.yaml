@@ -1,0 +1,15 @@
+id: country-shaped-boot
+category: geography
+difficulty: easy
+type: choice
+question: Which European country is shaped like a boot?
+options:
+  - Greece
+  - Spain
+  - Italy
+  - Portugal
+answer: 2
+hint: It is "kicking" Sicily.
+explanation: |
+  **Italy's** peninsula looks like a high-heeled boot stepping into the Mediterranean, with Sicily near its toe. San Marino and Vatican City are tiny independent countries entirely inside Italy.
+author: shubhamvyas26

@@ -1,0 +1,15 @@
+id: nile-mouth
+category: geography
+difficulty: medium
+type: choice
+question: Into which sea does the Nile flow?
+options:
+  - Red Sea
+  - Mediterranean Sea
+  - Arabian Sea
+  - Black Sea
+answer: 1
+hint: Through a delta in northern Egypt.
+explanation: |
+  The **Nile** flows north and empties into the **Mediterranean** through its delta north of Cairo. Its two main branches, the White Nile from the Great Lakes region and the Blue Nile from Ethiopia, meet at Khartoum in Sudan.
+author: shubhamvyas26

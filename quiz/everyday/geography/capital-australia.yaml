@@ -1,0 +1,15 @@
+id: capital-australia
+category: geography
+difficulty: easy
+type: choice
+question: What is the capital of Australia?
+options:
+  - Sydney
+  - Melbourne
+  - Canberra
+  - Perth
+answer: 2
+hint: A planned city chosen as a compromise.
+explanation: |
+  **Canberra** is the capital, purpose-built as a compromise between rivals **Sydney** and **Melbourne**, and Parliament moved there in 1927. Sydney is the largest city. Many people guess Sydney, which makes this a classic trick question.
+author: shubhamvyas26

@@ -1,0 +1,15 @@
+id: country-most-neighbours
+category: geography
+difficulty: hard
+type: choice
+question: Which two countries share the record for bordering the most other countries, 14 each?
+options:
+  - Russia and China
+  - Brazil and Germany
+  - India and Iran
+  - Turkey and Ukraine
+answer: 0
+hint: Both are enormous and span many regions.
+explanation: |
+  **China** and **Russia** each border 14 countries. China's neighbours range from North Korea to Afghanistan, and Russia's from Norway to North Korea. **Brazil** borders 10, every South American country except Chile and Ecuador.
+author: shubhamvyas26

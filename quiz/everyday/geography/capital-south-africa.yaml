@@ -1,0 +1,15 @@
+id: capital-south-africa
+category: geography
+difficulty: medium
+type: choice
+question: South Africa has three capital cities. Which one is the seat of Parliament?
+options:
+  - Pretoria
+  - Cape Town
+  - Bloemfontein
+  - Johannesburg
+answer: 1
+hint: The legislative capital.
+explanation: |
+  South Africa splits its capitals: **Pretoria** is the executive (administrative) capital, **Cape Town** the legislative capital where Parliament sits, and **Bloemfontein** the judicial capital. Johannesburg, the largest city, is not a capital.
+author: shubhamvyas26

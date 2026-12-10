@@ -1,0 +1,15 @@
+id: capital-egypt
+category: geography
+difficulty: easy
+type: choice
+question: What is the capital of Egypt?
+options:
+  - Alexandria
+  - Cairo
+  - Luxor
+  - Giza
+answer: 1
+hint: On the Nile, near the pyramids.
+explanation: |
+  **Cairo** sits on the Nile near the Nile Delta, and its metropolitan area has over 20 million people, among the largest in Africa. Egypt is building a New Administrative Capital east of Cairo, and government bodies have begun moving there.
+author: shubhamvyas26

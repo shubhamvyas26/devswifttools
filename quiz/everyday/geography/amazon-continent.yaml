@@ -1,0 +1,15 @@
+id: amazon-continent
+category: geography
+difficulty: easy
+type: choice
+question: On which continent is the Amazon rainforest?
+options:
+  - Africa
+  - Asia
+  - South America
+  - Australia
+answer: 2
+hint: Mostly in Brazil.
+explanation: |
+  The **Amazon rainforest** covers about 5.5 million km² of **South America**, about 60% of it in Brazil, plus Peru, Colombia and six other countries. It is the largest tropical rainforest and holds an enormous share of the world's plant and animal species.
+author: shubhamvyas26

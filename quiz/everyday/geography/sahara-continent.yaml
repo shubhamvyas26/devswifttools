@@ -1,0 +1,15 @@
+id: sahara-continent
+category: geography
+difficulty: easy
+type: choice
+question: The Sahara Desert is on which continent?
+options:
+  - Asia
+  - Africa
+  - Australia
+  - South America
+answer: 1
+hint: North of the Sahel.
+explanation: |
+  The **Sahara** covers much of **North Africa**, about 9 million km², roughly the size of the United States. It is the largest hot desert. Only a small part is sand dunes; most is rocky plateau and gravel plains.
+author: shubhamvyas26

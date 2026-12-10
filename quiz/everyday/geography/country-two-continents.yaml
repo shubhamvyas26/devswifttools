@@ -1,0 +1,15 @@
+id: country-two-continents
+category: geography
+difficulty: hard
+type: choice
+question: Which of these countries has territory in both Europe and Asia?
+options:
+  - Greece
+  - Kazakhstan
+  - Iran
+  - Mongolia
+answer: 1
+hint: Its west extends past the Ural River.
+explanation: |
+  **Kazakhstan** has a small part west of the Ural River in Europe, while most of it lies in Central Asia. Other transcontinental countries include Russia, Turkey, Azerbaijan and Georgia, depending on where the boundary is drawn.
+author: shubhamvyas26

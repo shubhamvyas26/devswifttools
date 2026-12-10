@@ -1,0 +1,15 @@
+id: largest-island
+category: geography
+difficulty: hard
+type: choice
+question: What is the largest island in the world (not counting Australia, which is a continent)?
+options:
+  - Borneo
+  - Madagascar
+  - Greenland
+  - New Guinea
+answer: 2
+hint: Mostly covered by an ice sheet.
+explanation: |
+  **Greenland**, about 2.17 million km², is the largest island, an autonomous territory of Denmark. Most of it lies under an ice sheet up to 3 km thick. New Guinea is second and Borneo third.
+author: shubhamvyas26

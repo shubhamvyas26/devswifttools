@@ -1,0 +1,15 @@
+id: capital-japan
+category: geography
+difficulty: easy
+type: choice
+question: What is the capital of Japan?
+options:
+  - Kyoto
+  - Osaka
+  - Tokyo
+  - Hiroshima
+answer: 2
+hint: Formerly called Edo.
+explanation: |
+  **Tokyo**, formerly Edo, became the capital in 1868, when the emperor moved from **Kyoto**, the capital for over a thousand years. Greater Tokyo is the world's most populous metropolitan area, with roughly 37 million people.
+author: shubhamvyas26

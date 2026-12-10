@@ -1,0 +1,15 @@
+id: highest-capital
+category: geography
+difficulty: hard
+type: choice
+question: Which is the world's highest seat of government?
+options:
+  - Quito
+  - La Paz
+  - Bogotá
+  - Kathmandu
+answer: 1
+hint: Bolivia's government sits there.
+explanation: |
+  **La Paz**, Bolivia's seat of government, lies at about 3,640 m. Sucre is Bolivia's constitutional capital. **Quito**, Ecuador, at about 2,850 m, is the highest official capital city.
+author: shubhamvyas26

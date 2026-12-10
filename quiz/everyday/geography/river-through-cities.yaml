@@ -1,0 +1,15 @@
+id: river-through-cities
+category: geography
+difficulty: medium
+type: choice
+question: Which river flows through Vienna, Budapest and Belgrade?
+options:
+  - Rhine
+  - Danube
+  - Volga
+  - Elbe
+answer: 1
+hint: It also passes Bratislava.
+explanation: |
+  The **Danube** flows about 2,850 km from Germany's Black Forest to the Black Sea, through ten countries and four capitals: Vienna, Bratislava, Budapest and Belgrade, more than any other river. The Volga is Europe's longest river.
+author: shubhamvyas26

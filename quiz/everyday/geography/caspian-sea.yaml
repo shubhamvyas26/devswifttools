@@ -1,0 +1,15 @@
+id: caspian-sea
+category: geography
+difficulty: hard
+type: choice
+question: What is the largest inland body of water on Earth?
+options:
+  - Lake Superior
+  - Caspian Sea
+  - Lake Victoria
+  - Aral Sea
+answer: 1
+hint: It is called a sea, but has no outlet to the ocean.
+explanation: |
+  The **Caspian Sea**, about 371,000 km², is the largest enclosed inland body of water, bordered by Russia, Kazakhstan, Turkmenistan, Iran and Azerbaijan. Its water is brackish. The Aral Sea, once the fourth largest lake, has mostly dried up.
+author: shubhamvyas26

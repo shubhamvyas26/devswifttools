@@ -1,0 +1,15 @@
+id: great-barrier-reef
+category: geography
+difficulty: medium
+type: choice
+question: Off the coast of which Australian state is most of the Great Barrier Reef?
+options:
+  - New South Wales
+  - Queensland
+  - Victoria
+  - Western Australia
+answer: 1
+hint: The north-east of the country.
+explanation: |
+  The **Great Barrier Reef** stretches over 2,300 km along the coast of **Queensland**. It is the largest coral reef system, made of about 3,000 individual reefs, and is threatened by marine heatwaves that cause coral bleaching.
+author: shubhamvyas26

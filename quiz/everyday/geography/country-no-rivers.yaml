@@ -1,0 +1,15 @@
+id: country-no-rivers
+category: geography
+difficulty: hard
+type: choice
+question: Which large country has no permanent natural rivers?
+options:
+  - Egypt
+  - Saudi Arabia
+  - Iran
+  - Spain
+answer: 1
+hint: It relies on groundwater and desalination.
+explanation: |
+  **Saudi Arabia** has no permanent rivers, only **wadis** that flow after rare rains. It gets water from ancient groundwater aquifers and is among the world's largest producers of desalinated water. Egypt, by contrast, depends on the Nile.
+author: shubhamvyas26

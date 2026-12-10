@@ -1,0 +1,15 @@
+id: countries-equator-count
+category: geography
+difficulty: hard
+type: choice
+question: Which of these countries does the equator NOT pass through?
+options:
+  - Kenya
+  - Indonesia
+  - Brazil
+  - Nigeria
+answer: 3
+hint: Nigeria is entirely north of it.
+explanation: |
+  The equator crosses 13 countries: Ecuador, Colombia, Brazil, São Tomé and Príncipe, Gabon, the Republic of the Congo, the DR Congo, Uganda, Kenya, Somalia, the Maldives, Indonesia and Kiribati. **Nigeria** lies entirely north of it, its southern coast at about 4° N.
+author: shubhamvyas26

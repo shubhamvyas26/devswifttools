@@ -1,0 +1,15 @@
+id: capital-switzerland
+category: geography
+difficulty: medium
+type: choice
+question: Which city is the seat of the Swiss federal government?
+options:
+  - Zurich
+  - Geneva
+  - Bern
+  - Basel
+answer: 2
+hint: Its name is linked to bears.
+explanation: |
+  **Bern** is the federal city and seat of government and parliament, though the Swiss constitution names no official capital. **Zurich** is the largest city, and Geneva hosts many international organisations, including UN offices and the Red Cross.
+author: shubhamvyas26

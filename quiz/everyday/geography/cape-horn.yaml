@@ -1,0 +1,15 @@
+id: cape-horn
+category: geography
+difficulty: hard
+type: choice
+question: Cape Horn, the southern tip of South America's islands, belongs to which country?
+options:
+  - Argentina
+  - Chile
+  - Uruguay
+  - Peru
+answer: 1
+hint: It is in Tierra del Fuego.
+explanation: |
+  **Cape Horn**, on Hornos Island in Chile's Tierra del Fuego archipelago, marks where the Atlantic and Pacific meet. Its stormy seas made rounding it a feared milestone for sailing ships before the Panama Canal opened.
+author: shubhamvyas26

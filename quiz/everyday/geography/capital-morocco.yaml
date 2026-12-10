@@ -1,0 +1,15 @@
+id: capital-morocco
+category: geography
+difficulty: medium
+type: choice
+question: What is the capital of Morocco?
+options:
+  - Casablanca
+  - Marrakesh
+  - Rabat
+  - Fez
+answer: 2
+hint: Not the biggest city.
+explanation: |
+  **Rabat**, on the Atlantic coast, is Morocco's capital and royal seat. **Casablanca** is the largest city and economic hub, and Marrakesh and Fez are famous former imperial capitals. Like Canberra and Ottawa, it is a capital people often get wrong.
+author: shubhamvyas26

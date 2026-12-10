@@ -1,0 +1,15 @@
+id: andes-continent
+category: geography
+difficulty: medium
+type: choice
+question: The Andes, the world's longest continental mountain range, run along which continent?
+options:
+  - Asia
+  - North America
+  - South America
+  - Africa
+answer: 2
+hint: Along the western edge.
+explanation: |
+  The **Andes** stretch about 7,000 km along western **South America** through seven countries. Their highest peak, **Aconcagua** in Argentina (about 6,961 m), is the highest mountain outside Asia.
+author: shubhamvyas26

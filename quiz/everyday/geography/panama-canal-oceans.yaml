@@ -1,0 +1,15 @@
+id: panama-canal-oceans
+category: geography
+difficulty: medium
+type: choice
+question: Which two oceans does the Panama Canal connect?
+options:
+  - Atlantic and Indian
+  - Atlantic and Pacific
+  - Pacific and Indian
+  - Arctic and Atlantic
+answer: 1
+hint: Ships avoid going around South America.
+explanation: |
+  The **Panama Canal**, opened in 1914, links the **Atlantic** (via the Caribbean) and the **Pacific**, saving ships a long voyage around Cape Horn. Locks lift ships about 26 m to Gatun Lake and back down. Panama took full control in 1999.
+author: shubhamvyas26

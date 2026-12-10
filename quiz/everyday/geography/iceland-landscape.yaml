@@ -1,0 +1,15 @@
+id: iceland-landscape
+category: geography
+difficulty: medium
+type: choice
+question: Iceland sits on top of which geological feature?
+options:
+  - A subduction zone
+  - The Mid-Atlantic Ridge, where two plates pull apart
+  - The Ring of Fire
+  - A hot spot only, far from plate boundaries
+answer: 1
+hint: Two plates separate there.
+explanation: |
+  **Iceland** lies on the **Mid-Atlantic Ridge**, where the North American and Eurasian plates move apart, combined with a mantle **hot spot**. That explains its volcanoes, geysers and geothermal energy, which heats most of its homes. At Þingvellir you can walk in the rift valley.
+author: shubhamvyas26

@@ -1,0 +1,15 @@
+id: angel-falls
+category: geography
+difficulty: hard
+type: choice
+question: The world's highest uninterrupted waterfall, Angel Falls, is in which country?
+options:
+  - Brazil
+  - Venezuela
+  - Canada
+  - Norway
+answer: 1
+hint: It drops from a table-top mountain.
+explanation: |
+  **Angel Falls** (Kerepakupai Merú) in **Venezuela** drops about 979 m, with an uninterrupted fall of about 807 m, from the Auyán-tepui plateau. It is named after US aviator Jimmie Angel, who flew over it in 1933.
+author: shubhamvyas26

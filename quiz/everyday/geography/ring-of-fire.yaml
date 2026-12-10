@@ -1,0 +1,15 @@
+id: ring-of-fire
+category: geography
+difficulty: hard
+type: choice
+question: Roughly what share of the world's earthquakes occur around the Pacific Ring of Fire?
+options:
+  - About 10%
+  - About 40%
+  - About 90%
+  - About 99%
+answer: 2
+hint: It is a horseshoe of plate boundaries.
+explanation: |
+  The **Ring of Fire** is a 40,000 km horseshoe of subduction zones around the Pacific. About **90%** of the world's earthquakes and around 75% of active volcanoes occur along it, from Chile and the US west coast to Japan, Indonesia and New Zealand.
+author: shubhamvyas26
