@@ -1,0 +1,15 @@
+id: first-circumnavigation
+category: history
+difficulty: medium
+type: choice
+question: The first voyage around the world (1519-1522) set out under Ferdinand Magellan. Who completed it after his death?
+options:
+  - Vasco da Gama
+  - Juan Sebastián Elcano
+  - Francis Drake
+  - Amerigo Vespucci
+answer: 1
+hint: Magellan was killed in the Philippines.
+explanation: |
+  **Magellan** led the Spanish expedition west in 1519 but was killed in the Philippines in 1521. **Juan Sebastián Elcano** brought the last ship, *Victoria*, home to Spain in 1522 with 18 of the roughly 270 men who set out. Francis Drake made the second circumnavigation, in 1577-1580.
+author: shubhamvyas26
