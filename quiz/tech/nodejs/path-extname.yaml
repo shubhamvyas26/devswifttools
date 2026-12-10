@@ -1,0 +1,20 @@
+id: path-extname
+category: nodejs
+difficulty: easy
+type: output
+question: What does this ES module print?
+code: |
+  import path from "node:path";
+  console.log(path.extname("archive.tar.gz"));
+lang: node
+options:
+  - .tar.gz
+  - .gz
+  - gz
+  - .tar
+answer: 1
+hint: It looks for the last dot.
+explanation: |
+  `path.extname` returns the part from the **last** `.` to the end, including the dot: `.gz`. It does not know about multi-part extensions like `.tar.gz`. A name with no dot, or a dotfile like `.env`, gives an empty string.
+learn: /learn/nodejs
+author: shubhamvyas26

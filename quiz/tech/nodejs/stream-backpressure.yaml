@@ -1,0 +1,16 @@
+id: stream-backpressure
+category: nodejs
+difficulty: medium
+type: choice
+question: "`writable.write(chunk)` returns `false`. What should your code do?"
+options:
+  - Retry the same chunk immediately
+  - Stop writing and wait for the `drain` event
+  - Close the stream
+  - Ignore it; the chunk was lost
+answer: 1
+hint: The return value is a signal, not an error.
+explanation: |
+  `false` means the stream's internal buffer is above its **highWaterMark**: the chunk was accepted, but you should **stop writing until `drain`** fires. Ignoring it is how memory blows up when a fast source feeds a slow destination. `pipeline` and `pipe` handle this **backpressure** for you.
+learn: /learn/nodejs
+author: shubhamvyas26

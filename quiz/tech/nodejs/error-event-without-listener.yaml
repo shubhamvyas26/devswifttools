@@ -1,0 +1,16 @@
+id: error-event-without-listener
+category: nodejs
+difficulty: medium
+type: choice
+question: An `EventEmitter` emits `"error"` and nothing is listening for it. What happens?
+options:
+  - Nothing
+  - The error is thrown, which usually crashes the process
+  - It is logged as a warning
+  - It is queued until a listener is added
+answer: 1
+hint: "`error` is the one special event name."
+explanation: |
+  `"error"` is special: emitting it with **no listener throws** the error, so an unhandled stream or socket error crashes the process. Always attach `.on("error", ...)` to sockets, streams and emitters you create, or use `pipeline` and `events.once`, which turn errors into rejections.
+learn: /learn/nodejs
+author: shubhamvyas26

@@ -1,0 +1,16 @@
+id: module-cache
+category: nodejs
+difficulty: hard
+type: choice
+question: Two files both import `./config.js`. How many times does its top-level code run?
+options:
+  - Once per importing file
+  - Once; later imports get the cached module
+  - Every time a function from it is called
+  - It depends on file size
+answer: 1
+hint: Modules are singletons per resolved path.
+explanation: |
+  Both CommonJS and ES modules are **evaluated once** and **cached** by their resolved path, so every importer gets the same module instance, and state in it is shared. That is why a module can safely hold a database pool. A different path (or a symlink resolved differently) can create a second instance.
+learn: /learn/nodejs
+author: shubhamvyas26

@@ -1,0 +1,24 @@
+id: emit-is-synchronous
+category: nodejs
+difficulty: medium
+type: output
+question: What does this ES module print?
+code: |
+  import { EventEmitter } from "node:events";
+  const e = new EventEmitter();
+  e.on("x", () => console.log("listener"));
+  console.log("before");
+  e.emit("x");
+  console.log("after");
+lang: node
+options:
+  - before after listener
+  - before listener after
+  - listener before after
+  - before after
+answer: 1
+hint: Events are not queued.
+explanation: |
+  `emit` calls every listener **synchronously**, in the order they were added, before it returns. So `listener` prints between `before` and `after`. If a listener must not block the emitter, it should defer its own work with `setImmediate` or a promise.
+learn: /learn/nodejs
+author: shubhamvyas26

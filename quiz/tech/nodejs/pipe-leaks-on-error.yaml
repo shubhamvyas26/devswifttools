@@ -1,0 +1,26 @@
+id: pipe-leaks-on-error
+category: nodejs
+difficulty: hard
+type: bug
+question: When the upload is cancelled midway, file descriptors leak. What is wrong?
+code: |
+  import { createReadStream, createWriteStream } from "node:fs";
+  import { createGzip } from "node:zlib";
+
+  function compress(src, dest) {
+    createReadStream(src)
+      .pipe(createGzip())
+      .pipe(createWriteStream(dest));
+  }
+lang: node
+options:
+  - "`createGzip` must be awaited"
+  - "`.pipe()` does not forward errors or close the other streams when one fails"
+  - Write streams cannot be piped into
+  - "`src` must be a URL"
+answer: 1
+hint: What happens to the write stream if the read stream errors?
+explanation: |
+  With `.pipe()`, an error in one stream is **not propagated**: the others stay open, holding file descriptors, and the error is unhandled. Use `await pipeline(createReadStream(src), createGzip(), createWriteStream(dest))` from `node:stream/promises`, which destroys every stream on failure and rejects once.
+learn: /learn/nodejs
+author: shubhamvyas26

@@ -1,0 +1,27 @@
+id: util-parseargs
+category: nodejs
+difficulty: medium
+type: output
+question: What does this ES module print?
+code: |
+  import { parseArgs } from "node:util";
+  const { values } = parseArgs({
+    args: ["--port", "8080", "-v"],
+    options: {
+      port: { type: "string" },
+      verbose: { type: "boolean", short: "v" },
+    },
+  });
+  console.log(values.port, values.verbose);
+lang: node
+options:
+  - 8080 true
+  - 8080 undefined
+  - undefined true
+  - "Throws: unknown option -v"
+answer: 0
+hint: "`short` maps a one-letter flag to an option."
+explanation: |
+  `util.parseArgs` is a built-in argument parser. `--port 8080` fills the string option `port` (values stay **strings**), and `-v` is the `short` alias for the boolean `verbose`, giving `true`. Unknown options throw by default, which catches typos in flags.
+learn: /learn/nodejs
+author: shubhamvyas26

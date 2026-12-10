@@ -1,0 +1,16 @@
+id: http-keepalive-default
+category: nodejs
+difficulty: hard
+type: choice
+question: Since Node.js 19, what does the default global HTTP agent do with connections?
+options:
+  - Opens a new TCP connection for every request
+  - Keeps connections alive and reuses them
+  - Uses HTTP/3
+  - Limits you to 5 sockets per host
+answer: 1
+hint: This made outgoing requests faster out of the box.
+explanation: |
+  Since **Node.js 19**, `http.globalAgent` and `https.globalAgent` use **keep-alive** by default, reusing TCP (and TLS) connections across requests instead of paying the handshake each time. The built-in `fetch` (undici) also pools connections. Servers must handle idle keep-alive sockets accordingly.
+learn: /learn/nodejs
+author: shubhamvyas26

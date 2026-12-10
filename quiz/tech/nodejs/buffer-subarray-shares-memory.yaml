@@ -1,0 +1,22 @@
+id: buffer-subarray-shares-memory
+category: nodejs
+difficulty: hard
+type: output
+question: What does this ES module print?
+code: |
+  const a = Buffer.from("abc");
+  const b = a.subarray(0, 1);
+  b[0] = 0x7a;
+  console.log(a.toString());
+lang: node
+options:
+  - abc
+  - zbc
+  - z
+  - "Throws: buffer is read-only"
+answer: 1
+hint: Does `subarray` copy?
+explanation: |
+  `subarray` (and the deprecated `buf.slice`) returns a **view on the same memory**, not a copy, so writing `0x7a` (`z`) into `b` changes `a` too: `zbc`. This makes slicing cheap but surprising. Use `Buffer.from(b)` or `Uint8Array.prototype.slice.call(a, 0, 1)` when you need an independent copy.
+learn: /learn/nodejs
+author: shubhamvyas26

@@ -1,0 +1,16 @@
+id: type-module
+category: nodejs
+difficulty: easy
+type: choice
+question: 'What does `"type": "module"` in `package.json` do?'
+options:
+  - Publishes the package as a module on npm
+  - Makes `.js` files in the package load as ES modules
+  - Enables TypeScript
+  - Bundles the package
+answer: 1
+hint: It changes how `.js` files are parsed.
+explanation: |
+  With `"type": "module"`, Node.js treats `.js` files in that package as **ES modules** (`import`/`export`). Without it, `.js` means CommonJS (`require`). Whatever the setting, `.mjs` is always ESM and `.cjs` is always CommonJS.
+learn: /learn/nodejs
+author: shubhamvyas26

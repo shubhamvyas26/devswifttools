@@ -1,0 +1,16 @@
+id: what-is-nodejs
+category: nodejs
+difficulty: easy
+type: choice
+question: What is Node.js?
+options:
+  - A JavaScript framework for building UIs
+  - A JavaScript runtime built on the V8 engine that runs outside the browser
+  - A database for JSON
+  - A compiler from JavaScript to C++
+answer: 1
+hint: It is the same engine Chrome uses.
+explanation: |
+  Node.js is a **runtime**: it embeds Google's **V8** JavaScript engine and adds APIs a browser does not have, such as files, processes, sockets and HTTP servers, all driven by an event loop from **libuv**. It is not a framework; frameworks like Express or Fastify run on top of it.
+learn: /learn/nodejs
+author: shubhamvyas26

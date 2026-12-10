@@ -1,0 +1,16 @@
+id: built-in-fetch
+category: nodejs
+difficulty: easy
+type: choice
+question: Do you need a package such as `node-fetch` to call `fetch` in current Node.js?
+options:
+  - Yes, always
+  - No, `fetch` is a global since Node.js 18
+  - Only on Windows
+  - Only inside ES modules
+answer: 1
+hint: It arrived along with the web streams APIs.
+explanation: |
+  `fetch`, `Request`, `Response`, `Headers` and `FormData` are **globals** in Node.js 18 and later, implemented by the bundled **undici** library. They follow the browser standard, so the same code runs in both. `node-fetch` is only needed for very old Node versions.
+learn: /learn/nodejs
+author: shubhamvyas26

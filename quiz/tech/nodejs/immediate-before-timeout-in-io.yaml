@@ -1,0 +1,23 @@
+id: immediate-before-timeout-in-io
+category: nodejs
+difficulty: medium
+type: output
+question: What does this ES module print?
+code: |
+  import { readFile } from "node:fs";
+  readFile(new URL(import.meta.url), () => {
+    setTimeout(() => console.log("timeout"), 0);
+    setImmediate(() => console.log("immediate"));
+  });
+lang: node
+options:
+  - timeout immediate
+  - immediate timeout
+  - It varies between runs
+  - Only immediate
+answer: 1
+hint: Think about which event-loop phase comes after the poll phase.
+explanation: |
+  The `readFile` callback runs in the **poll** phase. The next phase is **check**, where `setImmediate` callbacks run, and timers only run when the loop wraps around, so inside an I/O callback `immediate` always comes first. From the main module the order of the two is not guaranteed.
+learn: /learn/nodejs
+author: shubhamvyas26

@@ -1,0 +1,19 @@
+id: buffer-base64
+category: nodejs
+difficulty: medium
+type: output
+question: What does this ES module print?
+code: |
+  console.log(Buffer.from("hi").toString("base64"), Buffer.from("aGk=", "base64").toString());
+lang: node
+options:
+  - aGk= hi
+  - hi aGk=
+  - aGk hi
+  - 6869 hi
+answer: 0
+hint: The second argument of `Buffer.from` is the input encoding.
+explanation: |
+  `toString("base64")` **encodes** the bytes `h i` as `aGk=`. `Buffer.from(str, "base64")` **decodes** base64 back into bytes, and `toString()` defaults to UTF-8, giving `hi`. Buffers also support `hex`, `base64url` and `latin1`.
+learn: /learn/nodejs
+author: shubhamvyas26

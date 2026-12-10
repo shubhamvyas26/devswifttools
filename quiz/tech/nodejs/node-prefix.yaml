@@ -1,0 +1,16 @@
+id: node-prefix
+category: nodejs
+difficulty: easy
+type: choice
+question: What does the `node:` prefix in `import fs from "node:fs"` mean?
+options:
+  - The module comes from npm
+  - It is a built-in Node.js module
+  - It loads a native C++ addon
+  - It is only for Node 12 and older
+answer: 1
+hint: It removes any doubt about where the module comes from.
+explanation: |
+  The `node:` scheme always refers to a **built-in module**, so an npm package called `fs` can never shadow it. It is optional for most built-ins, but some newer modules such as `node:test` and `node:sqlite` are only available with the prefix. Using it everywhere makes imports unambiguous.
+learn: /learn/nodejs
+author: shubhamvyas26

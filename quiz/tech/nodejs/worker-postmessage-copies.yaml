@@ -1,0 +1,16 @@
+id: worker-postmessage-copies
+category: nodejs
+difficulty: hard
+type: choice
+question: You `postMessage` a large object to a worker thread and then change it in the main thread. What does the worker see?
+options:
+  - The changes, because threads share memory
+  - "The original values: the object was copied with the structured clone algorithm"
+  - An error, because objects cannot be sent
+  - A frozen proxy
+answer: 1
+hint: Only one kind of memory is shared.
+explanation: |
+  `postMessage` **copies** data with the **structured clone** algorithm, so later changes on either side are invisible to the other. To avoid the copy you can **transfer** an `ArrayBuffer` (the sender loses access), and to truly share memory use a `SharedArrayBuffer` with `Atomics` for synchronisation.
+learn: /learn/nodejs
+author: shubhamvyas26

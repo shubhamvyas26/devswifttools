@@ -1,0 +1,22 @@
+id: exit-handler-is-sync
+category: nodejs
+difficulty: hard
+type: output
+question: What does this ES module print?
+code: |
+  process.on("exit", () => {
+    setTimeout(() => console.log("later"), 0);
+    console.log("exit");
+  });
+lang: node
+options:
+  - exit later
+  - exit
+  - later exit
+  - Nothing
+answer: 1
+hint: Is the event loop still running in an exit listener?
+explanation: |
+  By the time `"exit"` fires the event loop has stopped, so listeners may only do **synchronous** work: `exit` prints, but the timer never fires. For async cleanup such as flushing logs or closing a database, handle `SIGTERM`/`SIGINT` or `beforeExit` instead.
+learn: /learn/nodejs
+author: shubhamvyas26

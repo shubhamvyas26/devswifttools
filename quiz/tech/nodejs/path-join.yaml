@@ -1,0 +1,20 @@
+id: path-join
+category: nodejs
+difficulty: easy
+type: output
+question: What does this ES module print?
+code: |
+  import path from "node:path";
+  console.log(path.join("/a/b", "../c", "d.txt"));
+lang: node
+options:
+  - /a/b/../c/d.txt
+  - /a/c/d.txt
+  - /c/d.txt
+  - a/c/d.txt
+answer: 1
+hint: "`join` also normalises the result."
+explanation: |
+  `path.join` joins the segments with the platform separator and **normalises** the result, resolving `..` and `.`. `/a/b` then `..` goes back to `/a`, then `c/d.txt`: `/a/c/d.txt`. Use `path.resolve` when you need an absolute path based on the current directory.
+learn: /learn/nodejs
+author: shubhamvyas26

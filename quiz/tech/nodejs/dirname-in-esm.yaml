@@ -1,0 +1,16 @@
+id: dirname-in-esm
+category: nodejs
+difficulty: easy
+type: choice
+question: In an ES module, how do you get the directory of the current file?
+options:
+  - "`__dirname`"
+  - "`import.meta.dirname`"
+  - "`process.cwd()`"
+  - "`require.main.path`"
+answer: 1
+hint: "`__dirname` only exists in CommonJS."
+explanation: |
+  `__dirname` and `__filename` are **CommonJS** variables and do not exist in ES modules. Since Node.js 20.11, use **`import.meta.dirname`** and `import.meta.filename`. `process.cwd()` is the directory Node was started from, which is often a different folder.
+learn: /learn/nodejs
+author: shubhamvyas26

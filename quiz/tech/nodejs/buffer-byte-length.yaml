@@ -1,0 +1,19 @@
+id: buffer-byte-length
+category: nodejs
+difficulty: easy
+type: output
+question: What does this ES module print?
+code: |
+  console.log(Buffer.from("héllo").length, "héllo".length);
+lang: node
+options:
+  - 5 5
+  - 6 5
+  - 5 6
+  - 10 5
+answer: 1
+hint: A Buffer counts bytes.
+explanation: |
+  `Buffer.from(string)` encodes the string as **UTF-8** by default, and `é` takes two bytes, so the buffer has 6 bytes. A JavaScript string's `length` counts UTF-16 code units, which is 5 here. Use `Buffer.byteLength(str)` to size HTTP bodies, not `str.length`.
+learn: /learn/nodejs
+author: shubhamvyas26

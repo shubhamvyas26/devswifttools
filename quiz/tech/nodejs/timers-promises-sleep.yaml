@@ -1,0 +1,21 @@
+id: timers-promises-sleep
+category: nodejs
+difficulty: hard
+type: output
+question: What does this ES module print?
+code: |
+  import { setTimeout as sleep } from "node:timers/promises";
+  const result = await sleep(10, "done");
+  console.log(result);
+lang: node
+options:
+  - undefined
+  - done
+  - A Timeout object
+  - "10"
+answer: 1
+hint: The second argument has a purpose here.
+explanation: |
+  `node:timers/promises` exports promise versions of the timers. `setTimeout(ms, value)` returns a promise that resolves to **`value`** after `ms`, so `result` is `"done"`. It also accepts `{ signal }` to cancel the wait, and `setInterval` there is an async iterator.
+learn: /learn/nodejs
+author: shubhamvyas26

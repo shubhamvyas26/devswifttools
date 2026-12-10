@@ -1,0 +1,20 @@
+id: url-searchparams
+category: nodejs
+difficulty: medium
+type: output
+question: What does this ES module print?
+code: |
+  const u = new URL("https://example.dev/a/b?tag=go&tag=js");
+  console.log(u.searchParams.getAll("tag").join(), u.pathname);
+lang: node
+options:
+  - go,js /a/b
+  - js /a/b
+  - go /a/b?tag=go&tag=js
+  - go,js a/b
+answer: 0
+hint: "`get` returns one value; `getAll` returns every one."
+explanation: |
+  The WHATWG `URL` class (a global in Node.js and browsers) parses a URL into parts. `searchParams.getAll("tag")` returns **every** value for a repeated key, `["go", "js"]`, while `get` would return only the first. `pathname` is `/a/b`. Prefer it to the legacy `url.parse`.
+learn: /learn/nodejs
+author: shubhamvyas26

@@ -1,0 +1,16 @@
+id: worker-threads-cpu
+category: nodejs
+difficulty: medium
+type: choice
+question: An endpoint resizes images in pure JavaScript and every other request slows down while it runs. What helps most?
+options:
+  - Making the handler `async`
+  - Moving the work to `worker_threads`
+  - Wrapping it in `setTimeout(fn, 0)`
+  - Using `process.nextTick`
+answer: 1
+hint: "`async` does not move CPU work anywhere."
+explanation: |
+  JavaScript runs on **one main thread**, so CPU-heavy work blocks the event loop no matter how it is wrapped; `async`, `setTimeout` and `nextTick` only change *when* it runs. **Worker threads** run JavaScript in parallel on other threads; use a pool such as `piscina` to reuse workers.
+learn: /learn/nodejs
+author: shubhamvyas26

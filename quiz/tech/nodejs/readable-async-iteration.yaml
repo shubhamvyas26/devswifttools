@@ -1,0 +1,24 @@
+id: readable-async-iteration
+category: nodejs
+difficulty: hard
+type: output
+question: What does this ES module print?
+code: |
+  import { Readable } from "node:stream";
+  let out = "";
+  for await (const chunk of Readable.from(["a", "b", "c"])) {
+    out += chunk;
+  }
+  console.log(out, out.length);
+lang: node
+options:
+  - abc 3
+  - a 1
+  - "[object Object] 15"
+  - "Throws: streams are not iterable"
+answer: 0
+hint: Readable streams are async iterables.
+explanation: |
+  Readable streams implement **`Symbol.asyncIterator`**, so `for await` reads chunks one at a time and respects backpressure. `Readable.from` turns any iterable into an object-mode stream, emitting each string as its own chunk. Top-level `await` works because this is an ES module.
+learn: /learn/nodejs
+author: shubhamvyas26

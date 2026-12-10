@@ -1,0 +1,16 @@
+id: esm-live-bindings
+category: nodejs
+difficulty: hard
+type: choice
+question: "`counter.js` exports `let count = 0` and a function that increments it. After calling the function, what does an importer see when it reads `count`?"
+options:
+  - 0, because imports are copies
+  - The new value, because ES module imports are live bindings
+  - undefined
+  - A TypeError
+answer: 1
+hint: CommonJS and ESM differ here.
+explanation: |
+  ES module imports are **live bindings**: they refer to the exporting module's variable, so updates are visible to importers (who cannot assign to it themselves). CommonJS `require` instead returns the `module.exports` object, and destructuring a number from it gives a **copy** that never updates.
+learn: /learn/nodejs
+author: shubhamvyas26

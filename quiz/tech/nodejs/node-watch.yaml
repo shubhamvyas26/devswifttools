@@ -1,0 +1,16 @@
+id: node-watch
+category: nodejs
+difficulty: easy
+type: choice
+question: What does `node --watch app.js` do?
+options:
+  - Prints every function call
+  - Restarts the process when `app.js` or a file it imports changes
+  - Watches memory usage
+  - Runs the app in the background
+answer: 1
+hint: It replaces a popular dev dependency.
+explanation: |
+  `--watch` (stable since Node.js 22) runs the script and **restarts** it whenever the entry file or anything it imports changes, like `nodemon`. Add `--watch-path` to watch other folders. It is for development, not for keeping production processes alive.
+learn: /learn/nodejs
+author: shubhamvyas26

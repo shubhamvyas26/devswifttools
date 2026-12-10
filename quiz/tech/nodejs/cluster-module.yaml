@@ -1,0 +1,16 @@
+id: cluster-module
+category: nodejs
+difficulty: medium
+type: choice
+question: What does the `cluster` module let you do?
+options:
+  - Run several Node.js processes that share one server port
+  - Connect to a database cluster
+  - Share memory between threads
+  - Run Kubernetes pods
+answer: 0
+hint: One process per CPU core.
+explanation: |
+  `cluster` forks **worker processes** of the same app that share a listening port, so an HTTP server can use every CPU core. Each worker has its own memory and event loop. Many deployments now get the same effect with a process manager or several containers behind a load balancer.
+learn: /learn/nodejs
+author: shubhamvyas26

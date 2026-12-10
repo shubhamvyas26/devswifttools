@@ -1,0 +1,16 @@
+id: require-esm
+category: nodejs
+difficulty: medium
+type: choice
+question: In Node.js 22.12 and later, can CommonJS code `require()` an ES module?
+options:
+  - No, never
+  - Yes, as long as the module (and its imports) has no top-level `await`
+  - Yes, but only with `--experimental-vm-modules`
+  - Only JSON modules
+answer: 1
+hint: This was a long-standing pain point that was finally fixed.
+explanation: |
+  Since **Node.js 22.12** (and 20.19), `require(esm)` works without a flag: the module graph is loaded **synchronously** and you get its namespace object. It throws `ERR_REQUIRE_ASYNC_MODULE` if the graph uses **top-level `await`**, because `require` cannot wait.
+learn: /learn/nodejs
+author: shubhamvyas26

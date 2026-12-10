@@ -1,0 +1,19 @@
+id: missing-env-var
+category: nodejs
+difficulty: easy
+type: output
+question: What does this ES module print?
+code: |
+  console.log(process.env.SURELY_NOT_SET_QUIZ_VAR);
+lang: node
+options:
+  - undefined
+  - "null"
+  - '""'
+  - Throws ReferenceError
+answer: 0
+hint: "`process.env` is a plain object."
+explanation: |
+  `process.env` is an object of the environment's variables, and a missing one is just a missing property: `undefined`. All values that do exist are **strings**, so `PORT=3000` gives `"3000"`; convert with `Number(process.env.PORT)` and provide defaults with `??`.
+learn: /learn/nodejs
+author: shubhamvyas26

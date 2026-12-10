@@ -1,0 +1,16 @@
+id: fs-promises
+category: nodejs
+difficulty: medium
+type: choice
+question: Which import gives you a promise-based `readFile` you can `await`?
+options:
+  - '`import { readFile } from "node:fs"`'
+  - '`import { readFile } from "node:fs/promises"`'
+  - '`import { readFileAsync } from "node:fs"`'
+  - '`import readFile from "node:promises"`'
+answer: 1
+hint: There is a separate entry point.
+explanation: |
+  `node:fs/promises` exports promise-returning versions of the file APIs, so you can write `const text = await readFile(path, "utf8")`. `node:fs` has the callback and `Sync` versions. Avoid the `Sync` ones in servers because they block the event loop.
+learn: /learn/nodejs
+author: shubhamvyas26

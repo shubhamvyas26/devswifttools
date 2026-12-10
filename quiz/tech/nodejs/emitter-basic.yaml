@@ -1,0 +1,23 @@
+id: emitter-basic
+category: nodejs
+difficulty: easy
+type: output
+question: What does this ES module print?
+code: |
+  import { EventEmitter } from "node:events";
+  const e = new EventEmitter();
+  e.on("hi", (n) => console.log("hi", n));
+  e.emit("hi", 1);
+  e.emit("hi", 2);
+lang: node
+options:
+  - hi 1
+  - hi 1 hi 2
+  - hi 2
+  - Nothing
+answer: 1
+hint: "`on` keeps listening."
+explanation: |
+  `on` registers a listener that runs for **every** emit of that event, so both emits print: `hi 1` then `hi 2`. Arguments after the event name are passed to the listener. Use `once` for a listener that should run a single time.
+learn: /learn/nodejs
+author: shubhamvyas26

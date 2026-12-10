@@ -1,0 +1,23 @@
+id: sync-hash-in-handler
+category: nodejs
+difficulty: medium
+type: bug
+question: Under load, logins make the whole API slow. What is wrong?
+code: |
+  app.post("/login", (req, res) => {
+    const user = findUser(req.body.email);
+    const hash = crypto.pbkdf2Sync(req.body.password, user.salt, 600000, 64, "sha512");
+    res.json({ ok: hash.equals(user.hash) });
+  });
+lang: node
+options:
+  - "`pbkdf2` is not secure"
+  - "`pbkdf2Sync` blocks the event loop for every login, so no other request can run meanwhile"
+  - "`res.json` is slow"
+  - "`findUser` should be cached"
+answer: 1
+hint: What does the `Sync` suffix mean for other requests?
+explanation: |
+  600,000 PBKDF2 iterations take a long time, and **`pbkdf2Sync` runs on the main thread**, so the whole server freezes during each login. Use the async `crypto.pbkdf2` (or `scrypt`), which runs on the **libuv thread pool** and leaves the event loop free. Compare hashes with `crypto.timingSafeEqual`.
+learn: /learn/nodejs
+author: shubhamvyas26

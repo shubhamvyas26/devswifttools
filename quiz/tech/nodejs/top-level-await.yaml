@@ -1,0 +1,16 @@
+id: top-level-await
+category: nodejs
+difficulty: medium
+type: choice
+question: Where can you use `await` outside an async function?
+options:
+  - Anywhere
+  - At the top level of an ES module
+  - At the top level of a CommonJS file
+  - Nowhere
+answer: 1
+hint: It depends on the module system.
+explanation: |
+  **Top-level `await`** is allowed in **ES modules** (`.mjs`, or `.js` with `"type": "module"`). Modules that import one with a pending top-level await wait for it to finish. In CommonJS it is a syntax error; wrap the code in an async function instead.
+learn: /learn/nodejs
+author: shubhamvyas26

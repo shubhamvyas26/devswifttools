@@ -1,0 +1,16 @@
+id: omit-dev
+category: nodejs
+difficulty: medium
+type: choice
+question: What does `npm install --omit=dev` (or `NODE_ENV=production npm install`) skip?
+options:
+  - Packages in `devDependencies`
+  - Packages with a version below 1.0
+  - Optional native addons only
+  - The lock file
+answer: 0
+hint: Test tools are not needed in production.
+explanation: |
+  It skips **`devDependencies`**: test runners, linters, bundlers and type definitions that the running app does not need. This keeps production images smaller and reduces attack surface. Anything the app imports at run time must therefore be in `dependencies`.
+learn: /learn/nodejs
+author: shubhamvyas26

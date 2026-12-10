@@ -1,0 +1,16 @@
+id: random-uuid
+category: nodejs
+difficulty: medium
+type: choice
+question: How do you generate a random UUID in Node.js without a package?
+options:
+  - "`crypto.randomUUID()`"
+  - "`Math.uuid()`"
+  - '`require("uuid")`'
+  - "`Buffer.uuid()`"
+answer: 0
+hint: It is on the global `crypto` object too.
+explanation: |
+  `crypto.randomUUID()` returns a random **version 4 UUID** using a cryptographically secure generator. It is available from `node:crypto` and on the global Web Crypto `crypto` object, as in browsers. Never build IDs from `Math.random()`, which is not secure.
+learn: /learn/nodejs
+author: shubhamvyas26

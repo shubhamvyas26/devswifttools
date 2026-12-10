@@ -1,0 +1,16 @@
+id: process-argv
+category: nodejs
+difficulty: easy
+type: choice
+question: You run `node app.js --port 3000`. At which index of `process.argv` is `"--port"`?
+options:
+  - "0"
+  - "1"
+  - "2"
+  - "3"
+answer: 2
+hint: The first two entries are not your arguments.
+explanation: |
+  `process.argv[0]` is the path to the `node` executable and `process.argv[1]` is the script path, so your own arguments start at **index 2**. A common idiom is `process.argv.slice(2)`. For real flag parsing, the built-in `util.parseArgs` handles `--port 3000`, `--port=3000` and short flags.
+learn: /learn/nodejs
+author: shubhamvyas26

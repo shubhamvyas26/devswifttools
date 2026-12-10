@@ -1,0 +1,16 @@
+id: pipeline-vs-pipe
+category: nodejs
+difficulty: medium
+type: choice
+question: Why prefer `stream.pipeline` (or `stream/promises`) over chaining `.pipe()`?
+options:
+  - It is faster
+  - It forwards errors and destroys every stream when one fails
+  - It compresses data
+  - "`pipe` is removed in Node 22"
+answer: 1
+hint: What happens to the other streams when one in the middle errors?
+explanation: |
+  `.pipe()` does not forward errors: if a stream in the chain fails, the others stay open, leaking file descriptors, and you must attach an `error` listener to each. **`pipeline`** wires up error handling, **destroys all streams** on failure and calls back (or rejects) once, which is the safe default.
+learn: /learn/nodejs
+author: shubhamvyas26

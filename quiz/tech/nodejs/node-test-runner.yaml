@@ -1,0 +1,16 @@
+id: node-test-runner
+category: nodejs
+difficulty: medium
+type: choice
+question: Which of these runs tests without installing anything?
+options:
+  - "`node --test`"
+  - "`node test`"
+  - "`npm jest`"
+  - "`node --spec`"
+answer: 0
+hint: Node.js ships a test runner.
+explanation: |
+  Node.js has a **built-in test runner**: write tests with `import { test } from "node:test"` and `node:assert`, then run `node --test`, which finds test files automatically. It supports subtests, mocking, snapshot tests, coverage (`--experimental-test-coverage`) and watch mode.
+learn: /learn/nodejs
+author: shubhamvyas26

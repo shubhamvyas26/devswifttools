@@ -1,0 +1,16 @@
+id: env-file
+category: nodejs
+difficulty: medium
+type: choice
+question: How can Node.js load variables from a `.env` file without the `dotenv` package?
+options:
+  - It reads `.env` automatically
+  - "`node --env-file=.env app.js`"
+  - "`process.loadEnv()`"
+  - It cannot
+answer: 1
+hint: It is a command-line flag.
+explanation: |
+  Since **Node.js 20.6**, `--env-file=.env` loads the file into `process.env` before your code runs; Node 22 also has `--env-file-if-exists` and `process.loadEnvFile()`. Real environment variables win over values in the file. Keep `.env` out of git.
+learn: /learn/nodejs
+author: shubhamvyas26

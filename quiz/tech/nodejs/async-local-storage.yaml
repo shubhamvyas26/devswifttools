@@ -1,0 +1,16 @@
+id: async-local-storage
+category: nodejs
+difficulty: hard
+type: choice
+question: What is `AsyncLocalStorage` (from `node:async_hooks`) for?
+options:
+  - Storing data on disk asynchronously
+  - Keeping a value, such as a request ID, available across every async call made while handling one request
+  - Caching HTTP responses
+  - Sharing memory between worker threads
+answer: 1
+hint: Think of it as thread-local storage for async code.
+explanation: |
+  `AsyncLocalStorage` gives you **context that follows async execution**: values set with `als.run(store, fn)` can be read with `als.getStore()` from any callback or promise started inside `fn`, without passing them down. Logging libraries use it to tag every log line with the current request ID.
+learn: /learn/nodejs
+author: shubhamvyas26

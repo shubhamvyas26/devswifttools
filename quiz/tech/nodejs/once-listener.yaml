@@ -1,0 +1,24 @@
+id: once-listener
+category: nodejs
+difficulty: medium
+type: output
+question: What does this ES module print?
+code: |
+  import { EventEmitter } from "node:events";
+  const e = new EventEmitter();
+  e.once("x", () => console.log("x"));
+  e.emit("x");
+  e.emit("x");
+  console.log(e.listenerCount("x"));
+lang: node
+options:
+  - x x 0
+  - x 0
+  - x 1
+  - x x 1
+answer: 1
+hint: "`once` removes itself."
+explanation: |
+  A `once` listener is **removed before it runs**, so the second emit finds no listener: it prints `x` once, and the listener count is `0`. `emit` returns `false` when there were no listeners, which you can use to detect unhandled events.
+learn: /learn/nodejs
+author: shubhamvyas26

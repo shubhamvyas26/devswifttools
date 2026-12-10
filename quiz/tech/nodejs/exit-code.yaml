@@ -1,0 +1,16 @@
+id: exit-code
+category: nodejs
+difficulty: easy
+type: choice
+question: What does a non-zero exit code from a Node.js process tell a shell or CI system?
+options:
+  - The process succeeded
+  - The process failed
+  - The process is still running
+  - Nothing, exit codes are ignored
+answer: 1
+hint: Zero means success.
+explanation: |
+  By convention **0 means success** and anything else means failure. CI systems fail a step and shells stop `&&` chains on a non-zero code. Set it with `process.exitCode = 1` and let the process end naturally, which is safer than `process.exit(1)` because pending output still gets written.
+learn: /learn/nodejs
+author: shubhamvyas26

@@ -1,0 +1,23 @@
+id: nexttick-before-promise
+category: nodejs
+difficulty: medium
+type: output
+question: What does this print?
+code: |
+  setTimeout(() => {
+    Promise.resolve().then(() => console.log("promise"));
+    process.nextTick(() => console.log("tick"));
+    console.log("sync");
+  });
+lang: node
+options:
+  - sync promise tick
+  - sync tick promise
+  - tick promise sync
+  - promise tick sync
+answer: 1
+hint: Node has a queue that runs even before promise callbacks.
+explanation: |
+  The synchronous log runs first. When a callback finishes, Node empties the **`process.nextTick` queue** before the **promise microtask queue**, so `tick` prints before `promise`. Prefer `queueMicrotask` or promises in new code; `nextTick` exists mostly for library internals.
+learn: /learn/nodejs
+author: shubhamvyas26

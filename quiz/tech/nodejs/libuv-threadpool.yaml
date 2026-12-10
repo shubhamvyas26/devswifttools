@@ -1,0 +1,16 @@
+id: libuv-threadpool
+category: nodejs
+difficulty: hard
+type: choice
+question: Which Node.js operations use the libuv thread pool, and what is its default size?
+options:
+  - All network I/O; 1 thread
+  - File system calls, `dns.lookup`, some `crypto` and `zlib` functions; 4 threads
+  - Every promise; one thread per CPU
+  - Nothing, Node.js is single-threaded
+answer: 1
+hint: Network sockets use the OS directly.
+explanation: |
+  Network sockets use the OS's non-blocking APIs (epoll, kqueue), but work with no async OS API runs on the **libuv thread pool**: `fs`, `dns.lookup`, `crypto.pbkdf2`/`scrypt`/`randomBytes`, and `zlib`. It has **4 threads** by default, so heavy hashing can queue file reads. Raise it with `UV_THREADPOOL_SIZE`.
+learn: /learn/nodejs
+author: shubhamvyas26

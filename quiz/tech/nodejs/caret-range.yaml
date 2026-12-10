@@ -1,0 +1,16 @@
+id: caret-range
+category: nodejs
+difficulty: easy
+type: choice
+question: In `package.json`, which versions does `"^1.4.2"` allow?
+options:
+  - Exactly 1.4.2
+  - 1.4.2 up to, but not including, 2.0.0
+  - 1.4.2 up to, but not including, 1.5.0
+  - Any version
+answer: 1
+hint: The caret keeps the major version.
+explanation: |
+  A **caret** range allows any version that does not change the left-most non-zero number: `^1.4.2` means `>=1.4.2 <2.0.0`, trusting semver that minor and patch releases are compatible. A tilde `~1.4.2` allows only patches: `<1.5.0`. The lock file pins the exact version installed.
+learn: /learn/nodejs
+author: shubhamvyas26

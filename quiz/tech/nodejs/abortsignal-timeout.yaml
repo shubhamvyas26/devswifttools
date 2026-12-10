@@ -1,0 +1,16 @@
+id: abortsignal-timeout
+category: nodejs
+difficulty: medium
+type: choice
+question: How do you give a `fetch` call a 5 second time limit in Node.js?
+options:
+  - "`fetch(url, { timeout: 5000 })`"
+  - "`fetch(url, { signal: AbortSignal.timeout(5000) })`"
+  - "`setTimeout(fetch, 5000)`"
+  - "`fetch(url).timeout(5000)`"
+answer: 1
+hint: "`fetch` takes a signal."
+explanation: |
+  `fetch` has no `timeout` option; you cancel it with an **AbortSignal**. `AbortSignal.timeout(ms)` creates one that aborts itself, and the fetch then rejects with a `TimeoutError`. To combine a timeout with a manual cancel, use `AbortSignal.any([a, b])`.
+learn: /learn/nodejs
+author: shubhamvyas26

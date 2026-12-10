@@ -1,0 +1,23 @@
+id: listener-per-request-leak
+category: nodejs
+difficulty: hard
+type: bug
+question: After a few thousand requests the server logs `MaxListenersExceededWarning` and memory grows. Why?
+code: |
+  const bus = new EventEmitter();
+
+  app.get("/events", (req, res) => {
+    bus.on("update", (data) => res.write(JSON.stringify(data)));
+  });
+lang: node
+options:
+  - "`res.write` must be awaited"
+  - Each request adds a listener that is never removed, so listeners (and their `res` objects) pile up
+  - "`EventEmitter` allows only 10 events"
+  - "`JSON.stringify` leaks memory"
+answer: 1
+hint: What happens to the listener when the client disconnects?
+explanation: |
+  Every request registers a new `update` listener and **never removes it**, so closed responses stay referenced and the listener list grows forever; Node warns after 10 listeners. Remove it on disconnect: `const on = d => ...; bus.on("update", on); req.on("close", () => bus.off("update", on));`.
+learn: /learn/nodejs
+author: shubhamvyas26

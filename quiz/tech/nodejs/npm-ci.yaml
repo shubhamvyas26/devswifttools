@@ -1,0 +1,16 @@
+id: npm-ci
+category: nodejs
+difficulty: easy
+type: choice
+question: How is `npm ci` different from `npm install`?
+options:
+  - It only installs dev dependencies
+  - It installs exactly what the lock file says, after removing `node_modules`, and fails if `package.json` and the lock file disagree
+  - It updates every package to the latest version
+  - It runs the test suite
+answer: 1
+hint: It is meant for CI servers.
+explanation: |
+  `npm ci` does a **clean, reproducible** install: it deletes `node_modules`, installs exactly the versions in `package-lock.json`, and never changes the lock file. If the lock file does not match `package.json` it fails instead of fixing it. That makes builds on CI match what was tested locally.
+learn: /learn/nodejs
+author: shubhamvyas26

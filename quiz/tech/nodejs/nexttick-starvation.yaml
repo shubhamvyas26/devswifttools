@@ -1,0 +1,16 @@
+id: nexttick-starvation
+category: nodejs
+difficulty: hard
+type: choice
+question: A function keeps rescheduling itself with `process.nextTick`. What happens to I/O callbacks?
+options:
+  - They run between ticks as usual
+  - "They are starved: the event loop never gets past the nextTick queue"
+  - Node throws after 1000 ticks
+  - They run on another thread
+answer: 1
+hint: When does the nextTick queue get emptied?
+explanation: |
+  Node drains the **entire** nextTick queue, including ticks added while draining, before moving on. A function that always schedules another `nextTick` keeps the loop there forever, so timers and I/O **never run**. Use `setImmediate` for recursive scheduling, which yields to I/O each loop iteration.
+learn: /learn/nodejs
+author: shubhamvyas26
