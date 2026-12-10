@@ -1,0 +1,16 @@
+id: storage-lifecycle-rules
+category: cloud
+difficulty: medium
+type: choice
+question: Logs in a bucket are read often for a week and almost never afterwards. What is the cheapest way to keep them for a year?
+options:
+  - Keep them in the standard class forever
+  - A lifecycle rule that moves them to an infrequent-access or archive class after a week and expires them after a year
+  - Copy them to a VM disk
+  - Compress them by hand each month
+answer: 1
+hint: Storage classes trade retrieval cost for storage price.
+explanation: |
+  Object stores offer **storage classes**: standard, infrequent access, and archive tiers such as Glacier or Archive Storage, each cheaper to store but costlier or slower to read. **Lifecycle rules** move objects between classes by age and expire them automatically, so old logs cost a fraction without manual work.
+learn: /learn/devops
+author: shubhamvyas26
