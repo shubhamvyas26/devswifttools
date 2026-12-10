@@ -1,17 +1,87 @@
 # The quiz categories. A category appears on the site once it has 10 questions.
 # section: tech | everyday. order: position within its section. learn: optional lesson hub on the site.
-- { id: go, section: tech, order: 1, name: Go, blurb: Goroutines, channels, interfaces and the quirks of the language., learn: /learn/go }
-- { id: javascript, section: tech, order: 2, name: JavaScript, blurb: Closures, the event loop, coercion and modern syntax., learn: /learn/javascript }
-- { id: nodejs, section: tech, order: 3, name: Node.js, blurb: Streams, modules, the event loop and the runtime APIs., learn: /learn/nodejs }
-- { id: system-design, section: tech, order: 4, name: System design, blurb: Scaling, caching, queues, consistency and trade-offs., learn: /learn/system-design }
-- { id: lld, section: tech, order: 5, name: LLD, blurb: Object-oriented design, SOLID and design patterns., learn: /learn/lld }
-- { id: networking, section: tech, order: 6, name: Networking, blurb: TCP, HTTP, DNS, TLS and what happens on the wire., learn: /learn/networking }
-- { id: databases, section: tech, order: 7, name: Databases, blurb: SQL, indexes, transactions and isolation levels., learn: /learn/databases }
-- { id: os-concurrency, section: tech, order: 8, name: OS & concurrency, blurb: Processes, threads, memory, locks and scheduling., learn: /learn/os }
-- { id: cloud, section: tech, order: 9, name: Cloud, blurb: Compute, storage, networking and running things in the cloud., learn: /learn/devops }
-- { id: ai, section: tech, order: 10, name: AI, blurb: Machine learning basics, LLMs, embeddings and evaluation., learn: /learn/ai }
-- { id: general-knowledge, section: everyday, order: 1, name: General knowledge, blurb: A bit of everything. }
-- { id: science, section: everyday, order: 2, name: Science, blurb: Physics, chemistry, biology and space. }
-- { id: history, section: everyday, order: 3, name: History, blurb: People, empires and events that shaped the world. }
-- { id: geography, section: everyday, order: 4, name: Geography, blurb: Countries, capitals, rivers and mountains. }
-- { id: sports, section: everyday, order: 5, name: Sports, blurb: Rules, records and great moments. }
+- id: go
+  section: tech
+  order: 1
+  name: Go
+  blurb: Goroutines, channels, interfaces and the quirks of the language.
+  learn: /learn/go
+- id: javascript
+  section: tech
+  order: 2
+  name: JavaScript
+  blurb: Closures, the event loop, coercion and modern syntax.
+  learn: /learn/javascript
+- id: nodejs
+  section: tech
+  order: 3
+  name: Node.js
+  blurb: Streams, modules, the event loop and the runtime APIs.
+  learn: /learn/nodejs
+- id: system-design
+  section: tech
+  order: 4
+  name: System design
+  blurb: Scaling, caching, queues, consistency and trade-offs.
+  learn: /learn/system-design
+- id: lld
+  section: tech
+  order: 5
+  name: LLD
+  blurb: Object-oriented design, SOLID and design patterns.
+  learn: /learn/lld
+- id: networking
+  section: tech
+  order: 6
+  name: Networking
+  blurb: TCP, HTTP, DNS, TLS and what happens on the wire.
+  learn: /learn/networking
+- id: databases
+  section: tech
+  order: 7
+  name: Databases
+  blurb: SQL, indexes, transactions and isolation levels.
+  learn: /learn/databases
+- id: os-concurrency
+  section: tech
+  order: 8
+  name: OS & concurrency
+  blurb: Processes, threads, memory, locks and scheduling.
+  learn: /learn/os
+- id: cloud
+  section: tech
+  order: 9
+  name: Cloud
+  blurb: Compute, storage, networking and running things in the cloud.
+  learn: /learn/devops
+- id: ai
+  section: tech
+  order: 10
+  name: AI
+  blurb: Machine learning basics, LLMs, embeddings and evaluation.
+  learn: /learn/ai
+- id: general-knowledge
+  section: everyday
+  order: 1
+  name: General knowledge
+  blurb: A bit of everything.
+- id: science
+  section: everyday
+  order: 2
+  name: Science
+  blurb: Physics, chemistry, biology and space.
+- id: history
+  section: everyday
+  order: 3
+  name: History
+  blurb: People, empires and events that shaped the world.
+- id: geography
+  section: everyday
+  order: 4
+  name: Geography
+  blurb: Countries, capitals, rivers and mountains.
+- id: sports
+  section: everyday
+  order: 5
+  name: Sports
+  blurb: Rules, records and great moments.

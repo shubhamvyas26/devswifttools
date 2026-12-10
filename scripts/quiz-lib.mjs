@@ -9,6 +9,7 @@ const TYPES = ['choice', 'output', 'bug'];
 const LANGS = ['go', 'javascript', 'node', 'sql', 'yaml', 'bash', 'text'];
 const ID = /^[a-z0-9]+(-[a-z0-9]+)*$/;
 const MIN_EXPLANATION = 80;
+const CAT_KEYS = ['id', 'section', 'order', 'name', 'blurb', 'learn'];
 const str = (v) => typeof v === 'string' && v.trim() !== '';
 const norm = (s) => s.toLowerCase().replace(/\s+/g, ' ').trim();
 
@@ -44,6 +45,7 @@ export function buildQuiz(root) {
   const cats = new Map();
   for (const c of list) {
     if (!c || !ID.test(c.id) || !['tech', 'everyday'].includes(c.section) || !str(c.name) || !str(c.blurb) || !Number.isInteger(c.order)) errors.push(`quiz/categories.yaml: bad entry ${JSON.stringify(c)}`);
+    else if (Object.keys(c).some((k) => !CAT_KEYS.includes(k))) errors.push(`quiz/categories.yaml: "${c.id}" has unknown keys ${Object.keys(c).filter((k) => !CAT_KEYS.includes(k)).join(', ')} (a comma in a one-line entry splits the text: quote it)`)
     else if (cats.has(c.id)) errors.push(`quiz/categories.yaml: "${c.id}" listed twice`);
     else cats.set(c.id, c);
   }

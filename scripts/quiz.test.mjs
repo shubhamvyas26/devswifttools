@@ -82,3 +82,9 @@ test('matchesAnswer compares the real output', () => {
   assert.equal(matchesAnswer('3', '2'), false);
   assert.equal(matchesAnswer('1\n2\n3', '1 2 3'), true);
 });
+
+test('a comma in a one-line category entry is caught', () => {
+  const root = fs.mkdtempSync(path.join(os.tmpdir(), 'quiz-'));
+  write(root, 'quiz/categories.yaml', '- { id: go, section: tech, order: 1, name: Go, blurb: Goroutines, channels }\n');
+  assert.ok(buildQuiz(root).errors.some((e) => /unknown keys channels/.test(e)));
+});
