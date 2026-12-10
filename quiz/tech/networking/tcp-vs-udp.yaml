@@ -1,0 +1,16 @@
+id: tcp-vs-udp
+category: networking
+difficulty: easy
+type: choice
+question: What is the main difference between TCP and UDP?
+options:
+  - TCP is wireless, UDP is wired
+  - TCP gives reliable, ordered delivery over a connection; UDP sends independent datagrams with no guarantees
+  - UDP is always encrypted
+  - TCP is only for email
+answer: 1
+hint: One retransmits, one does not.
+explanation: |
+  **TCP** sets up a connection and guarantees **reliable, ordered** delivery with retransmission and flow control. **UDP** just sends datagrams: no connection, no ordering, no retransmission, but less overhead and delay, which suits games, voice and DNS queries. QUIC builds reliability on top of UDP.
+learn: /learn/networking
+author: shubhamvyas26

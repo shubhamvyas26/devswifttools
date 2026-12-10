@@ -1,0 +1,16 @@
+id: dns-ttl
+category: networking
+difficulty: medium
+type: choice
+question: You change a DNS record but some users still reach the old server for hours. Why?
+options:
+  - DNS changes take a week
+  - Resolvers cache the old answer until its TTL expires
+  - The browser is broken
+  - The record was not saved
+answer: 1
+hint: Every answer comes with an expiry.
+explanation: |
+  Every DNS answer carries a **TTL**, and resolvers and clients **cache** it for that long. Lower the TTL (to 60 to 300 seconds, say) a day before a planned migration so the change spreads quickly, then raise it again.
+learn: /learn/networking
+author: shubhamvyas26

@@ -1,0 +1,16 @@
+id: time-wait
+category: networking
+difficulty: hard
+type: choice
+question: What is the TCP TIME_WAIT state for?
+options:
+  - Waiting for the server to start
+  - Making sure delayed packets from an old connection are not mistaken for a new one using the same ports, and resending the final ACK if needed
+  - Waiting for DNS
+  - Limiting bandwidth
+answer: 1
+hint: Who closes first waits.
+explanation: |
+  The side that closes first stays in **TIME_WAIT** for twice the maximum segment lifetime. It can **resend the final ACK** if it is lost, and it stops stray old packets landing in a new connection with the same address and ports. Many short outbound connections can exhaust ports this way; connection pooling helps.
+learn: /learn/networking
+author: shubhamvyas26

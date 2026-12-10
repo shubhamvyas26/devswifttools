@@ -1,0 +1,16 @@
+id: nat-purpose
+category: networking
+difficulty: medium
+type: choice
+question: What does NAT on a home router do?
+options:
+  - Encrypts traffic
+  - Lets many devices with private IPs share one public IP address
+  - Speeds up Wi-Fi
+  - Blocks all incoming email
+answer: 1
+hint: Your laptop has a 192.168.x.x address.
+explanation: |
+  **Network Address Translation** rewrites the private source address and port of outgoing packets to the router's public IP and a port it tracks, then maps replies back. It saved IPv4 from running out sooner, but it breaks direct inbound connections, which is why peer-to-peer apps need tricks like STUN.
+learn: /learn/networking
+author: shubhamvyas26

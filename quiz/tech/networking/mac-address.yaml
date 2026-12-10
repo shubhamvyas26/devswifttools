@@ -1,0 +1,16 @@
+id: mac-address
+category: networking
+difficulty: easy
+type: choice
+question: What is a MAC address?
+options:
+  - An Apple-only address
+  - A hardware address of a network interface used within the local network
+  - A web address
+  - A temporary IP
+answer: 1
+hint: Layer 2.
+explanation: |
+  A **MAC address** is a 48-bit identifier like `3c:22:fb:12:34:56` for a network interface, used to deliver frames within a local network (layer 2). It does not cross routers; IP addresses handle routing between networks. Phones now often randomise their MAC per Wi-Fi network for privacy.
+learn: /learn/networking
+author: shubhamvyas26

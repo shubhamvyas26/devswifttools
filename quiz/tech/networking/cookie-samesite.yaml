@@ -1,0 +1,16 @@
+id: cookie-samesite
+category: networking
+difficulty: hard
+type: choice
+question: What does `SameSite=Lax` on a session cookie do?
+options:
+  - Encrypts the cookie
+  - Stops the browser sending it on most cross-site requests, such as cross-site POSTs, while allowing top-level navigation links
+  - Makes the cookie expire on close
+  - Lets JavaScript read it
+answer: 1
+hint: It is a defence against CSRF.
+explanation: |
+  `SameSite=Lax` sends the cookie on same-site requests and on top-level **GET** navigations from other sites, but not on cross-site POSTs, iframes or fetches, which blocks most **CSRF** attacks. Browsers default to Lax when unset. `Strict` blocks even links; `None` needs `Secure`.
+learn: /learn/networking
+author: shubhamvyas26

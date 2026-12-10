@@ -1,0 +1,16 @@
+id: subnet-mask
+category: networking
+difficulty: medium
+type: choice
+question: What is the subnet mask for a /24 network?
+options:
+  - 255.0.0.0
+  - 255.255.0.0
+  - 255.255.255.0
+  - 255.255.255.255
+answer: 2
+hint: 24 ones followed by 8 zeros.
+explanation: |
+  A **/24** means the first 24 bits are the network part: `11111111.11111111.11111111.00000000`, written `255.255.255.0`. A /16 is `255.255.0.0` and a /8 is `255.0.0.0`.
+learn: /learn/networking
+author: shubhamvyas26

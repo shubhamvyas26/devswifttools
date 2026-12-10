@@ -1,0 +1,16 @@
+id: anycast
+category: networking
+difficulty: hard
+type: choice
+question: How can 1.1.1.1 be served from hundreds of cities at once?
+options:
+  - DNS round robin
+  - "Anycast: many locations announce the same IP prefix, and routing sends you to the nearest one"
+  - One huge server
+  - NAT
+answer: 1
+hint: Many places, one address.
+explanation: |
+  With **anycast**, the same prefix is announced via BGP from many sites, and the internet's routing delivers each packet to the topologically **nearest** one. Public DNS resolvers and CDNs use it for low latency and to soak up DDoS traffic across locations.
+learn: /learn/networking
+author: shubhamvyas26

@@ -1,0 +1,16 @@
+id: localhost-ip
+category: networking
+difficulty: easy
+type: choice
+question: Which IPv4 address refers to your own machine?
+options:
+  - 192.168.0.1
+  - 127.0.0.1
+  - 8.8.8.8
+  - 0.0.0.0
+answer: 1
+hint: The loopback address.
+explanation: |
+  `127.0.0.1` is the **loopback** address (the whole `127.0.0.0/8` block is reserved for it); IPv6 uses `::1`. Traffic to it never leaves the machine. Binding a server to `0.0.0.0` instead means "listen on all interfaces".
+learn: /learn/networking
+author: shubhamvyas26

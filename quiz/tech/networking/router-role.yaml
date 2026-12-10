@@ -1,0 +1,16 @@
+id: router-role
+category: networking
+difficulty: easy
+type: choice
+question: What does a router do?
+options:
+  - Connects devices in the same network by MAC address only
+  - Forwards packets between different networks based on IP addresses
+  - Stores websites
+  - Translates names to IPs
+answer: 1
+hint: It connects networks together.
+explanation: |
+  A **router** connects networks and forwards packets toward their destination using its **routing table** and IP addresses. A **switch** forwards frames within one local network using MAC addresses. Home routers combine both, plus NAT, DHCP and Wi-Fi.
+learn: /learn/networking
+author: shubhamvyas26

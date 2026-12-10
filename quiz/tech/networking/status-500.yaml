@@ -1,0 +1,16 @@
+id: status-500
+category: networking
+difficulty: easy
+type: choice
+question: What does HTTP status 500 indicate?
+options:
+  - The client sent bad data
+  - Something went wrong on the server
+  - The page moved
+  - The request was successful
+answer: 1
+hint: 5xx is the server's fault.
+explanation: |
+  **500 Internal Server Error** means the server hit an unexpected problem handling the request, often an unhandled exception. Related codes: **502** Bad Gateway (a proxy got a bad upstream response), **503** Service Unavailable, **504** Gateway Timeout.
+learn: /learn/networking
+author: shubhamvyas26

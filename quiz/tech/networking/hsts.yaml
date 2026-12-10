@@ -1,0 +1,16 @@
+id: hsts
+category: networking
+difficulty: hard
+type: choice
+question: What does the `Strict-Transport-Security` header do?
+options:
+  - Encrypts cookies
+  - Tells the browser to use only HTTPS for the domain for a period, even if the user types http://
+  - Blocks iframes
+  - Enables HTTP/3
+answer: 1
+hint: It closes the gap of the first plain-HTTP request.
+explanation: |
+  **HSTS** tells the browser to rewrite all future requests to that domain to HTTPS for `max-age` seconds and to refuse certificate errors. That defeats SSL-stripping attacks. The very first visit is still exposed unless the domain is on the browser's **HSTS preload** list.
+learn: /learn/networking
+author: shubhamvyas26

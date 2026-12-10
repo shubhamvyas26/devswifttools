@@ -1,0 +1,16 @@
+id: status-404
+category: networking
+difficulty: easy
+type: choice
+question: What does HTTP status 404 mean?
+options:
+  - Server error
+  - Not Found
+  - Unauthorized
+  - Moved permanently
+answer: 1
+hint: 4xx means the client asked for something wrong.
+explanation: |
+  **404 Not Found** means the server has nothing at that URL. Status codes are grouped: 2xx success, 3xx redirection, **4xx client errors** (404, 401, 403, 429) and **5xx server errors** (500, 502, 503).
+learn: /learn/networking
+author: shubhamvyas26

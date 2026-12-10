@@ -1,0 +1,16 @@
+id: mtu-fragmentation
+category: networking
+difficulty: hard
+type: choice
+question: Large packets vanish over a VPN while small ones get through. What is a likely cause?
+options:
+  - DNS failure
+  - 'An MTU problem: packets are too big for a link and the ICMP "fragmentation needed" messages are blocked'
+  - Wrong subnet mask
+  - TLS expiry
+answer: 1
+hint: Tunnels add headers.
+explanation: |
+  A VPN adds headers, reducing the **MTU** available inside the tunnel. With the Don't Fragment bit set, routers drop oversized packets and send ICMP "Fragmentation Needed"; if a firewall blocks ICMP, **path MTU discovery** breaks and large packets silently disappear. Lower the MTU or clamp the TCP MSS.
+learn: /learn/networking
+author: shubhamvyas26

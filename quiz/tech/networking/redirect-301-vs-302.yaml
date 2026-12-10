@@ -1,0 +1,16 @@
+id: redirect-301-vs-302
+category: networking
+difficulty: medium
+type: choice
+question: What is the difference between HTTP 301 and 302 redirects?
+options:
+  - 301 is temporary, 302 permanent
+  - 301 is permanent and may be cached; 302 is temporary
+  - They are identical
+  - 302 is an error
+answer: 1
+hint: Search engines care about this.
+explanation: |
+  **301 Moved Permanently** tells clients and search engines the resource has a new home for good; browsers may cache it and search engines move ranking to the new URL. **302 Found** is temporary. **307** and **308** are their stricter versions that keep the request method and body.
+learn: /learn/networking
+author: shubhamvyas26

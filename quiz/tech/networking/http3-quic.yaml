@@ -1,0 +1,16 @@
+id: http3-quic
+category: networking
+difficulty: medium
+type: choice
+question: What transport does HTTP/3 run on?
+options:
+  - TCP
+  - QUIC over UDP
+  - SCTP
+  - WebSockets
+answer: 1
+hint: It moved off TCP.
+explanation: |
+  **HTTP/3** runs on **QUIC**, which runs on UDP and builds in TLS 1.3, streams and loss recovery. A lost packet only stalls its own stream, ending TCP's head-of-line blocking, and connections can survive a change of network, for example moving from Wi-Fi to mobile data.
+learn: /learn/networking
+author: shubhamvyas26

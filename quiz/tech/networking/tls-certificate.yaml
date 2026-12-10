@@ -1,0 +1,16 @@
+id: tls-certificate
+category: networking
+difficulty: medium
+type: choice
+question: How does a browser know a site's TLS certificate is genuine?
+options:
+  - The site says so
+  - It is signed by a certificate authority the browser trusts, through a chain of signatures
+  - It checks the IP address
+  - It asks the DNS server
+answer: 1
+hint: Chains of trust.
+explanation: |
+  The server sends its certificate plus **intermediate** certificates. The browser checks each **signature** up to a **root CA** in its trust store, that the name matches the domain, and that the certificate is in date and not revoked. Certificate Transparency logs make mis-issued certificates public.
+learn: /learn/networking
+author: shubhamvyas26

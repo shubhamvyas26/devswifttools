@@ -1,0 +1,16 @@
+id: http2-multiplexing
+category: networking
+difficulty: medium
+type: choice
+question: What is the main improvement of HTTP/2 over HTTP/1.1?
+options:
+  - It is text-based
+  - Many requests and responses are multiplexed over one connection in parallel
+  - It uses UDP
+  - It removes headers
+answer: 1
+hint: No more opening six connections per host.
+explanation: |
+  HTTP/1.1 handles one request at a time per connection, so browsers opened several connections. **HTTP/2** is binary and **multiplexes** many streams over one TCP connection, with header compression (HPACK). TCP-level head-of-line blocking remains, which HTTP/3 fixes.
+learn: /learn/networking
+author: shubhamvyas26

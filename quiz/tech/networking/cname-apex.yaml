@@ -1,0 +1,16 @@
+id: cname-apex
+category: networking
+difficulty: medium
+type: choice
+question: Why can you usually not put a CNAME record on a bare domain like `example.com`?
+options:
+  - CNAMEs are deprecated
+  - A CNAME cannot coexist with other records, and the zone apex must have SOA and NS records
+  - Apex domains cannot have IPs
+  - Browsers ignore it
+answer: 1
+hint: The apex already has records it cannot drop.
+explanation: |
+  A name with a **CNAME** may have no other records, but the zone **apex** always needs **SOA** and **NS** records, so a CNAME there is invalid. DNS providers work around it with ALIAS, ANAME or "CNAME flattening", which resolve the target and serve A/AAAA records.
+learn: /learn/networking
+author: shubhamvyas26

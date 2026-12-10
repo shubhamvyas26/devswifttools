@@ -1,0 +1,16 @@
+id: keep-alive
+category: networking
+difficulty: medium
+type: choice
+question: What does HTTP keep-alive (persistent connections) save?
+options:
+  - Bandwidth on images
+  - The cost of a new TCP and TLS handshake for every request
+  - Server disk space
+  - DNS lookups only
+answer: 1
+hint: Connections are expensive to set up.
+explanation: |
+  Reusing a connection for many requests avoids repeating the **TCP handshake** and **TLS handshake**, each costing round trips. HTTP/1.1 connections are persistent by default; HTTP/2 and HTTP/3 go further by multiplexing.
+learn: /learn/networking
+author: shubhamvyas26

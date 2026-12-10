@@ -1,0 +1,16 @@
+id: content-type-header
+category: networking
+difficulty: medium
+type: choice
+question: An API returns JSON, but the browser shows it as plain text and a client refuses to parse it. Which header is likely wrong?
+options:
+  - Accept
+  - Content-Type
+  - Cache-Control
+  - Host
+answer: 1
+hint: It describes the body.
+explanation: |
+  **Content-Type** tells the receiver what the body is, e.g. `application/json; charset=utf-8`. Clients use it to choose a parser. **Accept** is what the client sends to say what it wants back. Adding `X-Content-Type-Options: nosniff` stops browsers guessing types.
+learn: /learn/networking
+author: shubhamvyas26

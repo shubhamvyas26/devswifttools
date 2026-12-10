@@ -1,0 +1,16 @@
+id: dhcp-purpose
+category: networking
+difficulty: easy
+type: choice
+question: What does DHCP do?
+options:
+  - Resolves domain names
+  - Automatically gives devices an IP address and network settings
+  - Encrypts Wi-Fi
+  - Blocks attacks
+answer: 1
+hint: What happens when you join Wi-Fi?
+explanation: |
+  The **Dynamic Host Configuration Protocol** leases an IP address to a device joining a network, along with the subnet mask, default gateway and DNS servers. Without it, every device would need its address configured by hand.
+learn: /learn/networking
+author: shubhamvyas26

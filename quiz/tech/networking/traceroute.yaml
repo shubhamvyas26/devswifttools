@@ -1,0 +1,16 @@
+id: traceroute
+category: networking
+difficulty: medium
+type: choice
+question: How does `traceroute` discover each router on the path?
+options:
+  - It asks each router for its name
+  - It sends packets with increasing TTL values and records who replies when each one expires
+  - It reads the routing table
+  - It uses DNS
+answer: 1
+hint: TTL counts down at every hop.
+explanation: |
+  Each router decrements a packet's **TTL** (hop limit); at zero it drops the packet and sends back an **ICMP Time Exceeded** message. `traceroute` sends probes with TTL 1, 2, 3 and so on, so each hop reveals itself in turn. Routers that do not reply show as `*`.
+learn: /learn/networking
+author: shubhamvyas26

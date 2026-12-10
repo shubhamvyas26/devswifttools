@@ -1,0 +1,16 @@
+id: status-401-vs-403
+category: networking
+difficulty: medium
+type: choice
+question: What is the difference between 401 and 403?
+options:
+  - There is none
+  - 401 means not authenticated (who are you?); 403 means authenticated but not allowed
+  - 401 is for APIs, 403 for websites
+  - 403 means the server is down
+answer: 1
+hint: Identity versus permission.
+explanation: |
+  **401 Unauthorized** really means "unauthenticated": no or invalid credentials, and the response should say how to authenticate. **403 Forbidden** means the server knows who you are but you lack permission; logging in again will not help.
+learn: /learn/networking
+author: shubhamvyas26

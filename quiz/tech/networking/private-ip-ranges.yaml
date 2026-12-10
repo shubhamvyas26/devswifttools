@@ -1,0 +1,16 @@
+id: private-ip-ranges
+category: networking
+difficulty: medium
+type: choice
+question: Which of these is a private IPv4 address that is not routed on the public internet?
+options:
+  - 8.8.8.8
+  - 172.20.1.5
+  - 1.1.1.1
+  - 142.250.1.1
+answer: 1
+hint: RFC 1918 reserves three ranges.
+explanation: |
+  The private ranges are **10.0.0.0/8**, **172.16.0.0/12** (172.16 to 172.31) and **192.168.0.0/16**. `172.20.1.5` falls in the second. `8.8.8.8` and `1.1.1.1` are public DNS resolvers.
+learn: /learn/networking
+author: shubhamvyas26

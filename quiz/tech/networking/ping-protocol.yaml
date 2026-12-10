@@ -1,0 +1,16 @@
+id: ping-protocol
+category: networking
+difficulty: easy
+type: choice
+question: Which protocol does the `ping` command use?
+options:
+  - TCP
+  - UDP
+  - ICMP
+  - HTTP
+answer: 2
+hint: It is a control and error protocol at the IP layer.
+explanation: |
+  `ping` sends **ICMP Echo Request** messages and waits for Echo Replies, measuring round-trip time and packet loss. ICMP has no ports. Some networks block ICMP, so a failed ping does not always mean a host is down.
+learn: /learn/networking
+author: shubhamvyas26

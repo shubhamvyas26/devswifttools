@@ -1,0 +1,16 @@
+id: dns-over-https
+category: networking
+difficulty: hard
+type: choice
+question: What does DNS over HTTPS (DoH) protect against?
+options:
+  - Malware on websites
+  - Others on the network seeing or tampering with your DNS queries
+  - Slow DNS servers
+  - Expired certificates
+answer: 1
+hint: Classic DNS is plain text over UDP port 53.
+explanation: |
+  Classic DNS is **unencrypted**, so anyone on the path can see which names you look up or forge answers. **DoH** (and DNS over TLS) encrypts queries to the resolver. The resolver itself still sees them, and DNSSEC, which signs answers, is a separate protection.
+learn: /learn/networking
+author: shubhamvyas26

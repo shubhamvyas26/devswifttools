@@ -1,0 +1,16 @@
+id: dns-purpose
+category: networking
+difficulty: easy
+type: choice
+question: What does DNS do?
+options:
+  - Encrypts traffic
+  - Translates domain names into IP addresses
+  - Assigns IP addresses to devices
+  - Routes packets between networks
+answer: 1
+hint: Like a phone book for the internet.
+explanation: |
+  The **Domain Name System** resolves human-friendly names like `example.com` into IP addresses computers use. Resolvers cache answers for the record's **TTL**. Handing out addresses to devices on a network is DHCP's job, not DNS's.
+learn: /learn/networking
+author: shubhamvyas26

@@ -1,0 +1,16 @@
+id: cors-purpose
+category: networking
+difficulty: medium
+type: choice
+question: What is CORS?
+options:
+  - A server-side firewall
+  - A browser mechanism that lets a server say which other origins may read its responses
+  - An encryption protocol
+  - A DNS record
+answer: 1
+hint: The browser enforces it.
+explanation: |
+  Browsers apply the **same-origin policy**: scripts cannot read responses from another origin. **CORS** lets the server relax this with headers like `Access-Control-Allow-Origin`. Non-simple requests trigger a **preflight** `OPTIONS` request. CORS does not protect the server from non-browser clients.
+learn: /learn/networking
+author: shubhamvyas26

@@ -1,0 +1,16 @@
+id: url-parts
+category: networking
+difficulty: easy
+type: choice
+question: In `https://shop.example.com:8443/cart?id=7#top`, what is `shop.example.com`?
+options:
+  - The path
+  - The host
+  - The query
+  - The fragment
+answer: 1
+hint: It is what DNS resolves.
+explanation: |
+  The parts are: scheme `https`, **host** `shop.example.com`, port `8443`, path `/cart`, query `id=7`, and fragment `top`. The fragment is never sent to the server; the browser uses it to jump within the page.
+learn: /learn/networking
+author: shubhamvyas26

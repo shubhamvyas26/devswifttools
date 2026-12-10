@@ -1,0 +1,16 @@
+id: cidr-hosts
+category: networking
+difficulty: medium
+type: choice
+question: How many addresses does a /24 IPv4 block contain?
+options:
+  - "24"
+  - "128"
+  - "256"
+  - "1024"
+answer: 2
+hint: 32 minus 24 bits are left for hosts.
+explanation: |
+  A **/24** prefix fixes the first 24 bits, leaving 8 bits: 2^8 = **256** addresses. In a classic subnet, two are reserved (network and broadcast), leaving 254 usable hosts; cloud providers often reserve a few more.
+learn: /learn/networking
+author: shubhamvyas26

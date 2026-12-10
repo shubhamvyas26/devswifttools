@@ -1,0 +1,16 @@
+id: https-meaning
+category: networking
+difficulty: easy
+type: choice
+question: What does HTTPS add to HTTP?
+options:
+  - Faster downloads
+  - Encryption and server authentication using TLS
+  - Compression
+  - Caching
+answer: 1
+hint: The S stands for secure.
+explanation: |
+  **HTTPS** is HTTP over **TLS**. TLS encrypts traffic so others on the network cannot read or alter it, and the server's **certificate** proves you are talking to the real domain. It does not by itself make the website safe or honest.
+learn: /learn/networking
+author: shubhamvyas26

@@ -1,0 +1,16 @@
+id: bandwidth-delay-product
+category: networking
+difficulty: hard
+type: choice
+question: A link has 1 Gbit/s bandwidth and 100 ms round-trip time. Roughly how much data must be in flight to fill it?
+options:
+  - 1 KB
+  - About 12.5 MB
+  - 100 MB
+  - 1 GB
+answer: 1
+hint: Multiply bandwidth by round-trip time.
+explanation: |
+  The **bandwidth-delay product** is 1 Gbit/s × 0.1 s = 100 Mbit, about **12.5 MB**. TCP's window must be at least that large to keep the link full, which is why **window scaling** exists; the original 64 KB maximum window would cap this link at about 5 Mbit/s.
+learn: /learn/networking
+author: shubhamvyas26

@@ -1,0 +1,16 @@
+id: http-port
+category: networking
+difficulty: easy
+type: choice
+question: Which ports do HTTP and HTTPS use by default?
+options:
+  - 21 and 22
+  - 80 and 443
+  - 8080 and 8443
+  - 25 and 110
+answer: 1
+hint: One of them ends in 43.
+explanation: |
+  Plain **HTTP** defaults to port **80** and **HTTPS** to **443**. Port 21 is FTP, 22 is SSH, 25 is SMTP. 8080 and 8443 are common alternatives for development or proxies but are not the defaults.
+learn: /learn/networking
+author: shubhamvyas26

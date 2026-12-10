@@ -1,0 +1,16 @@
+id: sni
+category: networking
+difficulty: hard
+type: choice
+question: How does one IP address serve HTTPS for many domains with different certificates?
+options:
+  - It cannot
+  - The client sends the hostname in the TLS ClientHello (SNI), so the server picks the right certificate
+  - Each domain uses a different port
+  - DNS tells the server
+answer: 1
+hint: The server needs the name before it can pick a certificate.
+explanation: |
+  **Server Name Indication** puts the requested hostname in the TLS **ClientHello**, before encryption starts, so the server can choose the matching certificate. SNI is visible to observers; **Encrypted Client Hello** (ECH) hides it using a public key published in DNS.
+learn: /learn/networking
+author: shubhamvyas26

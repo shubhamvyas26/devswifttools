@@ -1,0 +1,16 @@
+id: get-vs-post
+category: networking
+difficulty: easy
+type: choice
+question: Which HTTP method is meant for reading a resource without changing anything?
+options:
+  - POST
+  - GET
+  - DELETE
+  - PATCH
+answer: 1
+hint: Safe methods do not change state.
+explanation: |
+  **GET** is defined as **safe** (no side effects) and **idempotent**, so browsers, caches and crawlers may repeat or prefetch it. Use POST to create or trigger actions, PUT or PATCH to update, and DELETE to remove.
+learn: /learn/networking
+author: shubhamvyas26

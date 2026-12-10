@@ -1,0 +1,16 @@
+id: idempotent-methods
+category: networking
+difficulty: medium
+type: choice
+question: Which HTTP methods are idempotent?
+options:
+  - Only GET
+  - GET, PUT, DELETE (and HEAD, OPTIONS)
+  - POST and PATCH
+  - All of them
+answer: 1
+hint: Repeating the request leaves the same state.
+explanation: |
+  **Idempotent** means making the same request many times has the same effect as making it once. GET, HEAD, OPTIONS, **PUT** (replace with this) and **DELETE** are idempotent. **POST** is not, and **PATCH** is not guaranteed to be, so automatic retries need care.
+learn: /learn/networking
+author: shubhamvyas26

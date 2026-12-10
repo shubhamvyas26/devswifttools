@@ -1,0 +1,16 @@
+id: ipv6-reason
+category: networking
+difficulty: easy
+type: choice
+question: Why was IPv6 created?
+options:
+  - To make IPv4 faster
+  - IPv4's roughly 4.3 billion addresses were running out
+  - To replace TCP
+  - To encrypt DNS
+answer: 1
+hint: 32 bits is not much for every device on Earth.
+explanation: |
+  IPv4 has 2^32, about **4.3 billion**, addresses, not enough for every phone, laptop and device. **IPv6** uses **128-bit** addresses, enough for practically unlimited devices, and drops the need for NAT. Both run side by side today.
+learn: /learn/networking
+author: shubhamvyas26

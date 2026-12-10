@@ -1,0 +1,16 @@
+id: tls13-handshake
+category: networking
+difficulty: hard
+type: choice
+question: How many round trips does a full TLS 1.3 handshake take before the client can send application data?
+options:
+  - Zero
+  - One
+  - Two
+  - Three
+answer: 1
+hint: TLS 1.2 needed two.
+explanation: |
+  A full **TLS 1.3** handshake needs **1 round trip** (TLS 1.2 needed 2), because the client sends its key share in the first message. Resumed sessions can use **0-RTT** early data, which is faster but replayable, so only use it for idempotent requests.
+learn: /learn/networking
+author: shubhamvyas26

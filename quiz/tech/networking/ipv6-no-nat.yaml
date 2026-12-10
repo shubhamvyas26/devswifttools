@@ -1,0 +1,16 @@
+id: ipv6-no-nat
+category: networking
+difficulty: hard
+type: choice
+question: With IPv6, devices usually get public addresses. What protects them from unsolicited inbound connections?
+options:
+  - NAT
+  - A stateful firewall that allows replies to outgoing traffic but blocks new inbound connections by default
+  - Nothing
+  - DNS
+answer: 1
+hint: NAT's protection was really a side effect.
+explanation: |
+  NAT's "protection" was a side effect of not knowing where to send unsolicited packets. With IPv6, routers use a **stateful firewall** that allows return traffic for connections started inside and blocks new inbound connections unless allowed, giving the same safety without breaking end-to-end addressing.
+learn: /learn/networking
+author: shubhamvyas26

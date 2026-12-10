@@ -1,0 +1,16 @@
+id: bgp-role
+category: networking
+difficulty: hard
+type: choice
+question: What does BGP do?
+options:
+  - Assigns IP addresses to devices
+  - Exchanges routes between autonomous systems, deciding how traffic crosses the internet
+  - Resolves names
+  - Encrypts traffic between data centres
+answer: 1
+hint: The routing protocol between networks of networks.
+explanation: |
+  The **Border Gateway Protocol** is how **autonomous systems** (ISPs, clouds, large companies) announce which IP prefixes they can reach and choose paths between them. It runs on trust and policy, so mistaken or malicious announcements (route leaks, hijacks) can misroute traffic; RPKI helps validate origins.
+learn: /learn/networking
+author: shubhamvyas26

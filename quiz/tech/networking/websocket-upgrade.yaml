@@ -1,0 +1,16 @@
+id: websocket-upgrade
+category: networking
+difficulty: medium
+type: choice
+question: How does a WebSocket connection start?
+options:
+  - As a UDP stream
+  - "As an HTTP request with `Upgrade: websocket` that the server answers with 101 Switching Protocols"
+  - With a DNS lookup only
+  - As an FTP session
+answer: 1
+hint: It reuses the HTTP port.
+explanation: |
+  The client sends a normal HTTP/1.1 **GET** with `Upgrade: websocket` and a key; the server replies **101 Switching Protocols**, and the same TCP connection becomes a full-duplex WebSocket. Because it starts as HTTP on 80 or 443, it passes through most proxies and firewalls.
+learn: /learn/networking
+author: shubhamvyas26

@@ -1,0 +1,16 @@
+id: nagle-algorithm
+category: networking
+difficulty: hard
+type: choice
+question: An interactive protocol sends many tiny writes and sees about 40 ms delays. What TCP behaviour is likely involved?
+options:
+  - Slow start
+  - Nagle's algorithm combined with delayed ACKs
+  - TIME_WAIT
+  - Window scaling
+answer: 1
+hint: Small segments wait to be combined.
+explanation: |
+  **Nagle's algorithm** holds small segments while earlier data is unacknowledged, and the receiver's **delayed ACK** may wait up to about 40 ms, so the two together add latency. Setting **`TCP_NODELAY`** disables Nagle; batching writes into one also helps.
+learn: /learn/networking
+author: shubhamvyas26

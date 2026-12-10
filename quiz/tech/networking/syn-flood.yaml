@@ -1,0 +1,16 @@
+id: syn-flood
+category: networking
+difficulty: hard
+type: choice
+question: What do SYN cookies defend against?
+options:
+  - Cross-site scripting
+  - SYN floods that fill the server's queue of half-open connections
+  - DNS spoofing
+  - Weak passwords
+answer: 1
+hint: The attacker never completes the handshake.
+explanation: |
+  In a **SYN flood**, an attacker sends many SYNs and never answers the SYN-ACK, filling the backlog of half-open connections. With **SYN cookies**, the server encodes connection state in its initial sequence number and keeps nothing until the final ACK proves the client is real.
+learn: /learn/networking
+author: shubhamvyas26

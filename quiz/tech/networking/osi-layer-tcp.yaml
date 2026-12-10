@@ -1,0 +1,16 @@
+id: osi-layer-tcp
+category: networking
+difficulty: medium
+type: choice
+question: In the OSI model, which layer do TCP and UDP belong to?
+options:
+  - Network (3)
+  - Transport (4)
+  - Session (5)
+  - Application (7)
+answer: 1
+hint: IP is one layer below.
+explanation: |
+  TCP and UDP are **transport layer** (layer 4) protocols, adding ports and, for TCP, reliability. IP is the **network layer** (3), Ethernet and Wi-Fi are data link (2), and HTTP, DNS and SMTP are application layer (7) protocols.
+learn: /learn/networking
+author: shubhamvyas26

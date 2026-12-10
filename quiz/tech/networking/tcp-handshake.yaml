@@ -1,0 +1,16 @@
+id: tcp-handshake
+category: networking
+difficulty: medium
+type: choice
+question: What is the order of the TCP three-way handshake?
+options:
+  - ACK, SYN, SYN-ACK
+  - SYN, SYN-ACK, ACK
+  - SYN, ACK, FIN
+  - HELLO, OK, DONE
+answer: 1
+hint: Synchronise, then acknowledge.
+explanation: |
+  The client sends **SYN** with its initial sequence number, the server answers **SYN-ACK** with its own and acknowledges the client's, and the client sends **ACK**. That costs one round trip before data flows, one reason TLS 1.3 and QUIC work hard to cut handshake round trips.
+learn: /learn/networking
+author: shubhamvyas26

@@ -1,0 +1,16 @@
+id: tcp-slow-start
+category: networking
+difficulty: hard
+type: choice
+question: Why is a fresh TCP connection slower at first than a warmed-up one?
+options:
+  - DNS is slow
+  - "Slow start: the congestion window starts small and grows as ACKs arrive"
+  - The server is cold
+  - TLS is always slow
+answer: 1
+hint: TCP probes for bandwidth.
+explanation: |
+  TCP **slow start** begins with a small **congestion window** (often 10 segments) and roughly doubles it each round trip until loss or a threshold. Short transfers on new connections never reach full speed, which is why connection reuse and fewer round trips matter for web performance.
+learn: /learn/networking
+author: shubhamvyas26

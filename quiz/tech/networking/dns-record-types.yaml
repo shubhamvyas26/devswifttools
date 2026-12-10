@@ -1,0 +1,16 @@
+id: dns-record-types
+category: networking
+difficulty: medium
+type: choice
+question: Which DNS record maps a name to an IPv6 address?
+options:
+  - A
+  - AAAA
+  - MX
+  - CNAME
+answer: 1
+hint: Four times bigger than A.
+explanation: |
+  **A** records map to IPv4, **AAAA** to IPv6, **CNAME** aliases one name to another, **MX** names mail servers, **TXT** holds text such as SPF or verification tokens, and **NS** delegates a zone to name servers.
+learn: /learn/networking
+author: shubhamvyas26

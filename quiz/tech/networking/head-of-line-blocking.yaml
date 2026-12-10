@@ -1,0 +1,16 @@
+id: head-of-line-blocking
+category: networking
+difficulty: hard
+type: choice
+question: With HTTP/2 over TCP, a single lost packet stalls all streams on the connection. Why?
+options:
+  - HTTP/2 has no streams
+  - TCP delivers bytes strictly in order, so everything after the lost packet waits for its retransmission
+  - The server pauses
+  - Headers are compressed
+answer: 1
+hint: TCP knows nothing about HTTP/2 streams.
+explanation: |
+  TCP guarantees an **in-order byte stream**, so data behind a lost packet sits in the receive buffer until it is retransmitted, even if it belongs to other HTTP/2 streams. This is **TCP head-of-line blocking**. QUIC handles loss per stream, so HTTP/3 avoids it.
+learn: /learn/networking
+author: shubhamvyas26

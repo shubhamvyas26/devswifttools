@@ -1,0 +1,16 @@
+id: ip-address
+category: networking
+difficulty: easy
+type: choice
+question: What is an IP address?
+options:
+  - A website's name
+  - A numerical label that identifies a device's interface on a network so packets can be routed to it
+  - A hardware serial number
+  - A password for the network
+answer: 1
+hint: Packets need a destination.
+explanation: |
+  An **IP address** identifies a network interface so routers know where to deliver packets. IPv4 addresses are 32 bits, written like `192.0.2.10`; IPv6 addresses are 128 bits, written like `2001:db8::1`. The hardware identifier on a local network is the MAC address.
+learn: /learn/networking
+author: shubhamvyas26
