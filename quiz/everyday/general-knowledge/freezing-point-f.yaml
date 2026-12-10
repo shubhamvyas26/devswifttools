@@ -1,0 +1,15 @@
+id: freezing-point-f
+category: general-knowledge
+difficulty: easy
+type: choice
+question: At what temperature does water freeze on the Fahrenheit scale?
+options:
+  - 0 °F
+  - 32 °F
+  - 100 °F
+  - -40 °F
+answer: 1
+hint: It is 0 on the Celsius scale.
+explanation: |
+  Water freezes at **32 °F**, which is 0 °C, and boils at 212 °F. To convert, °F = °C × 9/5 + 32. The two scales meet at -40, where -40 °C equals -40 °F.
+author: shubhamvyas26

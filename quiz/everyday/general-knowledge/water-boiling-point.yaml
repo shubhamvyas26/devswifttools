@@ -1,0 +1,15 @@
+id: water-boiling-point
+category: general-knowledge
+difficulty: easy
+type: choice
+question: At sea level, at what temperature does water boil?
+options:
+  - 90 °C
+  - 100 °C
+  - 110 °C
+  - 212 °C
+answer: 1
+hint: 212 is right, but only in Fahrenheit.
+explanation: |
+  At standard sea-level pressure, pure water boils at **100 °C** (212 °F). At higher altitudes the pressure is lower and water boils at a lower temperature, which is why cooking takes longer in the mountains.
+author: shubhamvyas26

@@ -1,0 +1,15 @@
+id: pi-digits
+category: general-knowledge
+difficulty: hard
+type: choice
+question: What are the first six digits of π?
+options:
+  - "3.14159"
+  - "3.14169"
+  - "3.14592"
+  - "3.15149"
+answer: 0
+hint: Remember 3.14, then "159".
+explanation: |
+  π ≈ **3.14159**26535... It is irrational, so its decimal expansion never ends or repeats. 22/7 (3.142857) is a common rough approximation; 355/113 is accurate to six decimal places.
+author: shubhamvyas26

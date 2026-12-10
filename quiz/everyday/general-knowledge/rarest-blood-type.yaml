@@ -1,0 +1,15 @@
+id: rarest-blood-type
+category: general-knowledge
+difficulty: hard
+type: choice
+question: Which major ABO-Rh blood type is the rarest in most populations?
+options:
+  - O positive
+  - A negative
+  - AB negative
+  - B positive
+answer: 2
+hint: It combines the rarer ABO group with Rh negative.
+explanation: |
+  Among the eight common types, **AB negative** is usually the rarest, at under 1% of people in many populations. O positive is the most common. Rarer still are special types like Rh-null, found in only a few dozen people worldwide.
+author: shubhamvyas26

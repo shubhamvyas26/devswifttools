@@ -1,0 +1,15 @@
+id: continents-count
+category: general-knowledge
+difficulty: easy
+type: choice
+question: How many continents are there in the most widely taught model?
+options:
+  - Five
+  - Six
+  - Seven
+  - Eight
+answer: 2
+hint: Africa, Antarctica, Asia, Australia, Europe and two Americas.
+explanation: |
+  The common English-language model has **seven** continents: Africa, Antarctica, Asia, Australia (Oceania), Europe, North America and South America. Other traditions count six (combining the Americas or Europe and Asia) or five.
+author: shubhamvyas26

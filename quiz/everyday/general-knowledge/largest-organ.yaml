@@ -1,0 +1,15 @@
+id: largest-organ
+category: general-knowledge
+difficulty: medium
+type: choice
+question: What is the largest organ of the human body?
+options:
+  - Liver
+  - Brain
+  - Skin
+  - Lungs
+answer: 2
+hint: It covers you completely.
+explanation: |
+  The **skin** is the largest organ, about 1.5 to 2 square metres in an adult and around 15% of body weight. It protects against microbes, controls temperature and senses touch. The **liver** is the largest internal organ.
+author: shubhamvyas26

@@ -1,0 +1,15 @@
+id: element-symbol-au
+category: general-knowledge
+difficulty: hard
+type: choice
+question: Which element has the chemical symbol Au?
+options:
+  - Silver
+  - Gold
+  - Argon
+  - Aluminium
+answer: 1
+hint: From the Latin "aurum".
+explanation: |
+  **Au** is **gold**, from the Latin *aurum*. Silver is Ag (*argentum*), argon is Ar and aluminium is Al. Several symbols come from Latin names, such as Fe for iron (*ferrum*) and Pb for lead (*plumbum*).
+author: shubhamvyas26

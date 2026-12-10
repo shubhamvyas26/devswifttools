@@ -1,0 +1,15 @@
+id: largest-ocean
+category: general-knowledge
+difficulty: easy
+type: choice
+question: Which is the largest ocean on Earth?
+options:
+  - Atlantic
+  - Indian
+  - Pacific
+  - Arctic
+answer: 2
+hint: It borders both Asia and the Americas.
+explanation: |
+  The **Pacific Ocean** covers about 165 million square kilometres, roughly a third of Earth's surface and more than all the land combined. The Atlantic is second. Its deepest point, the Challenger Deep in the Mariana Trench, is about 11 km down.
+author: shubhamvyas26

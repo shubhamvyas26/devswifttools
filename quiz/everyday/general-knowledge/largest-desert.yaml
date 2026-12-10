@@ -1,0 +1,15 @@
+id: largest-desert
+category: general-knowledge
+difficulty: hard
+type: choice
+question: What is the largest desert in the world by area?
+options:
+  - Sahara
+  - Gobi
+  - Antarctic Desert
+  - Arabian Desert
+answer: 2
+hint: A desert is defined by low precipitation, not heat.
+explanation: |
+  Deserts are defined by very low **precipitation**, not temperature. The **Antarctic Desert** (about 14 million km²) is the largest, followed by the Arctic. The **Sahara**, at about 9 million km², is the largest hot desert.
+author: shubhamvyas26

@@ -1,0 +1,15 @@
+id: first-computer-programmer
+category: general-knowledge
+difficulty: hard
+type: choice
+question: Who is often called the first computer programmer?
+options:
+  - Alan Turing
+  - Ada Lovelace
+  - Grace Hopper
+  - Charles Babbage
+answer: 1
+hint: She wrote notes on Babbage's Analytical Engine.
+explanation: |
+  **Ada Lovelace** wrote in 1843 what is regarded as the first published algorithm meant for a machine: a method to compute Bernoulli numbers on Charles Babbage's planned Analytical Engine. She also foresaw that such machines could manipulate symbols beyond numbers.
+author: shubhamvyas26

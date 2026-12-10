@@ -1,0 +1,15 @@
+id: most-spoken-native-language
+category: general-knowledge
+difficulty: medium
+type: choice
+question: Which language has the most native speakers?
+options:
+  - English
+  - Spanish
+  - Mandarin Chinese
+  - Hindi
+answer: 2
+hint: Total speakers and native speakers give different answers.
+explanation: |
+  **Mandarin Chinese** has the most native speakers, roughly 900 million to a billion. **English** has the most speakers in total when you include second-language speakers. Spanish is second by native speakers.
+author: shubhamvyas26

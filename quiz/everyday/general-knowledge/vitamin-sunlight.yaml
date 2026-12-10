@@ -1,0 +1,15 @@
+id: vitamin-sunlight
+category: general-knowledge
+difficulty: medium
+type: choice
+question: Which vitamin does the skin make when exposed to sunlight?
+options:
+  - Vitamin A
+  - Vitamin C
+  - Vitamin D
+  - Vitamin K
+answer: 2
+hint: It helps the body absorb calcium.
+explanation: |
+  Ultraviolet B light lets the skin produce **vitamin D**, which helps the body absorb calcium and keep bones healthy. In winter at high latitudes the sun is too weak for this, which is why supplements are often recommended there.
+author: shubhamvyas26

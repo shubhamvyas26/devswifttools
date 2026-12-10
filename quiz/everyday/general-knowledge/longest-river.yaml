@@ -1,0 +1,15 @@
+id: longest-river
+category: general-knowledge
+difficulty: medium
+type: choice
+question: Which two rivers are usually named as the longest in the world?
+options:
+  - Amazon and Nile
+  - Yangtze and Mississippi
+  - Danube and Volga
+  - Ganges and Congo
+answer: 0
+hint: One is in Africa, one in South America.
+explanation: |
+  The **Nile** (about 6,650 km) is traditionally listed as the longest, but some measurements put the **Amazon** slightly longer, depending on where its source is placed. The Amazon carries by far the most water of any river.
+author: shubhamvyas26

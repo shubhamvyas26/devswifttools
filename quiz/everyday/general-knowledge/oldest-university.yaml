@@ -1,0 +1,15 @@
+id: oldest-university
+category: general-knowledge
+difficulty: hard
+type: choice
+question: The University of Bologna is widely considered the oldest university in continuous operation in the Western world. When was it founded?
+options:
+  - "1088"
+  - "1209"
+  - "1348"
+  - "1500"
+answer: 0
+hint: Late 11th century.
+explanation: |
+  The **University of Bologna** dates its founding to **1088**. Oxford followed in the late 11th to 12th century and Cambridge in 1209. Al-Qarawiyyin in Fez, Morocco, founded in 859, is often cited as the oldest continuously operating institution of higher learning.
+author: shubhamvyas26

@@ -1,0 +1,15 @@
+id: heart-chambers
+category: general-knowledge
+difficulty: medium
+type: choice
+question: How many chambers does the human heart have?
+options:
+  - Two
+  - Three
+  - Four
+  - Six
+answer: 2
+hint: Two atria and two ventricles.
+explanation: |
+  The human heart has **four chambers**: two upper **atria** receive blood, and two lower **ventricles** pump it out, the right side to the lungs and the left side to the rest of the body. Fish have two chambers, and most reptiles three.
+author: shubhamvyas26

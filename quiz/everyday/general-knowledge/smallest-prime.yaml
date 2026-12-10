@@ -1,0 +1,15 @@
+id: smallest-prime
+category: general-knowledge
+difficulty: easy
+type: choice
+question: What is the smallest prime number?
+options:
+  - "0"
+  - "1"
+  - "2"
+  - "3"
+answer: 2
+hint: It is also the only even prime.
+explanation: |
+  A prime has exactly two divisors, 1 and itself. **2** is the smallest, and the only even prime. 1 is not prime because it has only one divisor, and 0 has infinitely many.
+author: shubhamvyas26

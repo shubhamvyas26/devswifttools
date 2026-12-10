@@ -1,0 +1,15 @@
+id: first-person-moon
+category: general-knowledge
+difficulty: medium
+type: choice
+question: Who was the first person to walk on the Moon?
+options:
+  - Buzz Aldrin
+  - Yuri Gagarin
+  - Neil Armstrong
+  - Michael Collins
+answer: 2
+hint: Apollo 11, July 1969.
+explanation: |
+  **Neil Armstrong** stepped onto the Moon on 20 July 1969 during Apollo 11, followed by Buzz Aldrin, while Michael Collins orbited above. Yuri Gagarin was the first human in space, in 1961.
+author: shubhamvyas26

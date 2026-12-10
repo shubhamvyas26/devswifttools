@@ -1,0 +1,15 @@
+id: currency-japan
+category: general-knowledge
+difficulty: easy
+type: choice
+question: What is the currency of Japan?
+options:
+  - Won
+  - Yuan
+  - Yen
+  - Ringgit
+answer: 2
+hint: Its symbol is ¥.
+explanation: |
+  Japan's currency is the **yen** (¥). The won is used in South Korea, the yuan (renminbi) in China, and the ringgit in Malaysia. The yen is one of the most traded currencies in the world.
+author: shubhamvyas26

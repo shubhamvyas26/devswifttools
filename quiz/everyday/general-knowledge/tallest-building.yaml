@@ -1,0 +1,15 @@
+id: tallest-building
+category: general-knowledge
+difficulty: medium
+type: choice
+question: Which is the tallest building in the world?
+options:
+  - Shanghai Tower
+  - Burj Khalifa
+  - One World Trade Center
+  - Taipei 101
+answer: 1
+hint: It is in Dubai.
+explanation: |
+  The **Burj Khalifa** in Dubai is about 828 metres tall and has held the record since 2010. Shanghai Tower, at about 632 metres, is the tallest in China. Jeddah Tower in Saudi Arabia, still under construction, is planned to exceed 1,000 metres.
+author: shubhamvyas26

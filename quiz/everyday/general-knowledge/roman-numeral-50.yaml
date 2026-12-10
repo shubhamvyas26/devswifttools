@@ -1,0 +1,15 @@
+id: roman-numeral-50
+category: general-knowledge
+difficulty: medium
+type: choice
+question: Which Roman numeral stands for 50?
+options:
+  - V
+  - X
+  - L
+  - C
+answer: 2
+hint: C is 100.
+explanation: |
+  Roman numerals: I = 1, V = 5, X = 10, **L = 50**, C = 100, D = 500, M = 1000. A smaller numeral before a larger one subtracts, so XL is 40 and XC is 90.
+author: shubhamvyas26

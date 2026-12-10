@@ -1,0 +1,15 @@
+id: most-moons-planet
+category: general-knowledge
+difficulty: hard
+type: choice
+question: As of recent counts, which planet has the most confirmed moons?
+options:
+  - Jupiter
+  - Saturn
+  - Uranus
+  - Neptune
+answer: 1
+hint: The ringed one pulled far ahead in 2023.
+explanation: |
+  In 2023 astronomers announced dozens of new small moons around **Saturn**, and its confirmed count rose to well over 140 by 2025, far ahead of Jupiter. Most are small irregular moons a few kilometres across, likely fragments of past collisions.
+author: shubhamvyas26

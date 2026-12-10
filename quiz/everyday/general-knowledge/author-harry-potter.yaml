@@ -1,0 +1,15 @@
+id: author-harry-potter
+category: general-knowledge
+difficulty: easy
+type: choice
+question: Who wrote the Harry Potter books?
+options:
+  - J. R. R. Tolkien
+  - J. K. Rowling
+  - Roald Dahl
+  - C. S. Lewis
+answer: 1
+hint: The first book was published in 1997.
+explanation: |
+  The seven **Harry Potter** novels were written by **J. K. Rowling**; the first, *Harry Potter and the Philosopher's Stone*, appeared in 1997. Tolkien wrote *The Lord of the Rings*, Lewis the *Narnia* books, and Dahl *Charlie and the Chocolate Factory*.
+author: shubhamvyas26

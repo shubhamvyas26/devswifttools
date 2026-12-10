@@ -1,0 +1,15 @@
+id: periodic-table-creator
+category: general-knowledge
+difficulty: medium
+type: choice
+question: Who is best known for creating the periodic table of elements in 1869?
+options:
+  - Marie Curie
+  - Dmitri Mendeleev
+  - Isaac Newton
+  - John Dalton
+answer: 1
+hint: He left gaps for elements not yet discovered.
+explanation: |
+  **Dmitri Mendeleev** arranged the elements by atomic weight and properties in 1869 and boldly **left gaps**, predicting the properties of undiscovered elements such as gallium and germanium. Their discovery later confirmed his table.
+author: shubhamvyas26

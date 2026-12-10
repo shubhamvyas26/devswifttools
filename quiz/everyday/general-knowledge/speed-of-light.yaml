@@ -1,0 +1,15 @@
+id: speed-of-light
+category: general-knowledge
+difficulty: medium
+type: choice
+question: Roughly how fast does light travel in a vacuum?
+options:
+  - 300 km per second
+  - 300,000 km per second
+  - 3 million km per second
+  - 30,000 km per second
+answer: 1
+hint: About seven and a half times around Earth in a second.
+explanation: |
+  Light travels at exactly **299,792,458 metres per second** in a vacuum, about 300,000 km/s. Light from the Sun takes about 8 minutes 20 seconds to reach Earth. The metre is now defined using this constant.
+author: shubhamvyas26

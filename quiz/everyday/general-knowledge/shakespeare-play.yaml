@@ -1,0 +1,15 @@
+id: shakespeare-play
+category: general-knowledge
+difficulty: easy
+type: choice
+question: Which of these plays did William Shakespeare write?
+options:
+  - Hamlet
+  - Faust
+  - Les Misérables
+  - The Odyssey
+answer: 0
+hint: A Danish prince.
+explanation: |
+  **Hamlet** is one of Shakespeare's tragedies, written around 1600. *Faust* is by Goethe, *Les Misérables* is a novel by Victor Hugo, and the *Odyssey* is the ancient Greek epic attributed to Homer.
+author: shubhamvyas26

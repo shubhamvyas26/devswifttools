@@ -1,0 +1,15 @@
+id: bones-adult-human
+category: general-knowledge
+difficulty: medium
+type: choice
+question: How many bones does a typical adult human have?
+options:
+  - "186"
+  - "206"
+  - "226"
+  - "256"
+answer: 1
+hint: Babies have more, which fuse as they grow.
+explanation: |
+  An adult usually has **206 bones**. Newborns have around 270-300, many of which fuse during growth, for example in the skull and the base of the spine. More than half of the adult bones are in the hands and feet.
+author: shubhamvyas26

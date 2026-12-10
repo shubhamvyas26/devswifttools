@@ -1,0 +1,15 @@
+id: mona-lisa-painter
+category: general-knowledge
+difficulty: easy
+type: choice
+question: Who painted the Mona Lisa?
+options:
+  - Michelangelo
+  - Leonardo da Vinci
+  - Raphael
+  - Vincent van Gogh
+answer: 1
+hint: An Italian Renaissance polymath.
+explanation: |
+  The **Mona Lisa** was painted by **Leonardo da Vinci**, begun around 1503. It hangs in the Louvre in Paris. Leonardo was also an engineer, anatomist and inventor, famous for his notebooks of drawings and ideas.
+author: shubhamvyas26

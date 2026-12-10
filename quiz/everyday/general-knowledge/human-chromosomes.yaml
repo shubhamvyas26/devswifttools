@@ -1,0 +1,15 @@
+id: human-chromosomes
+category: general-knowledge
+difficulty: medium
+type: choice
+question: How many chromosomes do most human cells have?
+options:
+  - "23"
+  - "44"
+  - "46"
+  - "48"
+answer: 2
+hint: 23 pairs.
+explanation: |
+  Most human cells have **46 chromosomes** in 23 pairs: 22 pairs of autosomes and one pair of sex chromosomes. Egg and sperm cells carry 23, so fertilisation restores 46.
+author: shubhamvyas26

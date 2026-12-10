@@ -1,0 +1,15 @@
+id: fastest-land-animal
+category: general-knowledge
+difficulty: easy
+type: choice
+question: What is the fastest land animal?
+options:
+  - Lion
+  - Cheetah
+  - Pronghorn
+  - Greyhound
+answer: 1
+hint: A big cat built for sprinting.
+explanation: |
+  The **cheetah** can reach roughly 100-110 km/h in short bursts of a few hundred metres. The pronghorn is slower at top speed but can keep up a fast pace for much longer distances.
+author: shubhamvyas26

@@ -1,0 +1,15 @@
+id: olympic-rings-count
+category: general-knowledge
+difficulty: medium
+type: choice
+question: How many rings are on the Olympic flag?
+options:
+  - Four
+  - Five
+  - Six
+  - Seven
+answer: 1
+hint: One for each group of inhabited continents.
+explanation: |
+  The Olympic symbol has **five interlocking rings** (blue, yellow, black, green and red) on a white background, designed by Pierre de Coubertin in 1913. They represent the union of the five inhabited continents as counted then.
+author: shubhamvyas26

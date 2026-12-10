@@ -1,0 +1,15 @@
+id: busiest-airport
+category: general-knowledge
+difficulty: hard
+type: choice
+question: For most recent years, which airport has been the world's busiest by passenger numbers?
+options:
+  - Dubai International
+  - Hartsfield-Jackson Atlanta
+  - London Heathrow
+  - Tokyo Haneda
+answer: 1
+hint: It is a major hub for Delta Air Lines.
+explanation: |
+  **Hartsfield-Jackson Atlanta International** has been the world's busiest airport by total passengers almost every year since 1998, with over 100 million passengers in recent years. Dubai International is the busiest for **international** passengers.
+author: shubhamvyas26

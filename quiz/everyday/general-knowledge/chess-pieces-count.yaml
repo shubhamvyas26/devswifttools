@@ -1,0 +1,15 @@
+id: chess-pieces-count
+category: general-knowledge
+difficulty: medium
+type: choice
+question: How many pieces does each player start with in chess?
+options:
+  - "12"
+  - "14"
+  - "16"
+  - "18"
+answer: 2
+hint: 8 pawns plus the back row.
+explanation: |
+  Each player has **16 pieces**: 8 pawns, 2 rooks, 2 knights, 2 bishops, 1 queen and 1 king, so 32 on the board at the start. The board has 64 squares.
+author: shubhamvyas26

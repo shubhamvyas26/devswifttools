@@ -1,0 +1,15 @@
+id: dna-structure-year
+category: general-knowledge
+difficulty: hard
+type: choice
+question: In which year did Watson and Crick publish the double-helix structure of DNA?
+options:
+  - "1928"
+  - "1953"
+  - "1969"
+  - "1977"
+answer: 1
+hint: Rosalind Franklin's X-ray images were key.
+explanation: |
+  James Watson and Francis Crick published the **double helix** in *Nature* in **1953**, relying crucially on X-ray diffraction data from **Rosalind Franklin** and Maurice Wilkins. Watson, Crick and Wilkins received the Nobel Prize in 1962; Franklin had died in 1958.
+author: shubhamvyas26

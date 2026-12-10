@@ -1,0 +1,15 @@
+id: human-genome-genes
+category: general-knowledge
+difficulty: hard
+type: choice
+question: Roughly how many protein-coding genes does the human genome contain?
+options:
+  - About 2,000
+  - About 20,000
+  - About 200,000
+  - About 2 million
+answer: 1
+hint: Fewer than scientists originally expected.
+explanation: |
+  Humans have about **20,000** protein-coding genes, far fewer than the 100,000 or so once expected, and a similar number to many simpler animals. Those genes make up only about 1-2% of the roughly 3 billion base pairs of DNA.
+author: shubhamvyas26

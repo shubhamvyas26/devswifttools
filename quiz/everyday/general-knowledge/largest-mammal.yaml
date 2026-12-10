@@ -1,0 +1,15 @@
+id: largest-mammal
+category: general-knowledge
+difficulty: easy
+type: choice
+question: What is the largest animal ever known to have lived?
+options:
+  - African elephant
+  - Blue whale
+  - Megalodon
+  - Argentinosaurus
+answer: 1
+hint: It still lives today, in the oceans.
+explanation: |
+  The **blue whale** can reach about 30 metres and weigh up to around 150-190 tonnes, heavier than any known dinosaur. Its heart alone is about the size of a small car, and it feeds almost entirely on tiny krill.
+author: shubhamvyas26

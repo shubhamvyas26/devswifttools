@@ -1,0 +1,15 @@
+id: golden-ratio
+category: general-knowledge
+difficulty: hard
+type: choice
+question: Approximately what is the golden ratio?
+options:
+  - "1.414"
+  - "1.618"
+  - "2.718"
+  - "3.142"
+answer: 1
+hint: It is (1 + √5) / 2.
+explanation: |
+  The **golden ratio** φ = (1 + √5) / 2 ≈ **1.618**. Ratios of consecutive Fibonacci numbers approach it. 1.414 is √2, 2.718 is e, and 3.142 is π.
+author: shubhamvyas26

@@ -1,0 +1,15 @@
+id: light-year-measure
+category: general-knowledge
+difficulty: hard
+type: choice
+question: What does a light-year measure?
+options:
+  - Time
+  - Distance
+  - Brightness
+  - Speed
+answer: 1
+hint: Despite the word "year".
+explanation: |
+  A **light-year** is the **distance** light travels in one year, about 9.46 trillion kilometres. The nearest star beyond the Sun, Proxima Centauri, is about 4.24 light-years away.
+author: shubhamvyas26

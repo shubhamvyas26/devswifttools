@@ -1,0 +1,15 @@
+id: sound-speed-air
+category: general-knowledge
+difficulty: hard
+type: choice
+question: Roughly how fast does sound travel in air at room temperature?
+options:
+  - About 34 m/s
+  - About 343 m/s
+  - About 3,430 m/s
+  - About 300,000 km/s
+answer: 1
+hint: About a kilometre every three seconds.
+explanation: |
+  Sound travels at about **343 metres per second** in air at 20 °C, roughly 1 km every 3 seconds, which is how you can estimate the distance of lightning by counting. It is much faster in water (about 1,480 m/s) and in steel (about 5,900 m/s).
+author: shubhamvyas26

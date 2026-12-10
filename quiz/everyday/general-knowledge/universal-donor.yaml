@@ -1,0 +1,15 @@
+id: universal-donor
+category: general-knowledge
+difficulty: hard
+type: choice
+question: Which blood type is known as the universal red-cell donor?
+options:
+  - AB positive
+  - O negative
+  - A positive
+  - B negative
+answer: 1
+hint: It lacks A, B and Rh antigens.
+explanation: |
+  **O negative** red cells carry no A, B or Rh(D) antigens, so they can be given to almost anyone in an emergency. **AB positive** people are universal recipients of red cells. For plasma the roles reverse: AB plasma is the universal donor.
+author: shubhamvyas26

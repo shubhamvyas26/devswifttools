@@ -1,0 +1,15 @@
+id: absolute-zero
+category: general-knowledge
+difficulty: hard
+type: choice
+question: What is absolute zero in degrees Celsius?
+options:
+  - -100 °C
+  - -273.15 °C
+  - -459.67 °C
+  - 0 °C
+answer: 1
+hint: It is 0 kelvin.
+explanation: |
+  **Absolute zero**, 0 K, is **-273.15 °C** (-459.67 °F), the lowest possible temperature, where particles have minimal motion. It can be approached but never reached; laboratories have cooled atoms to billionths of a kelvin.
+author: shubhamvyas26

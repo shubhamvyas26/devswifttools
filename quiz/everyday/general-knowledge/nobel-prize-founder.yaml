@@ -1,0 +1,15 @@
+id: nobel-prize-founder
+category: general-knowledge
+difficulty: medium
+type: choice
+question: The Nobel Prizes were established by the will of a man who invented what?
+options:
+  - The telephone
+  - Dynamite
+  - The light bulb
+  - The steam engine
+answer: 1
+hint: A Swedish chemist and engineer.
+explanation: |
+  **Alfred Nobel**, a Swedish chemist, invented **dynamite** in 1867 and left most of his fortune to fund prizes for physics, chemistry, medicine, literature and peace, first awarded in 1901. The economics prize was added by Sweden's central bank in 1968.
+author: shubhamvyas26

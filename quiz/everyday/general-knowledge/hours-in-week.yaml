@@ -1,0 +1,15 @@
+id: hours-in-week
+category: general-knowledge
+difficulty: easy
+type: choice
+question: How many hours are in a week?
+options:
+  - "144"
+  - "168"
+  - "172"
+  - "180"
+answer: 1
+hint: 7 times 24.
+explanation: |
+  A week has 7 days of 24 hours each: 7 × 24 = **168** hours. That is 10,080 minutes or 604,800 seconds.
+author: shubhamvyas26

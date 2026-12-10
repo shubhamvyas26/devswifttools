@@ -1,0 +1,15 @@
+id: internet-www-inventor
+category: general-knowledge
+difficulty: medium
+type: choice
+question: Who invented the World Wide Web?
+options:
+  - Bill Gates
+  - Tim Berners-Lee
+  - Steve Jobs
+  - Vint Cerf
+answer: 1
+hint: He worked at CERN.
+explanation: |
+  **Tim Berners-Lee** proposed the World Wide Web at CERN in 1989 and built the first web browser and server in 1990. The **internet** itself, the network the web runs on, came earlier; Vint Cerf and Bob Kahn designed its TCP/IP protocols.
+author: shubhamvyas26

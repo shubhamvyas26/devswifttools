@@ -1,0 +1,15 @@
+id: primary-colors-light
+category: general-knowledge
+difficulty: easy
+type: choice
+question: What are the three primary colours of light used in screens?
+options:
+  - Red, yellow, blue
+  - Red, green, blue
+  - Cyan, magenta, yellow
+  - Black, white, grey
+answer: 1
+hint: Look at the abbreviation RGB.
+explanation: |
+  Screens mix **red, green and blue** light (additive colour); full intensity of all three appears white. Printing uses **cyan, magenta and yellow** inks (subtractive colour) plus black. Red, yellow and blue is the traditional painter's set.
+author: shubhamvyas26

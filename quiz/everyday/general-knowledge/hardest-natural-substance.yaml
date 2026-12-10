@@ -1,0 +1,15 @@
+id: hardest-natural-substance
+category: general-knowledge
+difficulty: medium
+type: choice
+question: What is the hardest naturally occurring mineral on the Mohs scale?
+options:
+  - Quartz
+  - Diamond
+  - Corundum
+  - Topaz
+answer: 1
+hint: It scores 10.
+explanation: |
+  **Diamond** tops the Mohs scale at 10; corundum (ruby and sapphire) is 9, topaz 8 and quartz 7. Diamond is pure carbon in a rigid crystal lattice, but it can still shatter if struck hard, because hardness is not the same as toughness.
+author: shubhamvyas26

@@ -1,0 +1,15 @@
+id: ingredient-guacamole
+category: general-knowledge
+difficulty: medium
+type: choice
+question: What is the main ingredient of guacamole?
+options:
+  - Tomato
+  - Avocado
+  - Chickpeas
+  - Aubergine
+answer: 1
+hint: A green, creamy fruit.
+explanation: |
+  **Guacamole** is a Mexican dip made mainly from mashed **avocado**, usually with lime juice, salt, onion, chilli and coriander. Hummus is made from chickpeas, and baba ganoush from aubergine.
+author: shubhamvyas26

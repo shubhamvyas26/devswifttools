@@ -1,0 +1,15 @@
+id: days-leap-year
+category: general-knowledge
+difficulty: easy
+type: choice
+question: How many days are in a leap year?
+options:
+  - "364"
+  - "365"
+  - "366"
+  - "367"
+answer: 2
+hint: February gets an extra day.
+explanation: |
+  A **leap year** has **366** days, adding 29 February. Leap years keep the calendar in step with Earth's orbit of about 365.2422 days. The rule: every year divisible by 4, except century years not divisible by 400, so 2000 was a leap year but 1900 was not.
+author: shubhamvyas26

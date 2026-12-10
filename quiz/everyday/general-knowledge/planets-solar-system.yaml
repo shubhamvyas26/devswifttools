@@ -1,0 +1,15 @@
+id: planets-solar-system
+category: general-knowledge
+difficulty: medium
+type: choice
+question: How many planets are in our solar system?
+options:
+  - Seven
+  - Eight
+  - Nine
+  - Ten
+answer: 1
+hint: Pluto was reclassified in 2006.
+explanation: |
+  There are **eight** planets: Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus and Neptune. In 2006 the International Astronomical Union reclassified **Pluto** as a dwarf planet because it has not cleared its orbit of other objects.
+author: shubhamvyas26

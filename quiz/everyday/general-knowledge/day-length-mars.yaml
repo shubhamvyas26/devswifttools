@@ -1,0 +1,15 @@
+id: day-length-mars
+category: general-knowledge
+difficulty: medium
+type: choice
+question: Roughly how long is a day on Mars?
+options:
+  - About 10 hours
+  - About 24 hours 40 minutes
+  - About 2 Earth days
+  - About 1 Earth week
+answer: 1
+hint: Surprisingly close to ours.
+explanation: |
+  A Martian day, called a **sol**, lasts about **24 hours 39 minutes**, very close to an Earth day. A Martian year, though, is about 687 Earth days, because Mars orbits farther from the Sun.
+author: shubhamvyas26
