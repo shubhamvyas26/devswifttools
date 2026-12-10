@@ -1,0 +1,15 @@
+id: hat-trick-meaning
+category: sports
+difficulty: medium
+type: choice
+question: In football, what is a hat-trick?
+options:
+  - Three goals in one match by the same player
+  - A goal scored with the head
+  - Three wins in a row
+  - A penalty save
+answer: 0
+hint: The term came from cricket.
+explanation: |
+  A **hat-trick** is three goals by one player in a single match. The term comes from **cricket**, where a bowler taking three wickets with three consecutive balls was traditionally rewarded with a new hat.
+author: shubhamvyas26

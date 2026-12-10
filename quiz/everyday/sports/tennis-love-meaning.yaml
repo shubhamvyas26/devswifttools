@@ -1,0 +1,15 @@
+id: tennis-love-meaning
+category: sports
+difficulty: easy
+type: choice
+question: In tennis, what does "love" mean?
+options:
+  - A tie
+  - Zero points
+  - A winning serve
+  - Match point
+answer: 1
+hint: Scores go love, 15, 30, 40.
+explanation: |
+  **Love** means a score of **zero**. Points in a game go love, 15, 30, 40, then game; at 40-40 it is "deuce", and a player needs two points in a row to win. One theory links "love" to the French *l'oeuf*, egg, for its zero shape.
+author: shubhamvyas26

@@ -1,0 +1,15 @@
+id: chess-checkmate
+category: sports
+difficulty: easy
+type: choice
+question: What ends a game of chess with a win?
+options:
+  - Capturing the queen
+  - "Checkmate: the king is under attack and cannot escape"
+  - Capturing all pawns
+  - Reaching the other side
+answer: 1
+hint: The king is never actually captured.
+explanation: |
+  A game is won by **checkmate**, when the opponent's king is attacked and no legal move can save it, or by resignation or running out of time. If a player has no legal move but is not in check, it is **stalemate**, a draw.
+author: shubhamvyas26

@@ -1,0 +1,15 @@
+id: wimbledon-most-mens
+category: sports
+difficulty: hard
+type: choice
+question: Who has won the most Wimbledon men's singles titles?
+options:
+  - Pete Sampras
+  - Roger Federer
+  - Novak Djokovic
+  - Björn Borg
+answer: 1
+hint: He won eight.
+explanation: |
+  **Roger Federer** won **eight** Wimbledon singles titles (2003-2007, 2009, 2012 and 2017). Novak Djokovic has seven, as do Pete Sampras and William Renshaw. In the women's game, Martina Navratilova holds the record with nine.
+author: shubhamvyas26

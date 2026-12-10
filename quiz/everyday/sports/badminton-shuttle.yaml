@@ -1,0 +1,15 @@
+id: badminton-shuttle
+category: sports
+difficulty: easy
+type: choice
+question: What is hit over the net in badminton?
+options:
+  - A ball
+  - A shuttlecock
+  - A puck
+  - A disc
+answer: 1
+hint: Traditionally made with feathers.
+explanation: |
+  Badminton uses a **shuttlecock** (or birdie), traditionally made with 16 goose feathers in a cork base. Its shape makes it flip so the base always leads. Smashes can exceed 400 km/h at the start of the flight, the fastest of any racket sport.
+author: shubhamvyas26

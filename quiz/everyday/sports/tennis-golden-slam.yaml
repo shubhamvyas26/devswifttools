@@ -1,0 +1,15 @@
+id: tennis-golden-slam
+category: sports
+difficulty: hard
+type: choice
+question: Which player achieved the "Golden Slam" in 1988, winning all four Grand Slams and Olympic gold in the same year?
+options:
+  - Martina Navratilova
+  - Steffi Graf
+  - Serena Williams
+  - Chris Evert
+answer: 1
+hint: A German player.
+explanation: |
+  **Steffi Graf** won the Australian Open, French Open, Wimbledon and US Open, plus Olympic gold in Seoul, all in **1988**, the only calendar-year **Golden Slam** in singles. She won 22 Grand Slam singles titles in her career.
+author: shubhamvyas26

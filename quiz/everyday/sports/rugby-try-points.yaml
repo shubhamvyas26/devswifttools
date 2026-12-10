@@ -1,0 +1,15 @@
+id: rugby-try-points
+category: sports
+difficulty: medium
+type: choice
+question: In rugby union, how many points is a try worth?
+options:
+  - "3"
+  - "4"
+  - "5"
+  - "6"
+answer: 2
+hint: A conversion adds two more.
+explanation: |
+  A **try**, grounding the ball in the opponents' in-goal area, is worth **5 points** in rugby union. A conversion kick adds 2, and penalty goals and drop goals score 3. In rugby league a try is worth 4.
+author: shubhamvyas26

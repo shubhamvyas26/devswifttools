@@ -1,0 +1,15 @@
+id: boxing-rounds
+category: sports
+difficulty: medium
+type: choice
+question: How many rounds is a professional world championship boxing fight scheduled for today?
+options:
+  - "10"
+  - "12"
+  - "15"
+  - "20"
+answer: 1
+hint: It was reduced from 15 in the 1980s.
+explanation: |
+  Professional title fights are scheduled for **12 three-minute rounds**. They were cut from 15 in the 1980s, after the death of Duk-koo Kim following a 1982 fight, to reduce the risk of serious injury.
+author: shubhamvyas26

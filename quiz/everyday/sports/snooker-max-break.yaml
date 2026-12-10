@@ -1,0 +1,15 @@
+id: snooker-max-break
+category: sports
+difficulty: medium
+type: choice
+question: What is the maximum break in standard snooker?
+options:
+  - "100"
+  - "147"
+  - "155"
+  - "180"
+answer: 1
+hint: 15 reds and blacks, then all colours.
+explanation: |
+  A **maximum break** is **147**: 15 reds each followed by the black (15 × 8 = 120), then the colours yellow to black (27). Breaks above 147 are only possible after a "free ball". In darts, 180 is the maximum three-dart score.
+author: shubhamvyas26

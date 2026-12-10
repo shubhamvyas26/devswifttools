@@ -1,0 +1,15 @@
+id: rugby-ball-shape
+category: sports
+difficulty: easy
+type: choice
+question: What shape is a rugby ball?
+options:
+  - Round
+  - Oval (prolate spheroid)
+  - Square
+  - Flat disc
+answer: 1
+hint: Like an elongated egg.
+explanation: |
+  A rugby ball is an **oval**, technically a prolate spheroid, which makes it easier to carry under the arm and gives unpredictable bounces. American football uses a similar but more pointed ball.
+author: shubhamvyas26

@@ -1,0 +1,15 @@
+id: volleyball-touches
+category: sports
+difficulty: easy
+type: choice
+question: In volleyball, how many times can a team touch the ball before sending it over the net?
+options:
+  - Two
+  - Three
+  - Four
+  - Unlimited
+answer: 1
+hint: Dig, set, spike.
+explanation: |
+  A team gets **three touches**, classically a dig, a set and a spike, and the same player may not touch it twice in a row. A block does not count as one of the three touches in indoor volleyball.
+author: shubhamvyas26

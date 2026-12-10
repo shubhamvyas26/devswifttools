@@ -1,0 +1,15 @@
+id: basketball-hoop-height
+category: sports
+difficulty: easy
+type: choice
+question: How high is a regulation basketball hoop above the floor?
+options:
+  - 2.5 m (8 ft 2 in)
+  - 3.05 m (10 ft)
+  - 3.5 m (11 ft 6 in)
+  - 4 m (13 ft)
+answer: 1
+hint: A round number in feet.
+explanation: |
+  The rim is **10 feet (3.05 m)** above the floor, a height set by James Naismith, who invented basketball in 1891 using peach baskets nailed to a balcony. It is the same in the NBA, the WNBA and FIBA competitions.
+author: shubhamvyas26

@@ -1,0 +1,15 @@
+id: americas-cup
+category: sports
+difficulty: hard
+type: choice
+question: The America's Cup is the oldest international trophy in which sport?
+options:
+  - Rowing
+  - Sailing
+  - Polo
+  - Horse racing
+answer: 1
+hint: First won by the schooner America in 1851.
+explanation: |
+  The **America's Cup** is a **sailing** trophy first won by the schooner *America* around the Isle of Wight in 1851, making it one of the oldest international sporting trophies. The New York Yacht Club then held it for 132 years until Australia II won in 1983.
+author: shubhamvyas26

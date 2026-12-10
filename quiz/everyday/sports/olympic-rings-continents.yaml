@@ -1,0 +1,15 @@
+id: olympic-rings-continents
+category: sports
+difficulty: medium
+type: choice
+question: Which city has hosted the Summer Olympics three times, the most of any city?
+options:
+  - Paris
+  - London
+  - Los Angeles
+  - Athens
+answer: 1
+hint: 1908, 1948 and 2012.
+explanation: |
+  **London** hosted in 1908, 1948 and 2012. **Paris** reached three with 2024 (after 1900 and 1924), and Los Angeles will reach three in 2028 (after 1932 and 1984). Athens hosted in 1896 and 2004.
+author: shubhamvyas26

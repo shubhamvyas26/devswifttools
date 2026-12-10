@@ -1,0 +1,15 @@
+id: tour-de-france-sport
+category: sports
+difficulty: easy
+type: choice
+question: The Tour de France is a race in which sport?
+options:
+  - Running
+  - Cycling
+  - Motor racing
+  - Sailing
+answer: 1
+hint: The leader wears a yellow jersey.
+explanation: |
+  The **Tour de France** is a multi-stage **cycling** race of about three weeks, first held in 1903. The overall leader wears the **yellow jersey** (maillot jaune); there are also green (points), polka-dot (mountains) and white (best young rider) jerseys.
+author: shubhamvyas26

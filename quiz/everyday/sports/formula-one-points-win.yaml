@@ -1,0 +1,15 @@
+id: formula-one-points-win
+category: sports
+difficulty: medium
+type: choice
+question: Under current Formula One rules, how many points does a race winner score?
+options:
+  - "10"
+  - "20"
+  - "25"
+  - "30"
+answer: 2
+hint: Second place gets 18.
+explanation: |
+  Since 2010, F1 awards **25, 18, 15, 12, 10, 8, 6, 4, 2 and 1** points to the top ten finishers. Shorter sprint races award points separately. The extra point for the fastest lap was dropped from 2025.
+author: shubhamvyas26

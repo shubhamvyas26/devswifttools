@@ -1,0 +1,15 @@
+id: basketball-three-pointer
+category: sports
+difficulty: medium
+type: choice
+question: How many points is a basket from beyond the arc worth in basketball?
+options:
+  - One
+  - Two
+  - Three
+  - Four
+answer: 2
+hint: The arc is the three-point line.
+explanation: |
+  A shot made from beyond the **three-point line** is worth **3 points**, a basket from inside it 2, and a free throw 1. The NBA introduced the three-pointer in 1979, and its use has exploded in the modern game.
+author: shubhamvyas26

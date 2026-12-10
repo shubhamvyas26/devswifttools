@@ -1,0 +1,15 @@
+id: golf-par
+category: sports
+difficulty: medium
+type: choice
+question: In golf, what does "par" mean?
+options:
+  - The best score ever on a hole
+  - The expected number of strokes a skilled golfer needs for a hole or course
+  - A penalty stroke
+  - The length of the course
+answer: 1
+hint: Birdie is one under it.
+explanation: |
+  **Par** is the standard number of strokes expected for a hole, usually 3, 4 or 5, or for the whole course, typically about 72. Scores are described relative to par: birdie is one under, eagle two under, bogey one over.
+author: shubhamvyas26

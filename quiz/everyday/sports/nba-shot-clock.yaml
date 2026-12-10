@@ -1,0 +1,15 @@
+id: nba-shot-clock
+category: sports
+difficulty: medium
+type: choice
+question: How long is the NBA shot clock?
+options:
+  - 14 seconds
+  - 24 seconds
+  - 30 seconds
+  - 35 seconds
+answer: 1
+hint: Introduced in 1954 to speed up the game.
+explanation: |
+  NBA teams must attempt a shot that hits the rim within **24 seconds** of gaining possession. The shot clock was introduced in 1954 after low-scoring, stalling games. FIBA also uses 24 seconds; the US college game uses 30.
+author: shubhamvyas26

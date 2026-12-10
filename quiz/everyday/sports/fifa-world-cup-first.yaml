@@ -1,0 +1,15 @@
+id: fifa-world-cup-first
+category: sports
+difficulty: medium
+type: choice
+question: Which country hosted and won the first FIFA World Cup in 1930?
+options:
+  - Brazil
+  - Italy
+  - Uruguay
+  - Argentina
+answer: 2
+hint: A South American nation that had won Olympic football.
+explanation: |
+  **Uruguay** hosted the first World Cup in 1930 and beat Argentina 4-2 in the final in Montevideo. Uruguay had won the Olympic football tournaments of 1924 and 1928, and the event marked the centenary of its first constitution.
+author: shubhamvyas26

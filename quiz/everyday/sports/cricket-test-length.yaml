@@ -1,0 +1,15 @@
+id: cricket-test-length
+category: sports
+difficulty: hard
+type: choice
+question: How many days is a Test cricket match scheduled to last?
+options:
+  - One
+  - Three
+  - Five
+  - Seven
+answer: 2
+hint: The longest format.
+explanation: |
+  A **Test match** is scheduled for up to **five days**, with each team batting twice; it can end in a draw if time runs out. One Day Internationals are 50 overs a side, and T20 matches 20 overs a side, finishing in about three hours.
+author: shubhamvyas26

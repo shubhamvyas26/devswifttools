@@ -1,0 +1,15 @@
+id: sprint-false-start
+category: sports
+difficulty: hard
+type: choice
+question: In elite athletics sprints today, what happens after a single false start?
+options:
+  - A warning for everyone
+  - The athlete responsible is disqualified
+  - The race is moved to the next day
+  - The athlete starts one metre back
+answer: 1
+hint: Since 2010.
+explanation: |
+  Since **2010**, World Athletics rules disqualify any athlete who commits a **false start**, with no warning. Starting blocks have sensors, and reacting in under 0.1 seconds after the gun counts as a false start, because that is considered faster than human reaction.
+author: shubhamvyas26

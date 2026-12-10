@@ -1,0 +1,15 @@
+id: perfect-game-bowling
+category: sports
+difficulty: hard
+type: choice
+question: What is a perfect score in ten-pin bowling?
+options:
+  - "100"
+  - "200"
+  - "300"
+  - "400"
+answer: 2
+hint: Twelve strikes in a row.
+explanation: |
+  A perfect game is **300**: twelve consecutive strikes, ten frames plus two bonus balls in the tenth frame. Each strike scores 10 plus the pins from the next two rolls, so a frame of strike, strike, strike is worth 30.
+author: shubhamvyas26

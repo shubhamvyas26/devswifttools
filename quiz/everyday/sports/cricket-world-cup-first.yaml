@@ -1,0 +1,15 @@
+id: cricket-world-cup-first
+category: sports
+difficulty: medium
+type: choice
+question: Which team won the first men's Cricket World Cup in 1975?
+options:
+  - England
+  - Australia
+  - West Indies
+  - India
+answer: 2
+hint: Clive Lloyd was captain.
+explanation: |
+  The **West Indies**, captained by Clive Lloyd, won the first World Cup in 1975, beating Australia at Lord's, and won again in 1979. India won in 1983, a famous upset over the West Indies.
+author: shubhamvyas26

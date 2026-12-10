@@ -1,0 +1,15 @@
+id: miracle-on-ice
+category: sports
+difficulty: hard
+type: choice
+question: The 1980 "Miracle on Ice" was an upset win in which sport?
+options:
+  - Figure skating
+  - Ice hockey
+  - Speed skating
+  - Curling
+answer: 1
+hint: US college players against the Soviet team.
+explanation: |
+  At the 1980 Lake Placid Winter Olympics, a US team of amateur and college players beat the heavily favoured **Soviet Union** 4-3 in **ice hockey**, then won gold by beating Finland. It is one of the most famous upsets in sports history.
+author: shubhamvyas26

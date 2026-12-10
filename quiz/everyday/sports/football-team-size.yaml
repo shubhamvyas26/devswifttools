@@ -1,0 +1,15 @@
+id: football-team-size
+category: sports
+difficulty: easy
+type: choice
+question: How many players does each team have on the pitch in a football (soccer) match?
+options:
+  - "9"
+  - "10"
+  - "11"
+  - "12"
+answer: 2
+hint: Including the goalkeeper.
+explanation: |
+  Each side fields **11 players**, one of them the goalkeeper. A team reduced below seven players, through red cards or injuries, cannot continue. Modern competitions allow up to five substitutions per match.
+author: shubhamvyas26

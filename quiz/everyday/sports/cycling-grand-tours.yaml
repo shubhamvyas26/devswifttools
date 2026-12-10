@@ -1,0 +1,15 @@
+id: cycling-grand-tours
+category: sports
+difficulty: hard
+type: choice
+question: Which three races make up cycling's Grand Tours?
+options:
+  - Tour de France, Paris-Roubaix and Milan-San Remo
+  - Tour de France, Giro d'Italia and Vuelta a España
+  - Tour de France, Tour of Flanders and Giro d'Italia
+  - Vuelta a España, Liège-Bastogne-Liège and Tour de Suisse
+answer: 1
+hint: France, Italy and Spain, three weeks each.
+explanation: |
+  The **Grand Tours** are the three-week stage races of France (**Tour de France**), Italy (**Giro d'Italia**) and Spain (**Vuelta a España**). Paris-Roubaix, Milan-San Remo, Tour of Flanders and Liège-Bastogne-Liège are one-day "Monument" classics.
+author: shubhamvyas26

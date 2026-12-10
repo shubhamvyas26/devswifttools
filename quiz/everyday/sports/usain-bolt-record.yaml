@@ -1,0 +1,15 @@
+id: usain-bolt-record
+category: sports
+difficulty: medium
+type: choice
+question: Usain Bolt's 100 m world record, set in 2009, is closest to which time?
+options:
+  - 9.38 seconds
+  - 9.58 seconds
+  - 9.78 seconds
+  - 9.98 seconds
+answer: 1
+hint: Berlin World Championships.
+explanation: |
+  **Usain Bolt** ran **9.58 seconds** at the 2009 World Championships in Berlin, also setting the 200 m record of 19.19 seconds there. He won eight Olympic gold medals across 2008, 2012 and 2016.
+author: shubhamvyas26

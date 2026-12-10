@@ -1,0 +1,15 @@
+id: marathon-distance
+category: sports
+difficulty: easy
+type: choice
+question: How long is a marathon?
+options:
+  - 26.2 km
+  - 42.195 km
+  - 50 km
+  - 21.1 km
+answer: 1
+hint: About 26.2 miles.
+explanation: |
+  A **marathon** is **42.195 km** (26.2 miles). The odd figure was standardised after the 1908 London Olympics, where the course ran from Windsor Castle to the royal box in the stadium. A half marathon is 21.0975 km.
+author: shubhamvyas26

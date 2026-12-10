@@ -1,0 +1,15 @@
+id: most-olympic-golds
+category: sports
+difficulty: hard
+type: choice
+question: Who has won the most Olympic gold medals?
+options:
+  - Usain Bolt
+  - Michael Phelps
+  - Larisa Latynina
+  - Carl Lewis
+answer: 1
+hint: An American swimmer.
+explanation: |
+  Swimmer **Michael Phelps** won **23 Olympic gold medals** (28 medals in total) between 2004 and 2016, including a record eight golds at Beijing 2008. Gymnast Larisa Latynina held the record for total medals (18) until Phelps passed her in 2012.
+author: shubhamvyas26

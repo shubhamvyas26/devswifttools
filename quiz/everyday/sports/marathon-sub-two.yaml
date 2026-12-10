@@ -1,0 +1,15 @@
+id: marathon-sub-two
+category: sports
+difficulty: hard
+type: choice
+question: Who ran the first sub-two-hour marathon distance, in a special event in 2019 that did not count as an official record?
+options:
+  - Haile Gebrselassie
+  - Eliud Kipchoge
+  - Kelvin Kiptum
+  - Mo Farah
+answer: 1
+hint: The INEOS 1:59 Challenge in Vienna.
+explanation: |
+  **Eliud Kipchoge** ran 1:59:40 in Vienna in October 2019 with rotating pacers and a pace car, so it was not eligible as a record. **Kelvin Kiptum** set the official world record of 2:00:35 in Chicago in 2023.
+author: shubhamvyas26

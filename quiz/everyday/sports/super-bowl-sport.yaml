@@ -1,0 +1,15 @@
+id: super-bowl-sport
+category: sports
+difficulty: medium
+type: choice
+question: The Super Bowl is the championship game of which sport?
+options:
+  - Baseball
+  - American football
+  - Basketball
+  - Ice hockey
+answer: 1
+hint: The NFL.
+explanation: |
+  The **Super Bowl** decides the National Football League (**American football**) champion, played since 1967. Baseball has the World Series, basketball the NBA Finals and hockey the Stanley Cup Final. It is one of the most watched broadcasts in the US each year.
+author: shubhamvyas26

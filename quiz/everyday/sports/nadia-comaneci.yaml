@@ -1,0 +1,15 @@
+id: nadia-comaneci
+category: sports
+difficulty: hard
+type: choice
+question: Nadia Comăneci made history at the 1976 Montreal Olympics by being the first gymnast to score what?
+options:
+  - A perfect 10
+  - Seven gold medals
+  - A quadruple twist
+  - A 20.0
+answer: 0
+hint: The scoreboard could only show 1.00.
+explanation: |
+  Romania's **Nadia Comăneci**, aged 14, scored the first **perfect 10** in Olympic gymnastics on the uneven bars. The scoreboards were not designed for it and showed **1.00**. She earned seven perfect scores at those Games. Gymnastics replaced the 10-point cap with an open scoring system in 2006.
+author: shubhamvyas26

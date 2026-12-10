@@ -1,0 +1,15 @@
+id: swimming-strokes
+category: sports
+difficulty: easy
+type: choice
+question: Which of these is NOT one of the four competitive swimming strokes?
+options:
+  - Butterfly
+  - Backstroke
+  - Sidestroke
+  - Breaststroke
+answer: 2
+hint: The four are used in the individual medley.
+explanation: |
+  The four competitive strokes are **freestyle** (usually front crawl), **backstroke**, **breaststroke** and **butterfly**, all used in the individual medley. **Sidestroke** is a recreational and lifesaving stroke, not raced.
+author: shubhamvyas26

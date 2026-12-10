@@ -1,0 +1,15 @@
+id: ryder-cup
+category: sports
+difficulty: hard
+type: choice
+question: The Ryder Cup is a team golf competition between which two sides?
+options:
+  - USA and Asia
+  - Europe and the USA
+  - Britain and Australia
+  - The World and Europe
+answer: 1
+hint: Held every two years.
+explanation: |
+  The **Ryder Cup** pits teams from **Europe** and the **United States** against each other every two years, in match-play format. It began in 1927 as Great Britain against the USA; continental European players joined in 1979.
+author: shubhamvyas26

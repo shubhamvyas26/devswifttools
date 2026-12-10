@@ -1,0 +1,15 @@
+id: decathlon-events
+category: sports
+difficulty: medium
+type: choice
+question: How many events are in an Olympic decathlon?
+options:
+  - Five
+  - Seven
+  - Ten
+  - Twelve
+answer: 2
+hint: The prefix means ten.
+explanation: |
+  The **decathlon** has **ten** track and field events over two days, including the 100 m, long jump, shot put, high jump, 400 m, hurdles, discus, pole vault, javelin and 1500 m. Women usually compete in the seven-event **heptathlon**.
+author: shubhamvyas26

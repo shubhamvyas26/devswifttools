@@ -1,0 +1,15 @@
+id: tennis-grand-slams
+category: sports
+difficulty: medium
+type: choice
+question: Which of these is NOT a tennis Grand Slam tournament?
+options:
+  - Wimbledon
+  - US Open
+  - French Open
+  - Indian Wells
+answer: 3
+hint: "There are four: Australia, France, Britain, USA."
+explanation: |
+  The four **Grand Slams** are the **Australian Open**, the **French Open** (Roland-Garros), **Wimbledon** and the **US Open**. Indian Wells is a major ATP and WTA event, sometimes called the "fifth slam", but not a Grand Slam.
+author: shubhamvyas26

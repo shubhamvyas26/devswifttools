@@ -1,0 +1,15 @@
+id: golf-hole-in-one
+category: sports
+difficulty: easy
+type: choice
+question: In golf, what is a "hole in one"?
+options:
+  - Missing the ball
+  - Getting the ball into the hole with your first shot from the tee
+  - Finishing a round in one hour
+  - Hitting the ball out of bounds
+answer: 1
+hint: The dream shot.
+explanation: |
+  A **hole in one** (an ace) means the ball goes into the cup with the very first stroke from the tee, usually on a short par-3 hole. Other scoring terms include birdie (one under par), eagle (two under) and bogey (one over).
+author: shubhamvyas26

@@ -1,0 +1,15 @@
+id: offside-rule-football
+category: sports
+difficulty: medium
+type: choice
+question: In football, when is a player in an offside position?
+options:
+  - When they are in the opponent's penalty area
+  - When they are nearer the opponents' goal line than both the ball and the second-last opponent
+  - When they are behind the ball
+  - When they touch the ball with their hand
+answer: 1
+hint: The goalkeeper usually counts as one opponent.
+explanation: |
+  A player is in an **offside position** if any part they can score with is nearer the opponents' goal line than both the ball and the **second-last opponent** (often the last outfield defender), while in the opponents' half. It is only an offence if they become involved in play when the ball is played to them.
+author: shubhamvyas26

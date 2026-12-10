@@ -1,0 +1,15 @@
+id: ice-hockey-puck
+category: sports
+difficulty: easy
+type: choice
+question: What object do ice hockey players hit?
+options:
+  - A ball
+  - A puck
+  - A shuttlecock
+  - A stone
+answer: 1
+hint: A hard rubber disc.
+explanation: |
+  Ice hockey uses a **puck**, a vulcanised rubber disc about 7.6 cm across and 2.5 cm thick, often frozen before games so it bounces less. Shuttlecocks are for badminton, and curling uses granite stones.
+author: shubhamvyas26

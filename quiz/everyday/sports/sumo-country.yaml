@@ -1,0 +1,15 @@
+id: sumo-country
+category: sports
+difficulty: medium
+type: choice
+question: Sumo wrestling is the national sport of which country?
+options:
+  - China
+  - Mongolia
+  - Japan
+  - South Korea
+answer: 2
+hint: Its top rank is yokozuna.
+explanation: |
+  **Sumo** is Japan's national sport, with Shinto-related rituals going back centuries. A wrestler loses by leaving the ring or touching the ground with anything other than the soles of the feet. The highest rank is **yokozuna**; several recent yokozuna have come from Mongolia.
+author: shubhamvyas26

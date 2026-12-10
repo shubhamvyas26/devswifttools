@@ -1,0 +1,15 @@
+id: wimbledon-surface
+category: sports
+difficulty: medium
+type: choice
+question: On which surface is Wimbledon played?
+options:
+  - Clay
+  - Grass
+  - Hard court
+  - Carpet
+answer: 1
+hint: The oldest tennis tournament.
+explanation: |
+  **Wimbledon**, first held in 1877, is played on **grass**, the only Grand Slam still on grass. The French Open is on **clay**, and the Australian and US Opens are on **hard courts**. Grass is fast and gives a low bounce.
+author: shubhamvyas26

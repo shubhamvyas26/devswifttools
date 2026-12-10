@@ -1,0 +1,15 @@
+id: stanley-cup
+category: sports
+difficulty: hard
+type: choice
+question: The Stanley Cup is awarded in which league?
+options:
+  - NBA
+  - NFL
+  - NHL
+  - MLB
+answer: 2
+hint: Ice hockey.
+explanation: |
+  The **Stanley Cup** is the championship trophy of the **National Hockey League**, donated by Lord Stanley of Preston, Canada's Governor General, and first awarded in 1893. Unlike most trophies, a new one is not made each year; winners' names are engraved on it.
+author: shubhamvyas26

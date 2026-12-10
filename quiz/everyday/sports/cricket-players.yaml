@@ -1,0 +1,15 @@
+id: cricket-players
+category: sports
+difficulty: easy
+type: choice
+question: How many players are in a cricket team on the field?
+options:
+  - "9"
+  - "10"
+  - "11"
+  - "12"
+answer: 2
+hint: Same as football.
+explanation: |
+  A cricket team has **11 players**. The batting side has two batters on the field at a time, and an innings ends when ten of them are out, since the last batter has no partner. The fielding side has all 11 players on the field.
+author: shubhamvyas26

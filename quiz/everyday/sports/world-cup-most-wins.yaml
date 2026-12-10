@@ -1,0 +1,15 @@
+id: world-cup-most-wins
+category: sports
+difficulty: hard
+type: choice
+question: Which country has won the men's FIFA World Cup the most times?
+options:
+  - Germany
+  - Italy
+  - Brazil
+  - Argentina
+answer: 2
+hint: Five titles.
+explanation: |
+  **Brazil** has won **five** World Cups (1958, 1962, 1970, 1994, 2002). Germany and Italy have four each, and Argentina three, most recently in 2022. Brazil is also the only team to have played in every World Cup tournament.
+author: shubhamvyas26

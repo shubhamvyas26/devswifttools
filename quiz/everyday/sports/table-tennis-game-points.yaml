@@ -1,0 +1,15 @@
+id: table-tennis-game-points
+category: sports
+difficulty: medium
+type: choice
+question: In table tennis, how many points win a game under current rules?
+options:
+  - "11"
+  - "15"
+  - "21"
+  - "25"
+answer: 0
+hint: It changed from 21 in 2001.
+explanation: |
+  Since 2001, a game of **table tennis** is won by the first player to **11** points, with a two-point lead needed at 10-10. Before that, games went to 21. Matches are usually best of five or seven games.
+author: shubhamvyas26

@@ -1,0 +1,15 @@
+id: fosbury-flop
+category: sports
+difficulty: hard
+type: choice
+question: The "Fosbury Flop" revolutionised which event?
+options:
+  - Long jump
+  - High jump
+  - Pole vault
+  - Triple jump
+answer: 1
+hint: Going over backwards, head first.
+explanation: |
+  Dick Fosbury won the **high jump** gold at the 1968 Mexico City Olympics by clearing the bar backwards, head first, with his back arched. Foam landing mats had made this safe, and within a decade almost every high jumper used the **Fosbury Flop**.
+author: shubhamvyas26

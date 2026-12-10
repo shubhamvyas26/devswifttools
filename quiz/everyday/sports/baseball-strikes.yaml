@@ -1,0 +1,15 @@
+id: baseball-strikes
+category: sports
+difficulty: easy
+type: choice
+question: In baseball, how many strikes make an out?
+options:
+  - Two
+  - Three
+  - Four
+  - Five
+answer: 1
+hint: "\"Three strikes and you're out.\""
+explanation: |
+  A batter is out after **three strikes**. Four balls earn a walk to first base. A foul ball counts as a strike unless the batter already has two, so a batter can keep fouling off pitches.
+author: shubhamvyas26

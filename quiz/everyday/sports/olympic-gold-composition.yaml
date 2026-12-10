@@ -1,0 +1,15 @@
+id: olympic-gold-composition
+category: sports
+difficulty: medium
+type: choice
+question: What are Olympic gold medals mostly made of?
+options:
+  - Solid gold
+  - Silver, plated with at least 6 grams of gold
+  - Bronze
+  - Platinum
+answer: 1
+hint: Solid gold medals ended in 1912.
+explanation: |
+  Since 1912, Olympic "gold" medals have been mostly **silver**, required to contain at least 92.5% silver and be plated with at least **6 grams of gold**. The last solid gold medals were awarded at Stockholm 1912.
+author: shubhamvyas26
