@@ -1,0 +1,24 @@
+name: Wrong quiz answer
+description: A quiz question has a wrong answer, an outdated fact or a confusing explanation.
+title: "Quiz: "
+labels: [quiz]
+body:
+  - type: input
+    id: question
+    attributes:
+      label: Question id
+      description: Shown under the explanation on the site, and in the title of this issue when you use the site's "Wrong? Report it" link.
+    validations:
+      required: true
+  - type: textarea
+    id: wrong
+    attributes:
+      label: What's wrong?
+      description: Which answer should be right, or what the explanation gets wrong.
+    validations:
+      required: true
+  - type: textarea
+    id: proof
+    attributes:
+      label: Source or proof
+      description: A link to documentation, or code and the output you got.

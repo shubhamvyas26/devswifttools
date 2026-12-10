@@ -1,0 +1,59 @@
+name: Quiz
+
+on:
+  pull_request:
+    paths: ['quiz/**', 'scripts/**', 'package*.json', '.github/workflows/quiz.yml']
+  push:
+    branches: [main]
+    paths: ['quiz/**', 'scripts/**', 'package*.json', '.github/workflows/quiz.yml']
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: actions/setup-go@v5
+        with:
+          go-version: stable
+      - run: npm ci
+      - run: npm test
+      - run: npm run quiz:check
+      # Runs every "what does this print" question and checks the marked answer is the real output
+      - run: npm run quiz:run
+
+  # On main, rebuild quiz/dist/ (contributors never edit it) and clear jsDelivr's cache so the site sees it within minutes
+  publish:
+    needs: check
+    if: github.event_name == 'push'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm ci
+      - run: npm run quiz
+      - name: Commit quiz/dist
+        id: commit
+        run: |
+          if [ -z "$(git status --porcelain quiz/dist)" ]; then echo "changed=" >> "$GITHUB_OUTPUT"; exit 0; fi
+          echo "changed=$(git status --porcelain quiz/dist | awk '{print $2}' | xargs)" >> "$GITHUB_OUTPUT"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A quiz/dist
+          git commit -m "quiz: rebuild dist [skip ci]"
+          git push
+      - name: Purge jsDelivr
+        if: steps.commit.outputs.changed != ''
+        run: |
+          for f in quiz/dist/index.json ${{ steps.commit.outputs.changed }}; do
+            curl -fsS "https://purge.jsdelivr.net/gh/shubhamvyas26/devswifttools@main/$f" > /dev/null || echo "purge failed for $f"
+          done
