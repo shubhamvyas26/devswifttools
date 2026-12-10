@@ -1,0 +1,16 @@
+id: denormalization-tradeoff
+category: databases
+difficulty: medium
+type: choice
+question: What is the main cost of denormalising data for faster reads?
+options:
+  - Reads get slower
+  - Duplicated data must be kept in sync on every write, which risks inconsistencies
+  - It removes indexes
+  - Joins become impossible
+answer: 1
+hint: Copies can drift.
+explanation: |
+  **Denormalising** copies data, such as storing the author name on each post, to avoid joins. Reads get faster, but every update must change all copies, inside a transaction or with an event, or they **drift apart**. Do it for measured read hot spots, not by default.
+learn: /learn/databases
+author: shubhamvyas26

@@ -1,0 +1,16 @@
+id: group-by
+category: databases
+difficulty: easy
+type: choice
+question: What does `GROUP BY country` do in a query with `COUNT(*)`?
+options:
+  - Sorts by country
+  - Returns one row per country with the count for that country
+  - Removes the country column
+  - Filters out NULL countries
+answer: 1
+hint: One row per group.
+explanation: |
+  `GROUP BY` collapses rows with the same value into one group, and aggregates such as `COUNT`, `SUM` and `AVG` are computed per group. Every selected column must either be in the GROUP BY or inside an aggregate.
+learn: /learn/databases
+author: shubhamvyas26

@@ -1,0 +1,16 @@
+id: sql-vs-nosql
+category: databases
+difficulty: easy
+type: choice
+question: Which is a typical reason to choose a document database such as MongoDB?
+options:
+  - You need complex multi-table joins
+  - Your data is naturally a nested document and its shape varies between records
+  - You need strict schemas
+  - You need SQL
+answer: 1
+hint: Think of JSON-shaped data.
+explanation: |
+  Document databases store **nested, flexible documents** and shine when data is read and written as a whole (a product with variants, a user profile). Relational databases shine when data is highly related and queried in many ways with **joins** and strong constraints.
+learn: /learn/databases
+author: shubhamvyas26

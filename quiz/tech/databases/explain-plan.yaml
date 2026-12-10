@@ -1,0 +1,16 @@
+id: explain-plan
+category: databases
+difficulty: medium
+type: choice
+question: Which command shows how PostgreSQL will execute a query, and with ANALYZE, how it actually ran?
+options:
+  - DESCRIBE
+  - EXPLAIN
+  - SHOW PLAN
+  - TRACE
+answer: 1
+hint: It explains itself.
+explanation: |
+  `EXPLAIN` shows the planner's chosen plan: scans, joins and estimated costs. **`EXPLAIN ANALYZE`** actually runs the query and adds real timings and row counts, which reveal bad estimates and missing indexes. Be careful: it really executes writes too.
+learn: /learn/databases
+author: shubhamvyas26

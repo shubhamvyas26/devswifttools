@@ -1,0 +1,16 @@
+id: phantom-read
+category: databases
+difficulty: hard
+type: choice
+question: A transaction runs `SELECT COUNT(*) FROM orders WHERE total > 100` twice and gets different counts because another transaction inserted a matching row in between. What is this called?
+options:
+  - Dirty read
+  - Phantom read
+  - Lost update
+  - Deadlock
+answer: 1
+hint: New rows appear like ghosts.
+explanation: |
+  A **phantom read** is when a repeated **range** query sees rows that others added or removed in between. Non-repeatable reads are about the same row changing; phantoms are about the set of rows changing. SERIALIZABLE prevents both, and in PostgreSQL REPEATABLE READ also prevents phantoms.
+learn: /learn/databases
+author: shubhamvyas26

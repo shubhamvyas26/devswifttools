@@ -1,0 +1,16 @@
+id: normalization
+category: databases
+difficulty: easy
+type: choice
+question: What is the main goal of database normalization?
+options:
+  - Faster writes only
+  - Reducing duplicated data so each fact is stored once
+  - Encrypting data
+  - Adding indexes
+answer: 1
+hint: Store each fact in one place.
+explanation: |
+  **Normalization** splits data into related tables so each fact lives in one place, for example customer details in `customers`, not repeated on every order. That avoids **update anomalies** where copies drift apart. Read-heavy systems sometimes **denormalize** deliberately for speed.
+learn: /learn/databases
+author: shubhamvyas26

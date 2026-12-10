@@ -1,0 +1,16 @@
+id: lsm-read-amplification
+category: databases
+difficulty: hard
+type: choice
+question: Why do LSM-tree databases keep a Bloom filter per data file?
+options:
+  - To compress data
+  - To avoid reading files that definitely do not contain the key, reducing read amplification
+  - To sort keys
+  - To encrypt files
+answer: 1
+hint: A key might be in any of many sorted files.
+explanation: |
+  An **LSM tree** spreads data across many sorted files, so a point lookup might check several. A per-file **Bloom filter** answers "definitely not here" from memory, so the engine skips most files. That keeps reads fast despite the write-optimised layout.
+learn: /learn/databases
+author: shubhamvyas26

@@ -1,0 +1,16 @@
+id: window-function
+category: databases
+difficulty: medium
+type: choice
+question: Which feature lets you number rows within each group without collapsing them, as in `ROW_NUMBER() OVER (PARTITION BY team ORDER BY score DESC)`?
+options:
+  - GROUP BY
+  - Window functions
+  - Triggers
+  - Views
+answer: 1
+hint: Rows keep their identity.
+explanation: |
+  **Window functions** compute values over a set of related rows while keeping every row in the output. `PARTITION BY` defines the groups and `ORDER BY` their order, so you can rank players per team, compute running totals, or compare with the previous row using `LAG`.
+learn: /learn/databases
+author: shubhamvyas26

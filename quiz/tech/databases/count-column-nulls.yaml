@@ -1,0 +1,19 @@
+id: count-column-nulls
+category: databases
+difficulty: medium
+type: output
+question: The `users` table has 5 rows; 2 of them have `phone` set to NULL. What does this return?
+code: |
+  SELECT COUNT(*), COUNT(phone) FROM users;
+lang: sql
+options:
+  - 5, 5
+  - 5, 3
+  - 3, 3
+  - 5, 2
+answer: 1
+hint: One of them skips NULLs.
+explanation: |
+  `COUNT(*)` counts all **5** rows. `COUNT(phone)` counts only rows where `phone` is **not NULL**: 3. This difference is a common source of wrong report numbers.
+learn: /learn/databases
+author: shubhamvyas26

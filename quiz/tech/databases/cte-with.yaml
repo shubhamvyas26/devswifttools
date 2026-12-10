@@ -1,0 +1,16 @@
+id: cte-with
+category: databases
+difficulty: medium
+type: choice
+question: What does a `WITH` clause (common table expression) do?
+options:
+  - Creates a permanent table
+  - Defines a named subquery you can reference in the main query, and with RECURSIVE it can walk hierarchies
+  - Adds an index
+  - Locks the table
+answer: 1
+hint: A named, temporary result for one query.
+explanation: |
+  A **CTE** names a subquery for the duration of one statement: `WITH recent AS (...) SELECT ... FROM recent`. It makes complex queries readable, and `WITH RECURSIVE` can traverse trees such as org charts or category hierarchies.
+learn: /learn/databases
+author: shubhamvyas26

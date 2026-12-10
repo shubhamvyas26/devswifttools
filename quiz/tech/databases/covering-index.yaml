@@ -1,0 +1,16 @@
+id: covering-index
+category: databases
+difficulty: medium
+type: choice
+question: What is a covering index?
+options:
+  - An index on every column
+  - An index that contains every column a query needs, so the table itself is never read
+  - An index that covers NULLs
+  - A backup of an index
+answer: 1
+hint: The table lookup can be skipped.
+explanation: |
+  If an index includes all columns the query filters, sorts and returns, the database can answer from the index alone, an **index-only scan**, and skip fetching table rows. PostgreSQL's `INCLUDE` and SQL Server's included columns add non-key columns for this.
+learn: /learn/databases
+author: shubhamvyas26

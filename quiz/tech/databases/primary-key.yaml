@@ -1,0 +1,16 @@
+id: primary-key
+category: databases
+difficulty: easy
+type: choice
+question: What does a primary key guarantee?
+options:
+  - Rows are sorted
+  - Each row is uniquely identified, and the key is never NULL
+  - The table is encrypted
+  - The column is indexed alphabetically
+answer: 1
+hint: Unique and present.
+explanation: |
+  A **primary key** uniquely identifies each row and cannot be NULL. Databases create an index for it automatically, and other tables point to it with **foreign keys**. Common choices are an auto-incrementing integer or a UUID.
+learn: /learn/databases
+author: shubhamvyas26

@@ -1,0 +1,16 @@
+id: sql-where
+category: databases
+difficulty: easy
+type: choice
+question: Which clause filters rows in a SELECT?
+options:
+  - ORDER BY
+  - WHERE
+  - GROUP BY
+  - LIMIT
+answer: 1
+hint: It comes right after FROM.
+explanation: |
+  `WHERE` keeps only rows matching a condition, before grouping. `GROUP BY` groups rows, `HAVING` filters groups, `ORDER BY` sorts, and `LIMIT` caps the number of rows returned.
+learn: /learn/databases
+author: shubhamvyas26

@@ -1,0 +1,16 @@
+id: having-vs-where
+category: databases
+difficulty: medium
+type: choice
+question: Which query lists customers with more than 5 orders?
+options:
+  - "`SELECT customer_id FROM orders WHERE COUNT(*) > 5 GROUP BY customer_id;`"
+  - "`SELECT customer_id FROM orders GROUP BY customer_id HAVING COUNT(*) > 5;`"
+  - "`SELECT customer_id FROM orders HAVING customer_id > 5;`"
+  - "`SELECT customer_id, COUNT(*) > 5 FROM orders;`"
+answer: 1
+hint: Filtering on an aggregate happens after grouping.
+explanation: |
+  `WHERE` filters rows **before** grouping, so it cannot use aggregates. **`HAVING`** filters groups **after** `GROUP BY`, so `HAVING COUNT(*) > 5` keeps customers with more than five orders.
+learn: /learn/databases
+author: shubhamvyas26

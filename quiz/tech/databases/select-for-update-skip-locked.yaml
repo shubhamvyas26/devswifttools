@@ -1,0 +1,23 @@
+id: select-for-update-skip-locked
+category: databases
+difficulty: hard
+type: choice
+question: Several workers run this to take jobs from a table. What does `SKIP LOCKED` achieve?
+code: |
+  SELECT id FROM jobs
+  WHERE status = 'queued'
+  ORDER BY id
+  LIMIT 1
+  FOR UPDATE SKIP LOCKED;
+lang: sql
+options:
+  - Skips jobs that failed
+  - Each worker skips rows already locked by another worker, so they grab different jobs without waiting
+  - Hides finished jobs
+  - Disables locking
+answer: 1
+hint: Without it, workers queue up behind the same row.
+explanation: |
+  `FOR UPDATE` locks the selected row; **`SKIP LOCKED`** makes other workers **skip** rows that are already locked instead of waiting. Each worker claims a different job, which turns a table into a safe, concurrent work queue in PostgreSQL and MySQL 8.
+learn: /learn/databases
+author: shubhamvyas26

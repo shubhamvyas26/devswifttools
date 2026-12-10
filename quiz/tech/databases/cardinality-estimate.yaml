@@ -1,0 +1,16 @@
+id: cardinality-estimate
+category: databases
+difficulty: hard
+type: choice
+question: A query is slow because the planner expected 10 rows and got 1,000,000. What is the usual first fix?
+options:
+  - Add RAM
+  - Refresh table statistics (ANALYZE) and, for correlated columns, add extended statistics
+  - Get rid of every index
+  - Rewrite the query in a different language
+answer: 1
+hint: The planner guesses from statistics.
+explanation: |
+  Planners choose join orders and methods from **row-count estimates** based on statistics. Stale statistics, or columns that are correlated (city and postcode), produce wild **misestimates** and bad plans. Run `ANALYZE`, raise the statistics target, or use `CREATE STATISTICS` for correlated columns.
+learn: /learn/databases
+author: shubhamvyas26

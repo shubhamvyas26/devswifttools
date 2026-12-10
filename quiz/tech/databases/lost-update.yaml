@@ -1,0 +1,16 @@
+id: lost-update
+category: databases
+difficulty: hard
+type: choice
+question: Two requests read a counter of 10, each adds 1 in application code and writes 11. Which fix is correct and simplest?
+options:
+  - Use READ UNCOMMITTED
+  - "Do the increment in SQL: `UPDATE t SET n = n + 1 WHERE id = ?`"
+  - Add an index on n
+  - Read twice
+answer: 1
+hint: Let the database do read-modify-write atomically.
+explanation: |
+  This is a **lost update**: both read 10 and both write 11. An atomic `UPDATE ... SET n = n + 1` makes the database do the read-modify-write under a row lock, so the result is 12. Alternatives are `SELECT ... FOR UPDATE` or optimistic version checks.
+learn: /learn/databases
+author: shubhamvyas26

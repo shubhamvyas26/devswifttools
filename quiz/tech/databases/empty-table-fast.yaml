@@ -1,0 +1,16 @@
+id: empty-table-fast
+category: databases
+difficulty: easy
+type: choice
+question: Which statement empties a large table fastest, without going row by row?
+options:
+  - A row-by-row DELETE with no WHERE
+  - TRUNCATE
+  - UPDATE every column to NULL
+  - VACUUM
+answer: 1
+hint: One statement deallocates the data in one go.
+explanation: |
+  **TRUNCATE** deallocates the table's data in one operation instead of removing and logging rows one at a time, so it is much faster for emptying a table, and it typically resets identity counters. The table and its definition stay in place.
+learn: /learn/databases
+author: shubhamvyas26

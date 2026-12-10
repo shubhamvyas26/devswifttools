@@ -1,0 +1,16 @@
+id: wal-purpose
+category: databases
+difficulty: medium
+type: choice
+question: What is the write-ahead log (WAL) for?
+options:
+  - Caching queries
+  - Recording changes durably before data files are updated, so the database can recover after a crash
+  - Storing old backups
+  - Logging slow queries
+answer: 1
+hint: Log first, data later.
+explanation: |
+  With a **WAL**, every change is appended to a log and flushed to disk before the transaction is reported committed; the data pages are written later. After a crash, the database **replays** the log. The same log stream also drives replication and point-in-time recovery.
+learn: /learn/databases
+author: shubhamvyas26

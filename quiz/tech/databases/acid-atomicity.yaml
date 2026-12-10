@@ -1,0 +1,16 @@
+id: acid-atomicity
+category: databases
+difficulty: easy
+type: choice
+question: In ACID, what does atomicity mean?
+options:
+  - Transactions run fast
+  - All of a transaction's changes happen, or none of them do
+  - Data is stored in atoms
+  - Only one user at a time
+answer: 1
+hint: All or nothing.
+explanation: |
+  **Atomicity** means a transaction is all-or-nothing: if any step fails, everything is rolled back. Moving money between accounts either debits *and* credits or does neither. The other letters are Consistency, Isolation and Durability.
+learn: /learn/databases
+author: shubhamvyas26

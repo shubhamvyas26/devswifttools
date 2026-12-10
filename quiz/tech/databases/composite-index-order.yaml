@@ -1,0 +1,16 @@
+id: composite-index-order
+category: databases
+difficulty: medium
+type: choice
+question: You have an index on `(last_name, first_name)`. Which query can use it efficiently?
+options:
+  - "`WHERE first_name = 'Ada'`"
+  - "`WHERE last_name = 'Lovelace'`"
+  - "`WHERE first_name LIKE '%a'`"
+  - "`ORDER BY first_name`"
+answer: 1
+hint: Think of a phone book sorted by surname, then first name.
+explanation: |
+  A composite B-tree index is sorted by its **leftmost** column first, so it helps queries that filter on `last_name`, or on `last_name` and `first_name`. Filtering only on `first_name` cannot use the sort order, like searching a phone book by first name.
+learn: /learn/databases
+author: shubhamvyas26

@@ -1,0 +1,16 @@
+id: index-selectivity
+category: databases
+difficulty: hard
+type: choice
+question: Why might the planner ignore an index on a `status` column where 95% of rows are `active`?
+options:
+  - The index is corrupt
+  - "Low selectivity: reading most of the table through the index is slower than a sequential scan"
+  - Indexes do not work on strings
+  - The planner never uses indexes
+answer: 1
+hint: Random reads versus one sequential pass.
+explanation: |
+  When a filter matches a large share of rows, an index lookup needs many **random** page reads, which costs more than one **sequential scan**. The planner uses table statistics to decide. A **partial index** on the rare values (`WHERE status <> 'active'`) is often the better choice.
+learn: /learn/databases
+author: shubhamvyas26

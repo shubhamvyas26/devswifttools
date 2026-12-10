@@ -1,0 +1,16 @@
+id: foreign-key
+category: databases
+difficulty: easy
+type: choice
+question: What does a foreign key constraint enforce?
+options:
+  - That a column is unique
+  - That a value matches an existing row in another table
+  - That a column is not empty
+  - That a table has an index
+answer: 1
+hint: Referential integrity.
+explanation: |
+  A **foreign key** ensures that, for example, every `orders.user_id` refers to a row that exists in `users`. The database rejects orphaned rows, and you can choose what happens when the parent row goes away: restrict, cascade or set NULL.
+learn: /learn/databases
+author: shubhamvyas26

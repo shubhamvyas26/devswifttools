@@ -1,0 +1,16 @@
+id: read-committed-nonrepeatable
+category: databases
+difficulty: medium
+type: choice
+question: Under READ COMMITTED, you read a row twice in one transaction and get different values. Why is that allowed?
+options:
+  - It is a bug
+  - Each statement sees data committed before it started, so another transaction's commit in between is visible (a non-repeatable read)
+  - The cache expired
+  - Indexes were rebuilt
+answer: 1
+hint: The snapshot is per statement.
+explanation: |
+  In **READ COMMITTED**, each statement takes a fresh snapshot, so a commit by another transaction between your two reads changes the result: a **non-repeatable read**. **REPEATABLE READ** uses one snapshot for the whole transaction and prevents it.
+learn: /learn/databases
+author: shubhamvyas26

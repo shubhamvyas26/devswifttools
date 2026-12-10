@@ -1,0 +1,16 @@
+id: sql-injection
+category: databases
+difficulty: easy
+type: choice
+question: What is the standard defence against SQL injection?
+options:
+  - Escaping quotes by hand
+  - Parameterized queries (placeholders), so user input is never parsed as SQL
+  - Using HTTPS
+  - Hiding the database port
+answer: 1
+hint: Keep code and data separate.
+explanation: |
+  With **parameterized queries** (`WHERE email = ?` plus a separate value), the database treats input strictly as data, so `' OR 1=1 --` is just a strange email. Building SQL by string concatenation is how injection happens; manual escaping is easy to get wrong.
+learn: /learn/databases
+author: shubhamvyas26

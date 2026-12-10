@@ -1,0 +1,16 @@
+id: partitioning-vs-sharding
+category: databases
+difficulty: medium
+type: choice
+question: What is the difference between table partitioning and sharding?
+options:
+  - They are the same
+  - Partitioning splits a table into parts within one database server; sharding spreads data across several servers
+  - Sharding is for indexes only
+  - Partitioning needs several servers
+answer: 1
+hint: One machine or many?
+explanation: |
+  **Partitioning** splits a big table (for example by month) inside **one** database, so queries and maintenance such as detaching old months touch less data. **Sharding** distributes data across **multiple** servers to scale beyond one machine, which brings cross-shard query and transaction challenges.
+learn: /learn/databases
+author: shubhamvyas26

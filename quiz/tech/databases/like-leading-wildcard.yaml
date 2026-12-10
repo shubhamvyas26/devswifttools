@@ -1,0 +1,19 @@
+id: like-leading-wildcard
+category: databases
+difficulty: medium
+type: bug
+question: There is an index on `email`, yet this query scans the whole table. Why?
+code: |
+  SELECT * FROM users WHERE email LIKE '%@example.com';
+lang: sql
+options:
+  - LIKE never uses indexes
+  - A leading `%` means the B-tree cannot be searched by prefix
+  - The index is on the wrong table
+  - "`SELECT *` disables indexes"
+answer: 1
+hint: B-trees are sorted from the first character.
+explanation: |
+  A B-tree index can find strings with a known **prefix** (`LIKE 'ada%'`), but a **leading wildcard** gives it no starting point, so it falls back to a scan. Options: store the domain in its own column, index `reverse(email)`, or use a trigram index (`pg_trgm`) in PostgreSQL.
+learn: /learn/databases
+author: shubhamvyas26

@@ -1,0 +1,21 @@
+id: order-by-limit-ties
+category: databases
+difficulty: hard
+type: bug
+question: Paging through results with this query sometimes shows the same row on two pages and skips another. Why?
+code: |
+  SELECT * FROM posts
+  ORDER BY created_at DESC
+  LIMIT 20 OFFSET 40;
+lang: sql
+options:
+  - OFFSET is not allowed with ORDER BY
+  - Rows with equal `created_at` have no defined order, so ties can come back in a different order on each query
+  - LIMIT must come before ORDER BY
+  - DESC is not supported
+answer: 1
+hint: What decides the order between two rows with the same timestamp?
+explanation: |
+  SQL only guarantees the order you ask for. Rows with the same `created_at` can come back in **any order**, and that order can change between queries, so pages overlap or skip rows. Add a unique tiebreaker: `ORDER BY created_at DESC, id DESC`, and prefer keyset pagination.
+learn: /learn/databases
+author: shubhamvyas26

@@ -1,0 +1,16 @@
+id: upsert
+category: databases
+difficulty: medium
+type: choice
+question: In PostgreSQL, how do you insert a row or update it if the key already exists, in one statement?
+options:
+  - "`INSERT OR UPDATE`"
+  - "`INSERT ... ON CONFLICT (key) DO UPDATE SET ...`"
+  - "`MERGE ONLY`"
+  - "`UPSERT INTO`"
+answer: 1
+hint: It names the conflict target.
+explanation: |
+  `INSERT ... ON CONFLICT (email) DO UPDATE SET name = EXCLUDED.name` is PostgreSQL's **upsert**, atomic and safe under concurrency; `EXCLUDED` refers to the row you tried to insert. MySQL uses `ON DUPLICATE KEY UPDATE`, and standard SQL has `MERGE`, which PostgreSQL also supports since version 15.
+learn: /learn/databases
+author: shubhamvyas26

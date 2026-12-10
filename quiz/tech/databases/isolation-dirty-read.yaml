@@ -1,0 +1,16 @@
+id: isolation-dirty-read
+category: databases
+difficulty: medium
+type: choice
+question: What is a dirty read?
+options:
+  - Reading from a slow disk
+  - Reading another transaction's changes before it commits
+  - Reading rows marked as removed
+  - Reading without an index
+answer: 1
+hint: Uncommitted data.
+explanation: |
+  A **dirty read** sees data written by a transaction that has **not committed** yet and might roll back. Only the `READ UNCOMMITTED` isolation level allows it; PostgreSQL never does. `READ COMMITTED`, the default in PostgreSQL, prevents it.
+learn: /learn/databases
+author: shubhamvyas26

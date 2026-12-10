@@ -1,0 +1,20 @@
+id: function-on-indexed-column
+category: databases
+difficulty: medium
+type: bug
+question: There is an index on `created_at`, but this query does a full scan. Why?
+code: |
+  SELECT * FROM orders
+  WHERE DATE(created_at) = '2026-12-10';
+lang: sql
+options:
+  - DATE() is not valid SQL
+  - Wrapping the column in a function means the plain index on it cannot be used
+  - Dates cannot be indexed
+  - It needs ORDER BY
+answer: 1
+hint: The index stores `created_at`, not `DATE(created_at)`.
+explanation: |
+  The index is sorted by raw `created_at` values, but the condition is on `DATE(created_at)`, so the database must compute it for every row. Rewrite it as a range, `created_at >= '2026-12-10' AND created_at < '2026-12-11'`, which is **sargable**, or create an expression index on `DATE(created_at)`.
+learn: /learn/databases
+author: shubhamvyas26

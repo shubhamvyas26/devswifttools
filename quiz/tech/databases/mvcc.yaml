@@ -1,0 +1,16 @@
+id: mvcc
+category: databases
+difficulty: hard
+type: choice
+question: How does MVCC let readers avoid blocking writers?
+options:
+  - It locks tables during reads
+  - It keeps multiple row versions, so each transaction reads a consistent snapshot while writers create new versions
+  - It queues all writes
+  - It disables indexes
+answer: 1
+hint: Old versions stay around for a while.
+explanation: |
+  With **multi-version concurrency control**, an update writes a new version instead of overwriting, and each transaction sees versions committed as of its snapshot. Readers never wait for writers or the reverse. Old versions must be cleaned up later, by **VACUUM** in PostgreSQL or the undo logs in InnoDB.
+learn: /learn/databases
+author: shubhamvyas26

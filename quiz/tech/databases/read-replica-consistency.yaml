@@ -1,0 +1,16 @@
+id: read-replica-consistency
+category: databases
+difficulty: hard
+type: choice
+question: An app writes to the primary and immediately reads from a replica for a "your order was placed" page. What is the safest pattern?
+options:
+  - Retry the read until it appears
+  - Route that read to the primary, or wait until the replica has replayed past the write's log position
+  - Disable replication
+  - Use a longer TTL
+answer: 1
+hint: Read-your-writes.
+explanation: |
+  Asynchronous replicas lag, so the replica may not have the order yet. For **read-your-writes**, read from the **primary** for that request or user session, or record the write's **LSN** and read from a replica only once it has replayed past it. Retrying blindly adds latency and can still fail.
+learn: /learn/databases
+author: shubhamvyas26

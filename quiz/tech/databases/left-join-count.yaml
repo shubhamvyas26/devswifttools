@@ -1,0 +1,21 @@
+id: left-join-count
+category: databases
+difficulty: medium
+type: output
+question: Users 1 and 2 exist; only user 1 has orders (two of them). How many rows does this return?
+code: |
+  SELECT u.id, o.id AS order_id
+  FROM users u
+  LEFT JOIN orders o ON o.user_id = u.id;
+lang: sql
+options:
+  - "1"
+  - "2"
+  - "3"
+  - "4"
+answer: 2
+hint: A LEFT JOIN keeps users with no orders.
+explanation: |
+  User 1 matches two orders, giving **2 rows**, and user 2 has no orders but a **LEFT JOIN** keeps it with `order_id` NULL: **3 rows** in total. An INNER JOIN would return 2.
+learn: /learn/databases
+author: shubhamvyas26

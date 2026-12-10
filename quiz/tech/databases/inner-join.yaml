@@ -1,0 +1,16 @@
+id: inner-join
+category: databases
+difficulty: easy
+type: choice
+question: What does an INNER JOIN return?
+options:
+  - All rows from both tables
+  - Only rows that have a match in both tables
+  - All rows from the left table
+  - Rows with no match
+answer: 1
+hint: The overlap.
+explanation: |
+  An **INNER JOIN** returns combinations of rows where the join condition matches in both tables; unmatched rows are dropped. A **LEFT JOIN** keeps every row of the left table, filling the right side with NULLs when there is no match.
+learn: /learn/databases
+author: shubhamvyas26

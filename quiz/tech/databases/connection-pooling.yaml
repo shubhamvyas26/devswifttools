@@ -1,0 +1,16 @@
+id: connection-pooling
+category: databases
+difficulty: medium
+type: choice
+question: Why do applications use a database connection pool?
+options:
+  - To encrypt queries
+  - Opening connections is expensive, and databases can only handle a limited number at once
+  - To cache results
+  - To shard data
+answer: 1
+hint: Each PostgreSQL connection is a process.
+explanation: |
+  Creating a connection costs a network handshake, authentication and, in PostgreSQL, a backend process. A **pool** keeps a small set of connections open and lends them out, cutting latency and capping the database's load. Serverless apps often add an external pooler like PgBouncer.
+learn: /learn/databases
+author: shubhamvyas26

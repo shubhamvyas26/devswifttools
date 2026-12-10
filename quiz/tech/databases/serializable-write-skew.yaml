@@ -1,0 +1,16 @@
+id: serializable-write-skew
+category: databases
+difficulty: hard
+type: choice
+question: Two doctors are on call. Each transaction checks "at least one other doctor is on call" and then takes itself off call. Both commit, leaving nobody on call. What anomaly is this, and which isolation level prevents it?
+options:
+  - Dirty read; READ COMMITTED
+  - Write skew; SERIALIZABLE
+  - Lost update; READ UNCOMMITTED
+  - Phantom read; READ COMMITTED
+answer: 1
+hint: Each transaction updates a different row.
+explanation: |
+  This is **write skew**: both read the same condition, then update **different rows**, so no row-level conflict is detected, and snapshot isolation (REPEATABLE READ in PostgreSQL) allows it. **SERIALIZABLE** (PostgreSQL's SSI) detects the dangerous dependency and aborts one transaction. `SELECT ... FOR UPDATE` on the checked rows also works.
+learn: /learn/databases
+author: shubhamvyas26

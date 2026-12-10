@@ -1,0 +1,16 @@
+id: replication-sync-vs-async
+category: databases
+difficulty: hard
+type: choice
+question: What is the trade-off of synchronous replication?
+options:
+  - It can lose committed data
+  - Commits wait for a replica to confirm, adding latency, and if the replica is down writes may stall
+  - Replicas cannot serve reads
+  - It needs no network
+answer: 1
+hint: Safety costs time.
+explanation: |
+  **Synchronous** replication only acknowledges a commit after a replica has it, so a primary failure loses no committed data, but every commit pays the round trip and depends on replica health. **Asynchronous** replication is faster but can lose the last transactions on failover.
+learn: /learn/databases
+author: shubhamvyas26

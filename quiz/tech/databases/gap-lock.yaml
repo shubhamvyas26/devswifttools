@@ -1,0 +1,16 @@
+id: gap-lock
+category: databases
+difficulty: hard
+type: choice
+question: In MySQL InnoDB at REPEATABLE READ, why can `SELECT ... WHERE id BETWEEN 10 AND 20 FOR UPDATE` block an insert of id 15 that did not exist?
+options:
+  - It is a bug
+  - InnoDB takes next-key (gap) locks on the range to prevent phantoms
+  - Inserts are always blocked
+  - ID 15 is reserved
+answer: 1
+hint: It locks gaps, not only rows.
+explanation: |
+  InnoDB's **next-key locks** lock index records **and the gaps between them**, so other transactions cannot insert into the locked range. That prevents **phantom** rows for locking reads at REPEATABLE READ, at the cost of more blocking and deadlocks than you might expect.
+learn: /learn/databases
+author: shubhamvyas26

@@ -1,0 +1,16 @@
+id: deadlock-detection
+category: databases
+difficulty: hard
+type: choice
+question: Transaction A locks row 1 then wants row 2; transaction B locks row 2 then wants row 1. What does the database do?
+options:
+  - Waits forever
+  - Detects the deadlock and aborts one transaction so the other can continue
+  - Merges both transactions
+  - Commits both
+answer: 1
+hint: Someone has to give way.
+explanation: |
+  This is a **deadlock**: each waits for the other. Databases detect the cycle in the wait-for graph and **abort one** transaction with a deadlock error, which the app should retry. Prevent most deadlocks by always locking rows in a consistent order, such as by ascending ID.
+learn: /learn/databases
+author: shubhamvyas26

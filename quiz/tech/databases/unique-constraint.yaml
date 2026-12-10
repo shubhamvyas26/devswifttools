@@ -1,0 +1,16 @@
+id: unique-constraint
+category: databases
+difficulty: easy
+type: choice
+question: How do you stop two users registering with the same email at the database level?
+options:
+  - Check in the app before inserting
+  - Add a UNIQUE constraint (or unique index) on `email`
+  - Use a trigger that sleeps
+  - Sort the table
+answer: 1
+hint: Application checks can race.
+explanation: |
+  A **UNIQUE constraint** makes the database reject a duplicate, even when two requests arrive at the same moment. An application-only check ("SELECT, then INSERT") has a **race condition**: both requests can see no row and both insert.
+learn: /learn/databases
+author: shubhamvyas26

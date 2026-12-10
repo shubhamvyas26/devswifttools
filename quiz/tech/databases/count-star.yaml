@@ -1,0 +1,16 @@
+id: count-star
+category: databases
+difficulty: easy
+type: choice
+question: What does `SELECT COUNT(*) FROM users` return?
+options:
+  - The number of columns
+  - The number of rows in the table
+  - The number of non-NULL emails
+  - The table size in bytes
+answer: 1
+hint: "`*` counts rows."
+explanation: |
+  `COUNT(*)` counts **rows**, including rows with NULLs. `COUNT(column)` counts only rows where that column is **not NULL**, and `COUNT(DISTINCT column)` counts unique non-NULL values.
+learn: /learn/databases
+author: shubhamvyas26

@@ -1,0 +1,16 @@
+id: optimistic-locking
+category: databases
+difficulty: medium
+type: choice
+question: How does optimistic locking detect a conflicting update?
+options:
+  - It locks the row on read
+  - A version column is checked in the UPDATE's WHERE clause; if no row is updated, someone else changed it first
+  - It uses table locks
+  - It retries forever
+answer: 1
+hint: "`UPDATE ... WHERE id = ? AND version = ?`."
+explanation: |
+  **Optimistic locking** reads a `version` and then updates with `WHERE id = ? AND version = ?`, incrementing the version. If another transaction updated first, zero rows match, and the app retries or reports a conflict. It avoids holding locks while a user thinks, which suits low-contention edits.
+learn: /learn/databases
+author: shubhamvyas26

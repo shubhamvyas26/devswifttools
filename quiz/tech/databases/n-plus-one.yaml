@@ -1,0 +1,16 @@
+id: n-plus-one
+category: databases
+difficulty: medium
+type: choice
+question: A page lists 100 posts and runs one more query per post to load its author. What is this problem called?
+options:
+  - Deadlock
+  - The N+1 query problem
+  - Phantom read
+  - Write skew
+answer: 1
+hint: One query, then N more.
+explanation: |
+  The **N+1 problem** runs 1 query for the list plus N queries for related rows, so 101 round trips here. Fix it by loading related rows in one query (a JOIN, or `WHERE author_id IN (...)`), which most ORMs offer as **eager loading**.
+learn: /learn/databases
+author: shubhamvyas26

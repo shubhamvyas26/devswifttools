@@ -1,0 +1,16 @@
+id: null-comparison
+category: databases
+difficulty: easy
+type: choice
+question: Which condition finds rows where `email` has no value?
+options:
+  - "`email = NULL`"
+  - "`email IS NULL`"
+  - "`email == NULL`"
+  - "`email = ''`"
+answer: 1
+hint: NULL is not equal to anything, not even NULL.
+explanation: |
+  In SQL, `NULL` means "unknown", and any comparison with `=` returns unknown, so `email = NULL` matches nothing. Use **`IS NULL`** and `IS NOT NULL`. An empty string `''` is a value, different from NULL (except in Oracle).
+learn: /learn/databases
+author: shubhamvyas26

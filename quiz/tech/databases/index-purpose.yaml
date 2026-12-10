@@ -1,0 +1,16 @@
+id: index-purpose
+category: databases
+difficulty: easy
+type: choice
+question: Why add an index to a column?
+options:
+  - To save disk space
+  - To find rows by that column quickly without scanning the whole table
+  - To make the column unique
+  - To encrypt it
+answer: 1
+hint: Like the index at the back of a book.
+explanation: |
+  An **index** (usually a B-tree) lets the database jump to matching rows instead of doing a **full table scan**. It speeds up lookups, joins and sorting on that column, at the cost of extra storage and slower writes.
+learn: /learn/databases
+author: shubhamvyas26

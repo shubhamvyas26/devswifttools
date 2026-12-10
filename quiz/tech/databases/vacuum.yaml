@@ -1,0 +1,16 @@
+id: vacuum
+category: databases
+difficulty: hard
+type: choice
+question: In PostgreSQL, what happens if VACUUM never runs on a busy table?
+options:
+  - Nothing
+  - Dead row versions pile up (bloat), queries slow down, and eventually transaction ID wraparound forces the database to stop accepting writes
+  - Indexes vanish
+  - Data is encrypted
+answer: 1
+hint: MVCC leaves old versions behind.
+explanation: |
+  Updates leave **dead tuples** behind that only **VACUUM** reclaims; without it, tables and indexes **bloat**. VACUUM also **freezes** old transaction IDs; if that falls too far behind, PostgreSQL stops accepting writes to avoid **transaction ID wraparound**. Autovacuum normally handles this; tune it for hot tables.
+learn: /learn/databases
+author: shubhamvyas26

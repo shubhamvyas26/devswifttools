@@ -1,0 +1,16 @@
+id: transaction-commands
+category: databases
+difficulty: easy
+type: choice
+question: Which command makes a transaction's changes permanent?
+options:
+  - SAVE
+  - COMMIT
+  - END
+  - PUSH
+answer: 1
+hint: The opposite of ROLLBACK.
+explanation: |
+  `BEGIN` starts a transaction, `COMMIT` makes its changes durable and visible to others, and `ROLLBACK` discards them. Many clients run in **autocommit** mode, where each statement is its own transaction unless you start one explicitly.
+learn: /learn/databases
+author: shubhamvyas26

@@ -1,0 +1,16 @@
+id: btree-vs-hash-index
+category: databases
+difficulty: hard
+type: choice
+question: Why are B-tree indexes the default rather than hash indexes?
+options:
+  - Hash indexes are always slower
+  - B-trees support range queries and ordering as well as equality lookups
+  - Hash indexes cannot store strings
+  - B-trees use less space
+answer: 1
+hint: Think about `BETWEEN` and `ORDER BY`.
+explanation: |
+  A **B-tree** keeps keys **sorted**, so it serves equality, ranges (`>`, `BETWEEN`), prefix `LIKE` and `ORDER BY`. A **hash index** only does exact equality. B-trees also stay balanced, giving O(log n) lookups, and for typical keys a few levels cover millions of rows.
+learn: /learn/databases
+author: shubhamvyas26

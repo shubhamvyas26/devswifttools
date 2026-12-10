@@ -1,0 +1,16 @@
+id: two-phase-locking
+category: databases
+difficulty: hard
+type: choice
+question: Under strict two-phase locking, when are a transaction's write locks released?
+options:
+  - After each statement
+  - Only when the transaction commits or aborts
+  - Every second
+  - Before it acquires new locks
+answer: 1
+hint: Growing phase, then release everything at the end.
+explanation: |
+  In **two-phase locking**, a transaction acquires locks as it goes (the growing phase) and only releases them afterwards; **strict 2PL** holds write locks until commit or abort. That guarantees serializable schedules and stops others reading uncommitted data, at the cost of blocking and possible deadlocks.
+learn: /learn/databases
+author: shubhamvyas26
