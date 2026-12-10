@@ -1,0 +1,16 @@
+id: singleton
+category: lld
+difficulty: easy
+type: choice
+question: What does the Singleton pattern guarantee?
+options:
+  - A class has only one method
+  - A class has exactly one instance with a global access point
+  - Objects are immutable
+  - Objects are created lazily
+answer: 1
+hint: One and only one.
+explanation: |
+  A **Singleton** ensures one instance exists and provides global access to it. It is easy to overuse: it is effectively a global variable, hides dependencies and makes testing harder. Often it is better to create one instance at startup and **pass it in**.
+learn: /learn/lld
+author: shubhamvyas26

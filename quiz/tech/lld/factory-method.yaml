@@ -1,0 +1,16 @@
+id: factory-method
+category: lld
+difficulty: easy
+type: choice
+question: What problem does the Factory pattern solve?
+options:
+  - Making objects faster
+  - Hiding which concrete class gets created behind a creation method
+  - Deleting objects
+  - Sorting objects
+answer: 1
+hint: Callers ask for "a notifier", not "an SmsNotifier".
+explanation: |
+  A **factory** centralises object creation: callers ask for an object by intent or type (`newNotifier("sms")`) and get an interface back, without knowing the concrete class. Adding a new type changes the factory only, not every caller.
+learn: /learn/lld
+author: shubhamvyas26

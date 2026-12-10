@@ -1,0 +1,16 @@
+id: decorator
+category: lld
+difficulty: medium
+type: choice
+question: You want to add logging and retries around an HTTP client without changing its class. Which pattern fits?
+options:
+  - Decorator
+  - Singleton
+  - Factory
+  - Visitor
+answer: 0
+hint: Wrap it in something with the same interface.
+explanation: |
+  A **Decorator** implements the same interface as the object it wraps and adds behaviour before or after delegating. You can stack them: `Retry(Logging(httpClient))`. HTTP middleware is the same idea, and each decorator stays small and testable.
+learn: /learn/lld
+author: shubhamvyas26

@@ -1,0 +1,16 @@
+id: tell-dont-ask
+category: lld
+difficulty: medium
+type: choice
+question: What does "Tell, Don't Ask" mean?
+options:
+  - Never use getters
+  - Tell objects to do work rather than asking for their data and deciding for them
+  - Use only static methods
+  - Avoid exceptions
+answer: 1
+hint: Keep the logic with the data.
+explanation: |
+  Instead of `if (account.getBalance() >= x) account.setBalance(account.getBalance() - x)`, **tell** the object: `account.withdraw(x)`. The rule (and the invariant) lives inside the object, so it cannot be bypassed and is not duplicated across callers.
+learn: /learn/lld
+author: shubhamvyas26

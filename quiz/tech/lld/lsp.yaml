@@ -1,0 +1,16 @@
+id: lsp
+category: lld
+difficulty: easy
+type: choice
+question: The Liskov Substitution Principle says that...
+options:
+  - Subclasses should have fewer methods
+  - Objects of a subtype must be usable wherever the base type is expected without breaking correctness
+  - Every class must be abstract
+  - Inheritance should be avoided
+answer: 1
+hint: Think of the square and rectangle problem.
+explanation: |
+  **Liskov Substitution** means code written against a base type must keep working with any subtype. A `Square` that changes both sides when you set the width breaks code that expects a `Rectangle`'s width and height to be independent, so it violates LSP.
+learn: /learn/lld
+author: shubhamvyas26

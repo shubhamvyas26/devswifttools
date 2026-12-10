@@ -1,0 +1,25 @@
+id: ocp-violation-switch
+category: lld
+difficulty: medium
+type: bug
+question: Adding a new shape means editing this function every time. Which principle does it break, and what is the usual fix?
+code: |
+  function area(shape) {
+    switch (shape.type) {
+      case "circle": return Math.PI * shape.r ** 2;
+      case "square": return shape.side ** 2;
+      // add new shapes here...
+    }
+  }
+lang: javascript
+options:
+  - DRY; extract a helper
+  - Open/Closed; give each shape its own `area()` method behind a common interface
+  - Liskov; use inheritance
+  - Single Responsibility; split the file
+answer: 1
+hint: New shapes should be additions, not edits.
+explanation: |
+  Every new shape forces a change to this function, so it is not **closed for modification**. Give each shape its own `area()` method (polymorphism), or keep a map from type to area function; new shapes then add code without touching existing code.
+learn: /learn/lld
+author: shubhamvyas26

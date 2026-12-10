@@ -1,0 +1,16 @@
+id: visitor-pattern
+category: lld
+difficulty: hard
+type: choice
+question: When is the Visitor pattern a good fit?
+options:
+  - When you often add new element types
+  - When the set of element types is stable but you often add new operations over them, like on an AST
+  - When you need one instance
+  - When you need undo
+answer: 1
+hint: Think of a compiler running many passes over the same tree.
+explanation: |
+  The **Visitor** pattern moves operations out of the element classes into visitor objects using double dispatch. Adding a new operation (type checking, pretty printing) means a new visitor, without touching the elements. Adding a new element type, however, forces a change to every visitor.
+learn: /learn/lld
+author: shubhamvyas26

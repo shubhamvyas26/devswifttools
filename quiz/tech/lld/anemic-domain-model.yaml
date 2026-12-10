@@ -1,0 +1,16 @@
+id: anemic-domain-model
+category: lld
+difficulty: hard
+type: choice
+question: What is an "anemic domain model"?
+options:
+  - A model with too many methods
+  - Domain objects that only hold data with getters and setters, while all business rules live in service classes
+  - A database with no indexes
+  - A model with no fields
+answer: 1
+hint: Data without behaviour.
+explanation: |
+  In an **anemic domain model**, entities are plain data bags and the logic sits in services, so invariants can be bypassed by anyone with a setter and rules get duplicated. A rich model puts behaviour such as `order.cancel()` on the entity, which enforces its own rules.
+learn: /learn/lld
+author: shubhamvyas26

@@ -1,0 +1,16 @@
+id: encapsulation
+category: lld
+difficulty: easy
+type: choice
+question: What is encapsulation?
+options:
+  - Putting all code in one file
+  - Hiding internal state behind methods so it can only change in controlled ways
+  - Compressing objects
+  - Copying objects
+answer: 1
+hint: Protect the invariants.
+explanation: |
+  **Encapsulation** keeps an object's data private and exposes behaviour through methods, so the object can enforce its **invariants** (e.g. a balance never goes below zero). Callers depend on the interface, so internals can change freely.
+learn: /learn/lld
+author: shubhamvyas26

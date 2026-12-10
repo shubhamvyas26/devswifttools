@@ -1,0 +1,16 @@
+id: aggregate-root
+category: lld
+difficulty: hard
+type: choice
+question: In domain-driven design, why must outside code modify an order line only through the `Order` aggregate root?
+options:
+  - For performance
+  - So the root can enforce invariants across the whole aggregate, such as the order total or item limits
+  - Because lines have no IDs
+  - Because ORMs require it
+answer: 1
+hint: The root guards the consistency boundary.
+explanation: |
+  An **aggregate** is a cluster of objects treated as one unit for changes. Going through the **root** (`order.addLine(...)`) lets it enforce rules that span the cluster, like a maximum number of items or a recalculated total, within one transaction.
+learn: /learn/lld
+author: shubhamvyas26

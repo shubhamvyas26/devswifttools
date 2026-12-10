@@ -1,0 +1,16 @@
+id: isp
+category: lld
+difficulty: easy
+type: choice
+question: What does the Interface Segregation Principle recommend?
+options:
+  - One large interface for everything
+  - Small, focused interfaces so clients do not depend on methods they do not use
+  - No interfaces at all
+  - Interfaces with only static methods
+answer: 1
+hint: Many small beats one big.
+explanation: |
+  The **Interface Segregation Principle** says clients should not be forced to depend on methods they do not use. Prefer small interfaces like Go's `io.Reader` and `io.Writer` over one large `File` interface; types implement only what they support.
+learn: /learn/lld
+author: shubhamvyas26

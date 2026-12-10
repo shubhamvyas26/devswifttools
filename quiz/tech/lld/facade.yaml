@@ -1,0 +1,16 @@
+id: facade
+category: lld
+difficulty: medium
+type: choice
+question: What does the Facade pattern provide?
+options:
+  - A copy of an object
+  - A simple interface over a complex subsystem
+  - A way to undo actions
+  - A global instance
+answer: 1
+hint: One simple front door.
+explanation: |
+  A **Facade** offers one simple API, such as `checkout(cart)`, that coordinates several complex parts (inventory, payment, shipping). Callers get an easy entry point, and the subsystems stay decoupled from them. It differs from an adapter, which translates one interface into another.
+learn: /learn/lld
+author: shubhamvyas26

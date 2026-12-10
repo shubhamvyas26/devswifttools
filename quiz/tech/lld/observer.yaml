@@ -1,0 +1,16 @@
+id: observer
+category: lld
+difficulty: easy
+type: choice
+question: Which pattern lets many objects be notified when one object changes?
+options:
+  - Observer
+  - Builder
+  - Proxy
+  - Prototype
+answer: 0
+hint: Subscribers and a publisher.
+explanation: |
+  In the **Observer** pattern a subject keeps a list of observers and notifies each of them when its state changes. Event listeners, `EventEmitter` in Node.js and UI data binding are all forms of it. Remember to unsubscribe to avoid leaks.
+learn: /learn/lld
+author: shubhamvyas26

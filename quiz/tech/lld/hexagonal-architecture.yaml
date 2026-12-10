@@ -1,0 +1,16 @@
+id: hexagonal-architecture
+category: lld
+difficulty: hard
+type: choice
+question: In hexagonal (ports and adapters) architecture, which way do dependencies point?
+options:
+  - From the domain to the database
+  - From adapters (web, database) inward to the domain, which defines ports as interfaces
+  - From the UI to the database
+  - There are no dependencies
+answer: 1
+hint: The core should not know about frameworks.
+explanation: |
+  The domain core defines **ports** (interfaces such as `OrderRepository`), and **adapters** for HTTP, databases and queues implement or call them. Dependencies point **inward**, so the core can be tested without infrastructure and adapters can be replaced freely.
+learn: /learn/lld
+author: shubhamvyas26

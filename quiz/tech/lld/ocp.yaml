@@ -1,0 +1,16 @@
+id: ocp
+category: lld
+difficulty: easy
+type: choice
+question: What does the Open/Closed Principle say?
+options:
+  - Classes should be public
+  - Code should be open for extension but closed for modification
+  - Files should be closed after use
+  - Every class needs an interface
+answer: 1
+hint: Add behaviour without editing what works.
+explanation: |
+  The **Open/Closed Principle** says you should be able to add new behaviour (a new payment method, a new shape) by adding code, such as a new class implementing an interface, rather than editing existing, tested code like a long `switch`.
+learn: /learn/lld
+author: shubhamvyas26

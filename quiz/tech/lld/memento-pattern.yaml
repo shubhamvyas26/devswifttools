@@ -1,0 +1,16 @@
+id: memento-pattern
+category: lld
+difficulty: hard
+type: choice
+question: Which pattern captures an object's internal state so it can be restored later without exposing its internals?
+options:
+  - Memento
+  - Mediator
+  - Composite
+  - Bridge
+answer: 0
+hint: A snapshot only the originator can read.
+explanation: |
+  In the **Memento** pattern the originator creates a snapshot of its own state, a memento, that a caretaker stores without inspecting. Restoring hands it back to the originator. Command handles undo by reversing actions; Memento handles it by restoring snapshots.
+learn: /learn/lld
+author: shubhamvyas26

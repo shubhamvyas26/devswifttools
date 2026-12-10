@@ -1,0 +1,16 @@
+id: elevator-strategy
+category: lld
+difficulty: hard
+type: choice
+question: In an elevator system design, which pattern best lets you swap the scheduling algorithm (nearest car, zoning, energy saving)?
+options:
+  - Strategy
+  - Singleton
+  - Prototype
+  - Memento
+answer: 0
+hint: The algorithm changes, the rest does not.
+explanation: |
+  Scheduling is a family of interchangeable algorithms, so a **Strategy** interface such as `Scheduler.assign(request, elevators)` fits. The controller stays the same while you test or switch algorithms, for example by time of day. Each elevator's own movement fits the **State** pattern (idle, moving up, moving down, doors open).
+learn: /learn/lld
+author: shubhamvyas26

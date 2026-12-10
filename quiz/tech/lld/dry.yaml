@@ -1,0 +1,16 @@
+id: dry
+category: lld
+difficulty: easy
+type: choice
+question: What does DRY stand for?
+options:
+  - Do Repeat Yourself
+  - Don't Repeat Yourself
+  - Data Ready Yet
+  - Define, Run, Yield
+answer: 1
+hint: Every piece of knowledge in one place.
+explanation: |
+  **Don't Repeat Yourself** says each piece of knowledge should have one authoritative place in the system. It is about duplicated **knowledge**, not similar-looking code: two pieces of code that look alike but change for different reasons are better kept separate.
+learn: /learn/lld
+author: shubhamvyas26

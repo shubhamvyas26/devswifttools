@@ -1,0 +1,16 @@
+id: state-pattern
+category: lld
+difficulty: medium
+type: choice
+question: An order object has big `switch (status)` blocks in every method. Which pattern removes them?
+options:
+  - State
+  - Singleton
+  - Adapter
+  - Builder
+answer: 0
+hint: Each status becomes an object.
+explanation: |
+  With the **State** pattern each state (`Pending`, `Paid`, `Shipped`) is a class with its own behaviour for each action, and the order delegates to its current state object. Transitions are explicit, and adding a state does not mean editing every `switch`.
+learn: /learn/lld
+author: shubhamvyas26

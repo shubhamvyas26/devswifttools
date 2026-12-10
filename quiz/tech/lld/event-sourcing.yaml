@@ -1,0 +1,16 @@
+id: event-sourcing
+category: lld
+difficulty: hard
+type: choice
+question: In event sourcing, what is stored as the source of truth?
+options:
+  - Only the current state of each entity
+  - An append-only log of events, from which current state is rebuilt
+  - Daily snapshots
+  - HTTP request logs
+answer: 1
+hint: State is a fold over history.
+explanation: |
+  **Event sourcing** stores every change as an immutable event (`ItemAdded`, `OrderPaid`), and current state is derived by replaying them, often with snapshots for speed. You get a full audit trail and can build new read models later, at the cost of more complexity and schema evolution of events.
+learn: /learn/lld
+author: shubhamvyas26

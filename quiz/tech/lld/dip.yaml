@@ -1,0 +1,16 @@
+id: dip
+category: lld
+difficulty: easy
+type: choice
+question: What does the Dependency Inversion Principle say?
+options:
+  - Low-level modules should call high-level modules
+  - High-level code should depend on abstractions, not on concrete low-level details
+  - Dependencies should be installed globally
+  - Never use dependencies
+answer: 1
+hint: Depend on interfaces.
+explanation: |
+  With **Dependency Inversion**, business logic depends on an abstraction (a `PaymentGateway` interface), and concrete details (a Stripe client) implement it. You can then swap or fake the detail in tests without touching the business logic.
+learn: /learn/lld
+author: shubhamvyas26

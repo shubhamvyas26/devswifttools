@@ -1,0 +1,16 @@
+id: strategy
+category: lld
+difficulty: easy
+type: choice
+question: Which pattern lets you swap an algorithm (for example, a pricing rule) at run time?
+options:
+  - Singleton
+  - Strategy
+  - Adapter
+  - Facade
+answer: 1
+hint: The algorithm is an object you pass in.
+explanation: |
+  The **Strategy** pattern puts each algorithm behind a common interface (`PricingStrategy.price(order)`) and gives the context object one to use. You change behaviour by passing a different strategy, which replaces long `if/else` chains and follows the Open/Closed Principle.
+learn: /learn/lld
+author: shubhamvyas26

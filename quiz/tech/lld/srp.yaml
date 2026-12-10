@@ -1,0 +1,16 @@
+id: srp
+category: lld
+difficulty: easy
+type: choice
+question: What does the Single Responsibility Principle say?
+options:
+  - A class should have only one method
+  - A class should have one reason to change
+  - A program should have one class
+  - Each function should be called once
+answer: 1
+hint: Think about who asks for changes.
+explanation: |
+  The **Single Responsibility Principle** (the S in SOLID) says a module should have **one reason to change**, meaning it serves one actor or concern. A class that formats invoices *and* emails them changes for two different reasons, so split it.
+learn: /learn/lld
+author: shubhamvyas26

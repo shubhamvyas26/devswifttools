@@ -1,0 +1,25 @@
+id: liskov-violation
+category: lld
+difficulty: hard
+type: bug
+question: Code that works with `Bird` breaks when given a `Penguin`. Which principle is broken?
+code: |
+  class Bird {
+    fly() { return "flying"; }
+  }
+
+  class Penguin extends Bird {
+    fly() { throw new Error("penguins cannot fly"); }
+  }
+lang: javascript
+options:
+  - Open/Closed
+  - Liskov Substitution
+  - Dependency Inversion
+  - Interface Segregation only
+answer: 1
+hint: Can a Penguin stand in for any Bird?
+explanation: |
+  `Penguin` cannot honour the promise `Bird.fly()` makes, so code written for `Bird` fails at run time: a **Liskov Substitution** violation. Model capabilities separately, for example a `FlyingBird` type or a `Flyer` interface, so only types that can fly claim to.
+learn: /learn/lld
+author: shubhamvyas26

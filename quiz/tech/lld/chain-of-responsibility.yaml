@@ -1,0 +1,16 @@
+id: chain-of-responsibility
+category: lld
+difficulty: medium
+type: choice
+question: HTTP middleware that either handles a request or passes it to the next handler is an example of which pattern?
+options:
+  - Chain of Responsibility
+  - Singleton
+  - Prototype
+  - Flyweight
+answer: 0
+hint: A request travels along a chain.
+explanation: |
+  In **Chain of Responsibility**, handlers are linked; each one either handles the request or passes it on. Middleware stacks (authentication, then rate limiting, then routing) and event bubbling in the DOM work this way. Handlers can be added or reordered without changing the others.
+learn: /learn/lld
+author: shubhamvyas26

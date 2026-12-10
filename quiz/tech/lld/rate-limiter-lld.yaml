@@ -1,0 +1,16 @@
+id: rate-limiter-lld
+category: lld
+difficulty: hard
+type: choice
+question: You design a rate limiter class. Which algorithm allows short bursts while enforcing an average rate?
+options:
+  - Fixed window counter
+  - Token bucket
+  - A single global lock
+  - Round robin
+answer: 1
+hint: Tokens accumulate up to a capacity.
+explanation: |
+  A **token bucket** adds tokens at a fixed rate up to a capacity; each request takes one. A full bucket allows a **burst** up to its capacity, while the refill rate enforces the long-term average. A fixed window counter can let through twice the limit around a window boundary.
+learn: /learn/lld
+author: shubhamvyas26

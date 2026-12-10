@@ -1,0 +1,16 @@
+id: coupling-cohesion
+category: lld
+difficulty: easy
+type: choice
+question: Good modular design aims for...
+options:
+  - High coupling and low cohesion
+  - Low coupling and high cohesion
+  - High coupling and high cohesion
+  - No modules at all
+answer: 1
+hint: Modules should be focused and independent.
+explanation: |
+  **Cohesion** is how closely related the things inside a module are; **coupling** is how much modules depend on each other. Aim for **high cohesion** (each module does one thing well) and **low coupling** (changes in one rarely force changes in another).
+learn: /learn/lld
+author: shubhamvyas26

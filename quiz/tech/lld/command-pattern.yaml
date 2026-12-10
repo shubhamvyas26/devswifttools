@@ -1,0 +1,16 @@
+id: command-pattern
+category: lld
+difficulty: medium
+type: choice
+question: Which pattern makes it easy to support undo and redo in an editor?
+options:
+  - Command
+  - Observer
+  - Facade
+  - Proxy
+answer: 0
+hint: Turn each action into an object.
+explanation: |
+  The **Command** pattern turns each action into an object with `execute()` and `undo()`. Keeping executed commands on a stack makes undo (pop and `undo()`) and redo straightforward. The same objects can be queued, logged or retried.
+learn: /learn/lld
+author: shubhamvyas26

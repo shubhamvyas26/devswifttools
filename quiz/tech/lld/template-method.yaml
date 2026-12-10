@@ -1,0 +1,16 @@
+id: template-method
+category: lld
+difficulty: medium
+type: choice
+question: In the Template Method pattern, what do subclasses override?
+options:
+  - The whole algorithm
+  - Specific steps of an algorithm whose overall structure the base class fixes
+  - The constructor only
+  - Nothing
+answer: 1
+hint: The skeleton stays in the parent.
+explanation: |
+  The **Template Method** defines an algorithm's skeleton in a base class, such as `export()` calling `header()`, `rows()` and `footer()`, and lets subclasses override individual steps. The order stays fixed. In languages without inheritance, passing functions or a strategy does the same job.
+learn: /learn/lld
+author: shubhamvyas26

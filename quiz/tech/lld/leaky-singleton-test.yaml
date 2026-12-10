@@ -1,0 +1,27 @@
+id: leaky-singleton-test
+category: lld
+difficulty: hard
+type: bug
+question: Tests pass alone but fail when run together. What is the design flaw?
+code: |
+  class Config {
+    static instance = new Config();
+    values = {};
+    set(k, v) { this.values[k] = v; }
+    get(k) { return this.values[k]; }
+  }
+
+  // used deep inside business code:
+  if (Config.instance.get("featureX")) { /* ... */ }
+lang: javascript
+options:
+  - Static fields are not allowed
+  - A mutable global singleton leaks state between tests and hides the dependency
+  - "`values` must be a Map"
+  - "`get` needs a default"
+answer: 1
+hint: What survives from one test to the next?
+explanation: |
+  A **mutable singleton** is global state: one test sets `featureX` and the next test sees it, so results depend on order. It also hides the dependency inside business code. Pass the config in (dependency injection) so each test builds its own.
+learn: /learn/lld
+author: shubhamvyas26

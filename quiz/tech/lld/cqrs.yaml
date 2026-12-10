@@ -1,0 +1,16 @@
+id: cqrs
+category: lld
+difficulty: hard
+type: choice
+question: What does CQRS separate?
+options:
+  - Code and tests
+  - The model used for writes (commands) from the model used for reads (queries)
+  - Frontend and backend
+  - SQL and NoSQL
+answer: 1
+hint: Command Query Responsibility Segregation.
+explanation: |
+  **CQRS** uses one model to validate and apply changes and separate, often denormalised, models optimised for queries. It suits domains where reads and writes differ a lot, but adds complexity and usually **eventual consistency** between the two sides.
+learn: /learn/lld
+author: shubhamvyas26

@@ -1,0 +1,16 @@
+id: adapter
+category: lld
+difficulty: easy
+type: choice
+question: You must use a third-party logger whose interface does not match yours. Which pattern fits?
+options:
+  - Adapter
+  - Singleton
+  - Observer
+  - State
+answer: 0
+hint: Like a travel plug adapter.
+explanation: |
+  An **Adapter** wraps an object and translates its interface into the one your code expects. Your code keeps calling `logger.info(msg)`; the adapter calls the third-party library's own method. Replacing the library later means writing a new adapter only.
+learn: /learn/lld
+author: shubhamvyas26

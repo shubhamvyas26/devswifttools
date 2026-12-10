@@ -1,0 +1,16 @@
+id: composition-over-inheritance
+category: lld
+difficulty: easy
+type: choice
+question: Why is "composition over inheritance" common advice?
+options:
+  - Inheritance is slower
+  - Composing small objects is more flexible and avoids fragile, deep class hierarchies
+  - Composition uses less memory
+  - Languages are removing inheritance
+answer: 1
+hint: '"Has a" versus "is a".'
+explanation: |
+  Inheritance couples a subclass tightly to its parent's internals, and deep hierarchies become fragile. **Composition** builds behaviour by holding other objects ("has a"), which can be swapped at run time and combined freely. Go has no inheritance at all, only embedding and interfaces.
+learn: /learn/lld
+author: shubhamvyas26

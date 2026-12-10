@@ -1,0 +1,16 @@
+id: law-of-demeter
+category: lld
+difficulty: medium
+type: choice
+question: Which line breaks the Law of Demeter?
+options:
+  - "`order.total()`"
+  - "`order.getCustomer().getAddress().getCity()`"
+  - "`cart.add(item)`"
+  - '`user.rename("Ada")`'
+answer: 1
+hint: Only talk to your immediate friends.
+explanation: |
+  The **Law of Demeter** says a method should only call methods on itself, its fields, its parameters and objects it creates, not reach through chains of other objects. A long chain couples the caller to the whole object graph; asking `order.shippingCity()` hides it.
+learn: /learn/lld
+author: shubhamvyas26

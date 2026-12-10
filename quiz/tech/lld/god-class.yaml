@@ -1,0 +1,26 @@
+id: god-class
+category: lld
+difficulty: medium
+type: bug
+question: What is the main design problem with this class?
+code: |
+  class OrderService {
+    validate(order) {}
+    calculateTax(order) {}
+    chargeCard(order) {}
+    sendEmail(order) {}
+    generatePdfInvoice(order) {}
+    syncToWarehouse(order) {}
+  }
+lang: javascript
+options:
+  - It has too few methods
+  - It has many unrelated responsibilities, so it changes for many different reasons
+  - Methods should be static
+  - It should extend `Order`
+answer: 1
+hint: Count the reasons this class might change.
+explanation: |
+  Tax rules, payment providers, email templates, PDF layouts and warehouse APIs all change for different reasons, but they all live here, a **god class** breaking the Single Responsibility Principle. Split it into focused collaborators, such as `TaxCalculator`, `PaymentService` and `InvoiceRenderer`, that an orchestrator calls.
+learn: /learn/lld
+author: shubhamvyas26

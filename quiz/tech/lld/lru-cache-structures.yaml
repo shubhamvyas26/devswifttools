@@ -1,0 +1,16 @@
+id: lru-cache-structures
+category: lld
+difficulty: hard
+type: choice
+question: Which data structures give an LRU cache O(1) `get` and `put`?
+options:
+  - A sorted array
+  - A hash map plus a doubly linked list
+  - A binary heap
+  - Two stacks
+answer: 1
+hint: One for lookup, one for recency order.
+explanation: |
+  The **hash map** finds the node for a key in O(1), and the **doubly linked list** keeps recency order: move a node to the front on access and evict from the tail when full, both O(1) because you hold the node. A heap would make updates O(log n).
+learn: /learn/lld
+author: shubhamvyas26

@@ -1,0 +1,16 @@
+id: repository-pattern
+category: lld
+difficulty: medium
+type: choice
+question: What does the Repository pattern do?
+options:
+  - Stores code in git
+  - Gives domain code a collection-like interface for loading and saving objects, hiding the database details
+  - Caches HTTP responses
+  - Generates SQL migrations
+answer: 1
+hint: The domain should not know about SQL.
+explanation: |
+  A **repository** (`UserRepository.findByEmail`, `save`) presents persistence as an in-memory collection. Business logic depends on that interface, while the implementation handles SQL or an ORM. Tests can use an in-memory fake repository.
+learn: /learn/lld
+author: shubhamvyas26

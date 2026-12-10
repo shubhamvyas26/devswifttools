@@ -1,0 +1,16 @@
+id: immutability-benefit
+category: lld
+difficulty: medium
+type: choice
+question: Why do value objects such as `Money` or `DateRange` are often made immutable?
+options:
+  - To save memory
+  - They can be shared safely, used as map keys, and never end up in an invalid state
+  - Immutable objects are faster to create
+  - Languages require it
+answer: 1
+hint: If it cannot change, nobody can break it.
+explanation: |
+  An **immutable** value object is validated once in its constructor and never changes, so it can be shared between threads and callers without defensive copies and is safe as a map key. Operations return new objects: `price.add(tax)` returns a new `Money`.
+learn: /learn/lld
+author: shubhamvyas26

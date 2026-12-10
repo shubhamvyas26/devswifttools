@@ -1,0 +1,23 @@
+id: isp-violation
+category: lld
+difficulty: medium
+type: bug
+question: Which design principle does this break?
+code: |
+  class Printer {
+    print(doc) { /* ... */ }
+    scan(doc) { throw new Error("not supported"); }
+    fax(doc) { throw new Error("not supported"); }
+  }
+lang: javascript
+options:
+  - Single Responsibility
+  - Interface Segregation
+  - DRY
+  - Open/Closed
+answer: 1
+hint: The class is forced to have methods it cannot support.
+explanation: |
+  A simple printer is forced to implement `scan` and `fax` just to satisfy a large interface, and throws at run time. That breaks the **Interface Segregation Principle**, and usually Liskov too. Split it into `Printer`, `Scanner` and `Fax` interfaces and implement only what is supported.
+learn: /learn/lld
+author: shubhamvyas26

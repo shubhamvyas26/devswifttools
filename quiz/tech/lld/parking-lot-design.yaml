@@ -1,0 +1,16 @@
+id: parking-lot-design
+category: lld
+difficulty: hard
+type: choice
+question: In a parking lot design, where should the rule "a motorcycle can park in any spot, a car only in compact or large spots" live?
+options:
+  - In the UI
+  - In the vehicle or spot types (e.g. `spot.canFit(vehicle)`), not in a big `if` chain in the lot manager
+  - In the database only
+  - In a global config file
+answer: 1
+hint: Put rules next to the data they are about.
+explanation: |
+  Putting the fit rule in `ParkingSpot.canFit(vehicle)` (or using vehicle size categories) keeps the knowledge with the types it concerns and lets new vehicle or spot types be added without editing a central manager. The lot manager then just finds a spot where `canFit` is true.
+learn: /learn/lld
+author: shubhamvyas26

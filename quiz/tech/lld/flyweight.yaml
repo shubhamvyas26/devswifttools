@@ -1,0 +1,16 @@
+id: flyweight
+category: lld
+difficulty: hard
+type: choice
+question: A text editor renders millions of characters. Which pattern shares font and style data between characters to save memory?
+options:
+  - Flyweight
+  - Prototype
+  - Bridge
+  - Observer
+answer: 0
+hint: Separate shared state from per-object state.
+explanation: |
+  The **Flyweight** pattern splits state into **intrinsic** (shared, such as the glyph and font) and **extrinsic** (per use, such as position). One flyweight per distinct glyph is shared by millions of characters, saving a great deal of memory. Games use it for trees and particles too.
+learn: /learn/lld
+author: shubhamvyas26

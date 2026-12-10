@@ -1,0 +1,16 @@
+id: proxy-pattern
+category: lld
+difficulty: medium
+type: choice
+question: Which pattern puts a stand-in object in front of a real one to add lazy loading, access control or caching?
+options:
+  - Proxy
+  - Builder
+  - Strategy
+  - Template Method
+answer: 0
+hint: Same interface, controls access.
+explanation: |
+  A **Proxy** has the same interface as the real object and controls access to it: it can create the real object only when needed (virtual proxy), check permissions (protection proxy), cache results, or represent a remote object. ORMs use proxies for lazy-loaded relations.
+learn: /learn/lld
+author: shubhamvyas26

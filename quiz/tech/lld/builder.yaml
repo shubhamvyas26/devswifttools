@@ -1,0 +1,16 @@
+id: builder
+category: lld
+difficulty: easy
+type: choice
+question: When is the Builder pattern most useful?
+options:
+  - For objects with one field
+  - For objects with many optional parameters that are awkward to pass to one constructor
+  - For deleting objects
+  - For comparing objects
+answer: 1
+hint: Think of a constructor with ten arguments.
+explanation: |
+  A **Builder** constructs a complex object step by step (`new RequestBuilder().url(u).timeout(5).header(k, v).build()`), avoiding long, confusing constructor argument lists. It can validate everything once in `build()` and produce an immutable object.
+learn: /learn/lld
+author: shubhamvyas26

@@ -1,0 +1,16 @@
+id: interface-vs-abstract
+category: lld
+difficulty: medium
+type: choice
+question: When would you choose an abstract base class over an interface?
+options:
+  - Never
+  - When subclasses need to share real implementation code or state, not just a contract
+  - When you need multiple inheritance
+  - When the class has no methods
+answer: 1
+hint: An interface is only a contract.
+explanation: |
+  An **interface** defines a contract with no state, and a class can implement many. An **abstract class** can also hold shared fields and method implementations, but a class can extend only one. Prefer interfaces for contracts, and use abstract classes when there is real shared behaviour.
+learn: /learn/lld
+author: shubhamvyas26

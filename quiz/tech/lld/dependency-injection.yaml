@@ -1,0 +1,16 @@
+id: dependency-injection
+category: lld
+difficulty: medium
+type: choice
+question: What is dependency injection?
+options:
+  - Installing packages with npm
+  - Passing an object's dependencies in from outside instead of creating them inside
+  - Injecting SQL
+  - Loading code at run time
+answer: 1
+hint: Who calls `new`?
+explanation: |
+  With **dependency injection**, an object receives its collaborators through its constructor or parameters instead of constructing them itself. In tests you pass fakes, and in production the real implementations. It is the practical way to follow the Dependency Inversion Principle.
+learn: /learn/lld
+author: shubhamvyas26

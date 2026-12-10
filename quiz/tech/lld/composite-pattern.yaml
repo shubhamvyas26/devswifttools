@@ -1,0 +1,16 @@
+id: composite-pattern
+category: lld
+difficulty: hard
+type: choice
+question: A file system has files and folders, and folders contain files and other folders. Which pattern lets code treat both uniformly?
+options:
+  - Composite
+  - Adapter
+  - Flyweight
+  - Singleton
+answer: 0
+hint: A tree where leaves and branches share an interface.
+explanation: |
+  The **Composite** pattern gives leaves (files) and containers (folders) one interface, such as `size()`. A folder's `size()` sums its children's `size()` recursively, so client code does not need to know which kind it holds. UI component trees work the same way.
+learn: /learn/lld
+author: shubhamvyas26
