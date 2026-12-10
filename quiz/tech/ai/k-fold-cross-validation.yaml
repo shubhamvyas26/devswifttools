@@ -1,0 +1,16 @@
+id: k-fold-cross-validation
+category: ai
+difficulty: medium
+type: choice
+question: What does k-fold cross-validation do?
+options:
+  - Trains k different model types
+  - Splits the data into k parts, trains k times holding out a different part each time, and averages the scores
+  - Uses k GPUs
+  - Removes k outliers
+answer: 1
+hint: Every example gets to be in a test fold once.
+explanation: |
+  **k-fold cross-validation** rotates which fold is held out, so every example is used for both training and validation, and averaging the k scores gives a more stable estimate than a single split. It is valuable on small datasets; for time series, use time-ordered splits instead.
+learn: /learn/ai
+author: shubhamvyas26
