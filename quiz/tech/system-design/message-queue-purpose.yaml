@@ -1,0 +1,16 @@
+id: message-queue-purpose
+category: system-design
+difficulty: easy
+type: choice
+question: Why put a message queue between two services?
+options:
+  - To make calls synchronous
+  - To decouple them so the producer does not wait and the consumer can process at its own pace
+  - To encrypt messages
+  - To reduce storage
+answer: 1
+hint: Think of a buffer between a fast producer and a slow consumer.
+explanation: |
+  A **message queue** (SQS, RabbitMQ, Kafka) lets a producer hand off work and move on. Consumers process messages at their own rate, the queue absorbs **spikes**, and if a consumer is down, messages wait instead of being lost.
+learn: /learn/system-design
+author: shubhamvyas26

@@ -1,0 +1,16 @@
+id: circuit-breaker
+category: system-design
+difficulty: medium
+type: choice
+question: What does a circuit breaker do when a downstream service keeps failing?
+options:
+  - Retries forever
+  - Stops calling it for a while and fails fast, then tests it again
+  - Restarts the service
+  - Caches all responses forever
+answer: 1
+hint: Named after the electrical device.
+explanation: |
+  A **circuit breaker** counts failures; past a threshold it **opens** and fails calls immediately instead of waiting on timeouts. After a cool-down it goes **half-open** and lets a few requests through; if they succeed it closes again. This prevents cascading failures and gives the dependency time to recover.
+learn: /learn/system-design
+author: shubhamvyas26

@@ -1,0 +1,16 @@
+id: rate-limiting-purpose
+category: system-design
+difficulty: easy
+type: choice
+question: Why add rate limiting to a public API?
+options:
+  - To make responses faster
+  - To stop one client from overwhelming the service
+  - To cache responses
+  - To compress traffic
+answer: 1
+hint: Think of abuse and runaway scripts.
+explanation: |
+  **Rate limiting** caps how many requests a client can make in a time window and returns HTTP **429 Too Many Requests** beyond that. It protects the service from abuse, bugs in clients and traffic spikes, and keeps capacity fair between users.
+learn: /learn/system-design
+author: shubhamvyas26

@@ -1,0 +1,16 @@
+id: fan-out-on-write
+category: system-design
+difficulty: medium
+type: choice
+question: A social feed pushes each new post into every follower's feed when it is written. What is the weakness?
+options:
+  - Reads are slow
+  - Users with millions of followers make each post very expensive to write
+  - Posts cannot be deleted
+  - It needs no storage
+answer: 1
+hint: Think of a celebrity account.
+explanation: |
+  **Fan-out on write** makes reads cheap (the feed is precomputed) but a post by a **celebrity** must be written to millions of feeds. A common hybrid fans out for normal users and **merges celebrity posts at read time**.
+learn: /learn/system-design
+author: shubhamvyas26

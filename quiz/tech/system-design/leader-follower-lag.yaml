@@ -1,0 +1,16 @@
+id: leader-follower-lag
+category: system-design
+difficulty: medium
+type: choice
+question: A user updates their profile and immediately reloads, but sees the old data. What is a likely cause?
+options:
+  - The write failed
+  - The read went to a replica that has not caught up yet (replication lag)
+  - The browser is offline
+  - The CDN is down
+answer: 1
+hint: Writes go to one place, reads to another.
+explanation: |
+  With asynchronous replication, replicas trail the primary by some **replication lag**. A read routed to a lagging replica returns the old value. Fixes include reading the user's own data from the primary for a short time after a write (**read-your-writes**) or tracking the replication position.
+learn: /learn/system-design
+author: shubhamvyas26

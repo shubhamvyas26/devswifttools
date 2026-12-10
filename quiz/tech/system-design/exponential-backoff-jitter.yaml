@@ -1,0 +1,16 @@
+id: exponential-backoff-jitter
+category: system-design
+difficulty: medium
+type: choice
+question: Why add jitter to exponential backoff when retrying?
+options:
+  - To retry faster
+  - To spread out retries so many clients do not retry at the same moment
+  - To encrypt the request
+  - To reduce payload size
+answer: 1
+hint: Think of thousands of clients failing at once.
+explanation: |
+  Exponential backoff doubles the wait after each failure; **jitter** randomises it. Without jitter, clients that failed together retry together in waves, a **thundering herd** that can keep the service down. Random waits spread the load.
+learn: /learn/system-design
+author: shubhamvyas26

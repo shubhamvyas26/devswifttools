@@ -1,0 +1,16 @@
+id: slo-vs-sla
+category: system-design
+difficulty: medium
+type: choice
+question: What is the difference between an SLO and an SLA?
+options:
+  - They are the same
+  - An SLO is an internal reliability target; an SLA is a contract with consequences if it is missed
+  - An SLA is internal; an SLO is a contract
+  - SLOs are only for latency
+answer: 1
+hint: One has legal or financial teeth.
+explanation: |
+  An **SLI** is what you measure (e.g. success rate), an **SLO** is your target for it (99.9% over 30 days), and an **SLA** is a promise to customers with penalties such as credits. SLOs are usually stricter than SLAs so you have a buffer, and the gap is your **error budget**.
+learn: /learn/system-design
+author: shubhamvyas26

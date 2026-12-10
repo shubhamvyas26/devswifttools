@@ -1,0 +1,16 @@
+id: geo-distributed-writes
+category: system-design
+difficulty: hard
+type: choice
+question: Why do multi-region active-active databases need conflict resolution?
+options:
+  - Regions use different schemas
+  - Two regions can accept conflicting writes to the same row before they sync
+  - Disks differ
+  - Cross-region reads are impossible
+answer: 1
+hint: Cross-region round trips take tens to hundreds of milliseconds.
+explanation: |
+  To keep writes fast, each region accepts writes locally and replicates **asynchronously**, so two regions can change the same record concurrently. The system must **resolve conflicts**: last-write-wins, CRDTs that merge automatically, or app-specific logic. Avoiding conflicts by giving each record a home region is common.
+learn: /learn/system-design
+author: shubhamvyas26

@@ -1,0 +1,16 @@
+id: websocket-vs-polling
+category: system-design
+difficulty: medium
+type: choice
+question: A chat app needs the server to push new messages instantly. What fits best?
+options:
+  - Polling every 30 seconds
+  - A persistent connection such as WebSockets or Server-Sent Events
+  - Email
+  - A nightly batch job
+answer: 1
+hint: The server needs to start the conversation.
+explanation: |
+  Polling either wastes requests or adds delay. **WebSockets** give a full-duplex persistent connection; **Server-Sent Events** give a simple server-to-client stream over HTTP. Both let the server push immediately. At scale you need a pub/sub layer so any server can deliver to any connected user.
+learn: /learn/system-design
+author: shubhamvyas26

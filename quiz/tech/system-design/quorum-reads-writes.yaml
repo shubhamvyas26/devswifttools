@@ -1,0 +1,16 @@
+id: quorum-reads-writes
+category: system-design
+difficulty: hard
+type: choice
+question: With N = 3 replicas, which setting of write quorum W and read quorum R guarantees a read sees the latest successful write?
+options:
+  - W = 1, R = 1
+  - W = 2, R = 2
+  - W = 1, R = 2
+  - W = 3, R = 0
+answer: 1
+hint: The read set and write set must overlap.
+explanation: |
+  A read is guaranteed to include at least one up-to-date replica when **R + W > N**, because the sets must overlap. With N = 3, W = 2 and R = 2 gives 4 > 3 and tolerates one failed node for both reads and writes. W = 1, R = 1 is fast but can read stale data.
+learn: /learn/system-design
+author: shubhamvyas26

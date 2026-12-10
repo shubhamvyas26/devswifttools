@@ -1,0 +1,16 @@
+id: lsm-vs-btree
+category: system-design
+difficulty: hard
+type: choice
+question: Why are LSM-tree storage engines (RocksDB, Cassandra) usually faster than B-trees for writes?
+options:
+  - They skip durability
+  - They buffer writes in memory and flush them as sequential, sorted files instead of updating pages in place
+  - They store less data
+  - They do not support reads
+answer: 1
+hint: Sequential writes beat random writes.
+explanation: |
+  An **LSM tree** appends writes to a log and an in-memory table, then flushes **sorted immutable files** sequentially, merging them later in **compaction**. A **B-tree** updates pages in place, causing random I/O. LSM trees trade more expensive reads and compaction work for high write throughput.
+learn: /learn/system-design
+author: shubhamvyas26

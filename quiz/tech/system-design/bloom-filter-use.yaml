@@ -1,0 +1,16 @@
+id: bloom-filter-use
+category: system-design
+difficulty: medium
+type: choice
+question: Why might a system check a Bloom filter before querying storage?
+options:
+  - It returns the value faster
+  - It can say "definitely not present" cheaply, avoiding pointless lookups
+  - It sorts keys
+  - It encrypts keys
+answer: 1
+hint: It can have false positives but not false negatives.
+explanation: |
+  A **Bloom filter** is a compact bit array that answers "definitely not in the set" or "maybe in the set". Databases like Cassandra and RocksDB use them to **skip disk reads** for keys that are not there. False positives cost an extra lookup; false negatives never happen.
+learn: /learn/system-design
+author: shubhamvyas26

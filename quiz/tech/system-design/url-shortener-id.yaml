@@ -1,0 +1,16 @@
+id: url-shortener-id
+category: system-design
+difficulty: medium
+type: choice
+question: For a URL shortener, why encode a numeric ID in base62 rather than hashing the URL?
+options:
+  - Hashes are slower
+  - Base62 of a unique counter gives short, collision-free codes
+  - Base62 is encrypted
+  - Hashes cannot be stored
+answer: 1
+hint: What happens when two hashes collide?
+explanation: |
+  Encoding a unique, increasing ID in **base62** (`a-z`, `A-Z`, `0-9`) gives short codes with **no collisions**: 7 characters cover about 3.5 trillion IDs. Hashing the URL needs truncation and collision handling. IDs can come from a database sequence or ranges handed to each server.
+learn: /learn/system-design
+author: shubhamvyas26

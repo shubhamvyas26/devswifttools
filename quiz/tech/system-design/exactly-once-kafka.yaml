@@ -1,0 +1,16 @@
+id: exactly-once-kafka
+category: system-design
+difficulty: hard
+type: choice
+question: What does "exactly-once" processing in Kafka actually rely on?
+options:
+  - The network never drops messages
+  - Idempotent producers plus transactions that commit outputs and consumer offsets atomically
+  - Consumers never crash
+  - Only one partition
+answer: 1
+hint: Delivery can still repeat; effects must not.
+explanation: |
+  Messages can still be delivered more than once; "exactly-once" means the **effect** happens once. Kafka uses **idempotent producers** (deduplicated by sequence number) and **transactions** that write outputs and **consumer offsets** together. It only covers Kafka-to-Kafka; external side effects still need idempotency.
+learn: /learn/system-design
+author: shubhamvyas26

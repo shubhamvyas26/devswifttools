@@ -1,0 +1,16 @@
+id: crdt
+category: system-design
+difficulty: hard
+type: choice
+question: What property makes a CRDT (conflict-free replicated data type) safe to merge in any order?
+options:
+  - It uses timestamps
+  - Its merge operation is commutative, associative and idempotent
+  - It uses locks
+  - It stores only one value
+answer: 1
+hint: Order and duplicates must not matter.
+explanation: |
+  A **CRDT**'s merge is **commutative**, **associative** and **idempotent**, so replicas that receive the same updates in any order, even repeatedly, end in the same state with no coordination. Examples include grow-only counters, OR-sets and the sequence types used by collaborative editors.
+learn: /learn/system-design
+author: shubhamvyas26

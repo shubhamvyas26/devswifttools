@@ -1,0 +1,16 @@
+id: single-point-of-failure
+category: system-design
+difficulty: easy
+type: choice
+question: What is a single point of failure?
+options:
+  - A bug that happens once
+  - A component whose failure takes the whole system down
+  - The first server in a cluster
+  - A failed test
+answer: 1
+hint: If it breaks, everything breaks.
+explanation: |
+  A **single point of failure** is any part without a backup, such as one database server or one load balancer, whose failure stops the system. You remove them with **redundancy**: replicas, multiple instances, and failover.
+learn: /learn/system-design
+author: shubhamvyas26

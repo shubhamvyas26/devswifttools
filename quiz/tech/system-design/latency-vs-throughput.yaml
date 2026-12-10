@@ -1,0 +1,16 @@
+id: latency-vs-throughput
+category: system-design
+difficulty: easy
+type: choice
+question: What is the difference between latency and throughput?
+options:
+  - They are the same
+  - Latency is how long one request takes; throughput is how many requests are handled per second
+  - Latency is for networks, throughput for disks
+  - Throughput is how long one request takes
+answer: 1
+hint: One is time, one is a rate.
+explanation: |
+  **Latency** is the time to complete one operation (e.g. 120 ms per request); **throughput** is the work done per unit of time (e.g. 5,000 requests per second). They are related but distinct: batching often raises throughput while adding latency.
+learn: /learn/system-design
+author: shubhamvyas26

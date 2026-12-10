@@ -1,0 +1,16 @@
+id: vertical-scaling-limit
+category: system-design
+difficulty: easy
+type: choice
+question: What is the main limit of vertical scaling?
+options:
+  - It needs more servers
+  - There is a largest machine you can buy, and it is still a single point of failure
+  - It cannot use SSDs
+  - It only works for databases
+answer: 1
+hint: How big can one machine get?
+explanation: |
+  Vertical scaling is simple, with no code changes, but it hits a **hardware ceiling**, gets expensive near the top, and one big machine is still a **single point of failure**. Most large systems combine a sensible machine size with horizontal scaling.
+learn: /learn/system-design
+author: shubhamvyas26

@@ -1,0 +1,16 @@
+id: load-balancer-role
+category: system-design
+difficulty: easy
+type: choice
+question: What does a load balancer do?
+options:
+  - Stores session data
+  - Spreads incoming requests across several servers
+  - Compresses responses
+  - Backs up the database
+answer: 1
+hint: It sits in front of a pool of servers.
+explanation: |
+  A **load balancer** distributes requests across healthy backend servers using a strategy such as round robin or least connections. It runs **health checks** and stops sending traffic to servers that fail them, which also lets you deploy by draining servers one at a time.
+learn: /learn/system-design
+author: shubhamvyas26

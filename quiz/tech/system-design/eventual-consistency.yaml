@@ -1,0 +1,16 @@
+id: eventual-consistency
+category: system-design
+difficulty: medium
+type: choice
+question: What does eventual consistency promise?
+options:
+  - Every read sees the latest write
+  - If writes stop, all replicas will converge to the same value
+  - Data is never lost
+  - Transactions are serializable
+answer: 1
+hint: It is a promise about the future.
+explanation: |
+  **Eventual consistency** only guarantees that replicas **converge** once updates stop; meanwhile a read may return stale data. Many systems add stronger session guarantees on top, such as **read-your-writes**, so a user always sees their own changes.
+learn: /learn/system-design
+author: shubhamvyas26

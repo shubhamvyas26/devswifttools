@@ -1,0 +1,16 @@
+id: database-index-tradeoff
+category: system-design
+difficulty: medium
+type: choice
+question: What is the cost of adding many indexes to a table?
+options:
+  - Reads get slower
+  - Writes get slower and storage grows, because every index must be updated
+  - Queries return wrong results
+  - Nothing
+answer: 1
+hint: Every insert touches every index.
+explanation: |
+  Each **index** speeds up some reads but must be maintained on every insert, update and delete, which slows **writes** and uses extra **storage** and memory. Index the columns your real queries filter and sort on, and drop unused indexes.
+learn: /learn/system-design
+author: shubhamvyas26

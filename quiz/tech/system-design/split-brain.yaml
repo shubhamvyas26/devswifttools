@@ -1,0 +1,16 @@
+id: split-brain
+category: system-design
+difficulty: hard
+type: choice
+question: What is split-brain in a replicated system?
+options:
+  - A bug in the load balancer
+  - Two nodes both believe they are the leader and accept conflicting writes
+  - A table split across shards
+  - A cache with two keys
+answer: 1
+hint: It usually follows a network partition.
+explanation: |
+  **Split-brain** happens when a partition makes both sides think the other is dead, so each elects or keeps a leader and accepts writes, causing divergent data. Prevent it with **majority quorums** (a minority side cannot elect a leader) and **fencing tokens** that reject writes from a stale leader.
+learn: /learn/system-design
+author: shubhamvyas26

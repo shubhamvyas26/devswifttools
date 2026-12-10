@@ -1,0 +1,16 @@
+id: idempotency-key
+category: system-design
+difficulty: medium
+type: choice
+question: A client retries a payment request after a timeout. How do you stop it charging twice?
+options:
+  - Disable retries
+  - Have the client send an idempotency key and return the stored result for repeated keys
+  - Use UDP
+  - Make the timeout longer
+answer: 1
+hint: The server needs to recognise a repeat.
+explanation: |
+  An **idempotency key** (a unique ID per operation) lets the server detect a retry: it stores the key with the result and returns the **same result** instead of processing again. This makes retries safe, which is essential because timeouts do not tell you whether the first attempt succeeded.
+learn: /learn/system-design
+author: shubhamvyas26

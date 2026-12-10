@@ -1,0 +1,16 @@
+id: read-heavy-strategy
+category: system-design
+difficulty: easy
+type: choice
+question: A system has 100 reads for every write. What usually helps most?
+options:
+  - More write capacity
+  - Caching and read replicas
+  - Sharding by timestamp
+  - Removing indexes
+answer: 1
+hint: Optimise for the common case.
+explanation: |
+  For **read-heavy** workloads, **caching** answers most reads from memory and **read replicas** spread the remaining reads across servers. Writes still go to the primary, which is fine when they are rare.
+learn: /learn/system-design
+author: shubhamvyas26

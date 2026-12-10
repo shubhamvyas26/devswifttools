@@ -1,0 +1,16 @@
+id: backpressure-system
+category: system-design
+difficulty: hard
+type: choice
+question: Producers send events faster than consumers can process them for hours. What is the right long-term fix?
+options:
+  - Grow the queue forever
+  - Apply backpressure or scale consumers, and shed or sample load when it cannot keep up
+  - Drop the consumers
+  - Increase message size
+answer: 1
+hint: An unbounded queue just delays the failure.
+explanation: |
+  A queue only smooths **temporary** spikes. A sustained gap means latency and memory grow without limit. Add consumer capacity, use **backpressure** to slow producers (bounded queues, rejecting with 429), or **shed load** by dropping low-value work deliberately rather than failing randomly.
+learn: /learn/system-design
+author: shubhamvyas26

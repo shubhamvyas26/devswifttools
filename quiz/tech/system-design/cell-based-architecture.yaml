@@ -1,0 +1,16 @@
+id: cell-based-architecture
+category: system-design
+difficulty: hard
+type: choice
+question: What is the main benefit of a cell-based architecture?
+options:
+  - Lower cost per request
+  - A failure or bad deploy only affects the customers in one cell, limiting the blast radius
+  - No need for a database
+  - Every cell shares one database
+answer: 1
+hint: Think of watertight compartments in a ship.
+explanation: |
+  In a **cell-based** architecture, the system is split into independent copies (cells), each serving a subset of customers with its own resources. A routing layer sends each customer to their cell. A failure, overload or bad deploy is contained to one cell, reducing **blast radius**.
+learn: /learn/system-design
+author: shubhamvyas26

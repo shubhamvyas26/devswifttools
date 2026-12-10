@@ -1,0 +1,16 @@
+id: cdn-purpose
+category: system-design
+difficulty: easy
+type: choice
+question: What is a CDN mainly used for?
+options:
+  - Running database queries
+  - Serving static content from servers close to users
+  - Sending email
+  - Storing passwords
+answer: 1
+hint: Distance adds latency.
+explanation: |
+  A **content delivery network** caches static files (images, scripts, video, even whole pages) at **edge** locations around the world, so users download them from a nearby server. This lowers latency, absorbs traffic spikes and reduces load on the origin.
+learn: /learn/system-design
+author: shubhamvyas26

@@ -1,0 +1,16 @@
+id: sharding-definition
+category: system-design
+difficulty: easy
+type: choice
+question: What is sharding?
+options:
+  - Copying all data to every server
+  - Splitting data across servers so each holds a part
+  - Encrypting data
+  - Deleting old data
+answer: 1
+hint: Each shard owns a slice.
+explanation: |
+  **Sharding** (horizontal partitioning) splits a dataset by a **shard key**, for example user ID, so each server stores and serves only part of it. It scales writes and storage beyond one machine, at the cost of harder cross-shard queries and rebalancing.
+learn: /learn/system-design
+author: shubhamvyas26

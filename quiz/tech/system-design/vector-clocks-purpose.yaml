@@ -1,0 +1,16 @@
+id: vector-clocks-purpose
+category: system-design
+difficulty: hard
+type: choice
+question: What do vector clocks let a distributed database detect?
+options:
+  - Network latency
+  - Whether two updates are causally ordered or concurrent (a conflict)
+  - Clock drift on a server
+  - Disk failures
+answer: 1
+hint: Wall clocks cannot be trusted across machines.
+explanation: |
+  A **vector clock** keeps a counter per node. Comparing two clocks shows whether one update **happened before** the other or whether they are **concurrent**, which means a conflict to resolve. Physical timestamps cannot do this reliably because clocks drift; last-write-wins with timestamps can silently drop updates.
+learn: /learn/system-design
+author: shubhamvyas26

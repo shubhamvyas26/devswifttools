@@ -1,0 +1,16 @@
+id: cache-stampede
+category: system-design
+difficulty: medium
+type: choice
+question: A popular cache key expires and thousands of requests hit the database at once. What is this called and how can you prevent it?
+options:
+  - Cache warming; add more TTL
+  - A cache stampede; let one request recompute the value while others wait or get the stale value
+  - Replication lag; add replicas
+  - Sharding; add shards
+answer: 1
+hint: Only one request needs to rebuild the value.
+explanation: |
+  A **cache stampede** (dog-pile) happens when a hot key expires and every request misses at once. Prevent it with a **lock** so one request recomputes, **serving stale** while refreshing, or **early probabilistic refresh** before expiry. Random TTL jitter stops many keys expiring together.
+learn: /learn/system-design
+author: shubhamvyas26

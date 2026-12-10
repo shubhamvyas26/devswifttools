@@ -1,0 +1,16 @@
+id: api-gateway
+category: system-design
+difficulty: easy
+type: choice
+question: What does an API gateway typically do?
+options:
+  - Stores user data
+  - Acts as one entry point that routes requests to services and handles auth, rate limits and TLS
+  - Runs batch jobs
+  - Replaces the load balancer for databases
+answer: 1
+hint: One front door for many services.
+explanation: |
+  An **API gateway** is a single entry point for clients. It routes each request to the right backend service and centralises cross-cutting concerns: **authentication**, rate limiting, TLS termination, request logging and sometimes response aggregation.
+learn: /learn/system-design
+author: shubhamvyas26

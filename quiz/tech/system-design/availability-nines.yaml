@@ -1,0 +1,16 @@
+id: availability-nines
+category: system-design
+difficulty: easy
+type: choice
+question: Roughly how much downtime per year does 99.9% availability allow?
+options:
+  - About 5 minutes
+  - About 8.8 hours
+  - About 3.7 days
+  - About 1 hour
+answer: 1
+hint: 0.1% of 8,760 hours.
+explanation: |
+  A year has about 8,760 hours, and 0.1% of that is about **8.8 hours**. Each extra nine cuts it tenfold: 99.99% allows about 53 minutes, and 99.999% about 5 minutes a year.
+learn: /learn/system-design
+author: shubhamvyas26

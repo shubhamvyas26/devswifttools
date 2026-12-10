@@ -1,0 +1,16 @@
+id: raft-leader-election
+category: system-design
+difficulty: hard
+type: choice
+question: In Raft, what does a node need to become leader?
+options:
+  - The highest IP address
+  - Votes from a majority of the cluster in a term
+  - The most CPU
+  - A manual promotion
+answer: 1
+hint: Majorities overlap.
+explanation: |
+  A Raft **candidate** increments its **term** and asks for votes; it becomes leader with votes from a **majority**. Because two majorities always overlap, there can be at most one leader per term. Nodes only vote for candidates whose log is at least as up to date as their own.
+learn: /learn/system-design
+author: shubhamvyas26

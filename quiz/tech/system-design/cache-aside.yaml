@@ -1,0 +1,16 @@
+id: cache-aside
+category: system-design
+difficulty: medium
+type: choice
+question: In the cache-aside pattern, what happens on a cache miss?
+options:
+  - The request fails
+  - The application reads from the database, then stores the result in the cache
+  - The cache fetches from the database by itself
+  - The database writes to the cache on every update
+answer: 1
+hint: The application is in charge.
+explanation: |
+  In **cache-aside** (lazy loading), the app checks the cache first; on a miss it reads the database and **populates the cache** with a TTL. On writes it usually updates the database and **deletes** the cache key. Only requested data is cached, but the first read is slow.
+learn: /learn/system-design
+author: shubhamvyas26

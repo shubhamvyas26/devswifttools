@@ -1,0 +1,16 @@
+id: saga-pattern
+category: system-design
+difficulty: hard
+type: choice
+question: In the saga pattern, how is a multi-service transaction undone when a later step fails?
+options:
+  - A global rollback in every database
+  - Compensating actions run for the steps that already completed
+  - The failed step is retried forever
+  - The data is left inconsistent
+answer: 1
+hint: Each step needs an "undo".
+explanation: |
+  A **saga** splits a transaction into local transactions, one per service. If a step fails, **compensating transactions** undo the earlier steps, for example refund the payment and release the stock. Sagas avoid distributed locks but give up isolation, so intermediate states are visible.
+learn: /learn/system-design
+author: shubhamvyas26

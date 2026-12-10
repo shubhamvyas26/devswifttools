@@ -1,0 +1,16 @@
+id: stateless-service
+category: system-design
+difficulty: easy
+type: choice
+question: Why are stateless web servers easier to scale?
+options:
+  - They use less memory
+  - Any server can handle any request, so you can add or remove servers freely
+  - They do not need a database
+  - They never crash
+answer: 1
+hint: Where does the session live?
+explanation: |
+  A **stateless** server keeps no per-user data between requests; state lives in a database, cache or token. A load balancer can then send any request to any server, and servers can be added, removed or restarted without losing sessions.
+learn: /learn/system-design
+author: shubhamvyas26

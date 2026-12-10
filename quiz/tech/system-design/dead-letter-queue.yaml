@@ -1,0 +1,16 @@
+id: dead-letter-queue
+category: system-design
+difficulty: medium
+type: choice
+question: What is a dead-letter queue for?
+options:
+  - Deleting old messages
+  - Holding messages that failed processing too many times so they stop blocking the main queue
+  - Encrypting messages
+  - Prioritising messages
+answer: 1
+hint: Some messages will never succeed.
+explanation: |
+  A **dead-letter queue** receives messages that failed after a set number of attempts, often called **poison messages**. Moving them aside keeps the main queue flowing, and engineers can inspect, fix and replay them later. Monitor its size.
+learn: /learn/system-design
+author: shubhamvyas26

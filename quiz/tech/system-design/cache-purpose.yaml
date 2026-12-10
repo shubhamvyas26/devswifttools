@@ -1,0 +1,16 @@
+id: cache-purpose
+category: system-design
+difficulty: easy
+type: choice
+question: Why put a cache such as Redis in front of a database?
+options:
+  - To make writes durable
+  - To serve frequently read data faster and reduce load on the database
+  - To encrypt data
+  - To replace the database
+answer: 1
+hint: Memory is much faster than disk and network round trips to a busy database.
+explanation: |
+  A **cache** keeps hot data in memory so repeated reads skip the slower database. That cuts latency and protects the database from read load. The price is **staleness**: cached data can be out of date, so you need an expiry (TTL) or invalidation strategy.
+learn: /learn/system-design
+author: shubhamvyas26

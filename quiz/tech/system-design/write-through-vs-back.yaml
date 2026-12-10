@@ -1,0 +1,16 @@
+id: write-through-vs-back
+category: system-design
+difficulty: medium
+type: choice
+question: What is the risk of a write-back (write-behind) cache?
+options:
+  - Reads are slow
+  - Writes acknowledged by the cache can be lost if it fails before flushing to the database
+  - It doubles storage
+  - It cannot use TTLs
+answer: 1
+hint: When does the database actually get the data?
+explanation: |
+  **Write-through** writes to cache and database together, so it is safe but slower. **Write-back** acknowledges after writing to the cache and flushes to the database later, which is fast but can **lose data** if the cache node dies first.
+learn: /learn/system-design
+author: shubhamvyas26

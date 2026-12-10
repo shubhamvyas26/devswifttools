@@ -1,0 +1,16 @@
+id: cap-theorem
+category: system-design
+difficulty: medium
+type: choice
+question: According to the CAP theorem, what must a distributed system choose between during a network partition?
+options:
+  - Speed and cost
+  - Consistency and availability
+  - Latency and throughput
+  - Reads and writes
+answer: 1
+hint: Partitions are not optional.
+explanation: |
+  When the network **partitions**, a system must either refuse some requests to stay **consistent** (CP) or keep answering with possibly stale data to stay **available** (AP). Without a partition you can have both; PACELC adds that even then you trade latency against consistency.
+learn: /learn/system-design
+author: shubhamvyas26

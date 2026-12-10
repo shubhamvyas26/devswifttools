@@ -1,0 +1,16 @@
+id: replication-purpose
+category: system-design
+difficulty: easy
+type: choice
+question: What does database replication give you?
+options:
+  - Smaller tables
+  - Copies of the data on other servers, for availability and read scaling
+  - Faster writes on one server
+  - Automatic schema changes
+answer: 1
+hint: More than one copy.
+explanation: |
+  **Replication** keeps copies of the data on several servers. If the primary fails, a replica can take over (**availability**), and replicas can serve read queries (**read scaling**). Writes still go to the primary in a single-leader setup.
+learn: /learn/system-design
+author: shubhamvyas26

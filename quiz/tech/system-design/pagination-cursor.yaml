@@ -1,0 +1,16 @@
+id: pagination-cursor
+category: system-design
+difficulty: medium
+type: choice
+question: Why is cursor (keyset) pagination better than `OFFSET` for large, changing tables?
+options:
+  - It uses less disk
+  - It stays fast at deep pages and does not skip or repeat rows when data changes
+  - It works without an index
+  - It returns more rows
+answer: 1
+hint: What does the database do for `OFFSET 100000`?
+explanation: |
+  `OFFSET n` makes the database **read and discard** n rows, so deep pages get slow, and inserts shift rows between pages. **Cursor pagination** uses `WHERE id > last_seen ORDER BY id LIMIT 20`, which uses an index to jump straight to the next page and stays stable while data changes.
+learn: /learn/system-design
+author: shubhamvyas26

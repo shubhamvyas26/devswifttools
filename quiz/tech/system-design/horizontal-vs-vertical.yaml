@@ -1,0 +1,16 @@
+id: horizontal-vs-vertical
+category: system-design
+difficulty: easy
+type: choice
+question: What is horizontal scaling?
+options:
+  - Buying a bigger server
+  - Adding more servers and spreading the load across them
+  - Adding more columns to a table
+  - Making the UI wider
+answer: 1
+hint: Out, not up.
+explanation: |
+  Horizontal scaling (**scaling out**) adds more machines behind a load balancer; vertical scaling (**scaling up**) gives one machine more CPU or memory. Scaling out has no hard ceiling and survives single machine failures, but the application must be stateless or share state elsewhere.
+learn: /learn/system-design
+author: shubhamvyas26

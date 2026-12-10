@@ -1,0 +1,16 @@
+id: hot-partition
+category: system-design
+difficulty: medium
+type: choice
+question: Data is sharded by country, and most users are in one country. What problem appears?
+options:
+  - Queries return wrong data
+  - One shard gets most of the traffic (a hot partition)
+  - Replication stops
+  - Indexes are dropped
+answer: 1
+hint: Load follows the data.
+explanation: |
+  A poor **shard key** concentrates traffic on one shard, a **hot partition**, while others idle, so adding servers does not help. Choose high-cardinality, evenly distributed keys such as user ID, or add a random suffix to spread hot keys.
+learn: /learn/system-design
+author: shubhamvyas26

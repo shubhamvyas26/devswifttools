@@ -1,0 +1,16 @@
+id: at-least-once-delivery
+category: system-design
+difficulty: medium
+type: choice
+question: A queue promises at-least-once delivery. What must consumers handle?
+options:
+  - Lost messages
+  - Duplicate messages
+  - Encrypted messages
+  - Out-of-memory errors
+answer: 1
+hint: At least once can mean twice.
+explanation: |
+  With **at-least-once** delivery, a message is redelivered if the consumer does not acknowledge it in time, so consumers can see **duplicates**. Make processing **idempotent**, for example by recording processed message IDs or using upserts.
+learn: /learn/system-design
+author: shubhamvyas26

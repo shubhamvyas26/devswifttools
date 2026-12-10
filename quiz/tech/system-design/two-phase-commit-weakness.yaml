@@ -1,0 +1,16 @@
+id: two-phase-commit-weakness
+category: system-design
+difficulty: hard
+type: choice
+question: What is the main weakness of two-phase commit (2PC)?
+options:
+  - It cannot commit
+  - If the coordinator fails after participants vote yes, they can be blocked holding locks
+  - It only works with one database
+  - It is eventually consistent
+answer: 1
+hint: What can a prepared participant do on its own?
+explanation: |
+  In **2PC**, participants that voted "yes" must wait for the coordinator's decision. If it crashes then, they are **blocked**, holding locks, until it recovers. This blocking and the extra round trips are why microservices often use **sagas** with compensating actions instead.
+learn: /learn/system-design
+author: shubhamvyas26

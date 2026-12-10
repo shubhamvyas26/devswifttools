@@ -1,0 +1,16 @@
+id: consistent-hashing
+category: system-design
+difficulty: medium
+type: choice
+question: Why use consistent hashing to place keys on cache servers?
+options:
+  - It encrypts keys
+  - Adding or removing a server moves only a small fraction of keys
+  - It sorts keys
+  - It guarantees equal load without any extra work
+answer: 1
+hint: Compare it with `hash(key) % N` when N changes.
+explanation: |
+  With `hash % N`, changing N remaps almost every key, causing a storm of cache misses. **Consistent hashing** puts servers and keys on a ring, so adding or removing a server moves only about **1/N** of the keys. **Virtual nodes** smooth out the load.
+learn: /learn/system-design
+author: shubhamvyas26

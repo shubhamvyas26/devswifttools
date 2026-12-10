@@ -1,0 +1,16 @@
+id: fencing-token
+category: system-design
+difficulty: hard
+type: choice
+question: A client holding a distributed lock pauses for a long GC, the lock expires, and another client takes it. How do you stop the first client's late write?
+options:
+  - Make the lock TTL longer
+  - Issue an increasing fencing token with each lock and have storage reject writes with an older token
+  - Use a faster GC
+  - Retry the write
+answer: 1
+hint: The storage must be able to tell old holders from new.
+explanation: |
+  Lease expiry plus a pause means two clients can believe they hold the lock. A **fencing token**, a number that increases each time the lock is granted, is sent with every write, and the storage **rejects tokens lower than the highest it has seen**. Longer TTLs only make the window rarer.
+learn: /learn/system-design
+author: shubhamvyas26

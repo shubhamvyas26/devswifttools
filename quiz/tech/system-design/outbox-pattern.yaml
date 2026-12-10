@@ -1,0 +1,16 @@
+id: outbox-pattern
+category: system-design
+difficulty: hard
+type: choice
+question: A service must update its database and publish an event, and must never do one without the other. What pattern solves this?
+options:
+  - Publish first, then write
+  - "The transactional outbox: write the event to an outbox table in the same transaction, then relay it to the broker"
+  - Two separate try/catch blocks
+  - Use a longer timeout
+answer: 1
+hint: Make both writes part of one local transaction.
+explanation: |
+  Writing to a database and a broker cannot be atomic, so one can fail after the other succeeds (**dual write**). The **transactional outbox** stores the event in an outbox table **in the same transaction** as the data change; a relay or change-data-capture process publishes it, at least once.
+learn: /learn/system-design
+author: shubhamvyas26
