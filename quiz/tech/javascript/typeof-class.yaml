@@ -1,0 +1,20 @@
+id: typeof-class
+category: javascript
+difficulty: medium
+type: output
+question: What does this code print?
+code: |
+  class User {}
+  console.log(typeof User);
+lang: javascript
+options:
+  - class
+  - object
+  - function
+  - undefined
+answer: 2
+hint: Classes are built on an older feature.
+explanation: |
+  JavaScript classes are mostly syntax over **constructor functions** and prototypes, so `typeof User` is `"function"`. Unlike plain functions, a class cannot be called without `new`, and its body always runs in strict mode.
+learn: /learn/javascript
+author: shubhamvyas26

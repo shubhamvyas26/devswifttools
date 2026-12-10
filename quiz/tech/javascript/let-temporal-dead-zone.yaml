@@ -1,0 +1,24 @@
+id: let-temporal-dead-zone
+category: javascript
+difficulty: medium
+type: output
+question: What does this code print?
+code: |
+  try {
+    console.log(y);
+    let y = 1;
+  } catch (e) {
+    console.log(e.name);
+  }
+lang: javascript
+options:
+  - undefined
+  - ReferenceError
+  - TypeError
+  - "1"
+answer: 1
+hint: The temporal dead zone.
+explanation: |
+  A `let` variable exists from the start of its block, but it is in the **temporal dead zone** until its declaration runs. Reading it there throws a `ReferenceError` ("Cannot access 'y' before initialization"). This catches use-before-declare bugs that `var` silently allows.
+learn: /learn/javascript
+author: shubhamvyas26

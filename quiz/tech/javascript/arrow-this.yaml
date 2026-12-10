@@ -1,0 +1,16 @@
+id: arrow-this
+category: javascript
+difficulty: medium
+type: choice
+question: Where does an arrow function get `this` from?
+options:
+  - The object it is called on
+  - The scope where it is defined
+  - Always the global object
+  - Its first argument
+answer: 1
+hint: Arrow functions have no `this` of their own.
+explanation: |
+  Arrow functions do not have their own `this`; they use `this` from the **surrounding scope** at the place they are defined. That makes them handy for callbacks inside methods, but wrong as object methods that need `this` to be the object. `call`, `apply` and `bind` cannot change an arrow function's `this`.
+learn: /learn/javascript
+author: shubhamvyas26

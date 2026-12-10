@@ -1,0 +1,19 @@
+id: floating-point-sum
+category: javascript
+difficulty: medium
+type: output
+question: What does this code print?
+code: |
+  console.log(0.1 + 0.2 === 0.3, 0.1 + 0.2);
+lang: javascript
+options:
+  - true 0.3
+  - false 0.30000000000000004
+  - false 0.3
+  - true 0.30000000000000004
+answer: 1
+hint: Numbers are binary floating point.
+explanation: |
+  JavaScript numbers are 64-bit **binary floating point**, which cannot represent `0.1` or `0.2` exactly, so the sum is `0.30000000000000004` and not equal to `0.3`. Compare with a tolerance (`Math.abs(a - b) < Number.EPSILON`) or work in integers, such as cents, for money.
+learn: /learn/javascript
+author: shubhamvyas26

@@ -1,0 +1,23 @@
+id: bigint-mixing
+category: javascript
+difficulty: hard
+type: output
+question: What does this code print?
+code: |
+  try {
+    console.log(1n + 1);
+  } catch (e) {
+    console.log(e.name);
+  }
+lang: javascript
+options:
+  - 2n
+  - "2"
+  - TypeError
+  - SyntaxError
+answer: 2
+hint: BigInt refuses silent conversions.
+explanation: |
+  You cannot mix **BigInt** and Number in arithmetic: `1n + 1` throws a `TypeError` ("Cannot mix BigInt and other types"), because silently converting could lose precision. Convert explicitly: `1n + BigInt(1)` gives `2n`, and `Number(1n) + 1` gives `2`. Comparisons such as `1n < 2` do work.
+learn: /learn/javascript
+author: shubhamvyas26

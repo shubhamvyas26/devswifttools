@@ -1,0 +1,21 @@
+id: set-intersection
+category: javascript
+difficulty: hard
+type: output
+question: What does this code print?
+code: |
+  const a = new Set([1, 2, 3]);
+  const b = new Set([2, 3, 4]);
+  console.log([...a.intersection(b)].join(), [...a.difference(b)].join());
+lang: javascript
+options:
+  - 2,3 1
+  - 1,4 2,3
+  - 2,3 1,4
+  - "TypeError: a.intersection is not a function"
+answer: 0
+hint: ES2025 added set algebra.
+explanation: |
+  ES2025 added **Set methods**: `union`, `intersection`, `difference`, `symmetricDifference`, `isSubsetOf`, `isSupersetOf` and `isDisjointFrom`. `a.intersection(b)` is `{2, 3}`; `a.difference(b)` is what is in `a` but not `b`: `{1}`. They return new sets and never change the originals.
+learn: /learn/javascript
+author: shubhamvyas26

@@ -1,0 +1,24 @@
+id: generator-next
+category: javascript
+difficulty: hard
+type: output
+question: What does this code print?
+code: |
+  function* g() {
+    yield 1;
+    yield 2;
+  }
+  const it = g();
+  console.log(it.next().value, it.next().value, it.next().done);
+lang: javascript
+options:
+  - 1 2 false
+  - 1 2 true
+  - 1 1 false
+  - undefined 1 false
+answer: 1
+hint: Count how many `next` calls the generator can answer with a value.
+explanation: |
+  Calling a **generator function** returns an iterator without running the body. Each `next()` runs to the next `yield`: the first gives `{ value: 1, done: false }`, the second `{ value: 2, done: false }`. The third runs off the end and returns `{ value: undefined, done: true }`, so it prints `1 2 true`.
+learn: /learn/javascript
+author: shubhamvyas26

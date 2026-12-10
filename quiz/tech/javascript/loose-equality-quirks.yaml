@@ -1,0 +1,19 @@
+id: loose-equality-quirks
+category: javascript
+difficulty: medium
+type: output
+question: What does this code print?
+code: |
+  console.log([] == false, null == 0, null == undefined);
+lang: javascript
+options:
+  - true false true
+  - false false true
+  - true true true
+  - false false false
+answer: 0
+hint: "`null` is only loosely equal to one other value."
+explanation: |
+  `[] == false` converts both sides to numbers: `[]` becomes `""` then `0`, and `false` is `0`, so it is `true`. `null` is loosely equal **only** to `undefined` (and itself), so `null == 0` is `false` and `null == undefined` is `true`. These rules are why `===` is preferred.
+learn: /learn/javascript
+author: shubhamvyas26

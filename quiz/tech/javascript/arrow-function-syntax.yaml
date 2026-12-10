@@ -1,0 +1,16 @@
+id: arrow-function-syntax
+category: javascript
+difficulty: easy
+type: choice
+question: Which line defines a function that returns its argument doubled?
+options:
+  - "`const double = x => x * 2;`"
+  - "`const double = x -> x * 2;`"
+  - "`const double = (x) { x * 2 };`"
+  - "`const double = function x => x * 2;`"
+answer: 0
+hint: Arrow functions use `=>`.
+explanation: |
+  An **arrow function** is written `params => expression`. With a single parameter the parentheses are optional, and an expression body is returned automatically. With a block body you need an explicit `return`: `x => { return x * 2; }`.
+learn: /learn/javascript
+author: shubhamvyas26

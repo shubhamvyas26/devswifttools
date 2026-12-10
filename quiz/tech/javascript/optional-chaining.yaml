@@ -1,0 +1,20 @@
+id: optional-chaining
+category: javascript
+difficulty: easy
+type: output
+question: What does this code print?
+code: |
+  const user = {};
+  console.log(user.profile?.name);
+lang: javascript
+options:
+  - undefined
+  - "null"
+  - "TypeError: Cannot read properties of undefined"
+  - '""'
+answer: 0
+hint: "`?.` stops early."
+explanation: |
+  **Optional chaining** `?.` stops and returns `undefined` when the value on its left is `null` or `undefined`, instead of throwing. `user.profile` is undefined, so the whole expression is `undefined`. Without `?.`, `user.profile.name` would throw a `TypeError`.
+learn: /learn/javascript
+author: shubhamvyas26

@@ -1,0 +1,21 @@
+id: var-in-loop-closure
+category: javascript
+difficulty: medium
+type: output
+question: What does this code print?
+code: |
+  for (var i = 0; i < 3; i++) {
+    setTimeout(() => console.log(i));
+  }
+lang: javascript
+options:
+  - 0 1 2
+  - 3 3 3
+  - 2 2 2
+  - undefined undefined undefined
+answer: 1
+hint: How many `i` variables are there?
+explanation: |
+  `var` creates **one** function-scoped `i` shared by every callback. The callbacks run after the loop finishes, when `i` is `3`, so each prints `3`. With `let i`, each iteration gets its own binding and it prints `0 1 2`.
+learn: /learn/javascript
+author: shubhamvyas26

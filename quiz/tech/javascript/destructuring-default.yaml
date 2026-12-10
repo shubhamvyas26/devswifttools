@@ -1,0 +1,20 @@
+id: destructuring-default
+category: javascript
+difficulty: easy
+type: output
+question: What does this code print?
+code: |
+  const { a, b = 2 } = { a: 1 };
+  console.log(a, b);
+lang: javascript
+options:
+  - 1 2
+  - 1 undefined
+  - undefined 2
+  - SyntaxError
+answer: 0
+hint: Destructuring can supply a default.
+explanation: |
+  **Object destructuring** pulls properties into variables by name. `a` gets `1`; the object has no `b`, so the **default** `2` is used. A default applies only when the value is `undefined`; a property set to `null` would keep `null`.
+learn: /learn/javascript
+author: shubhamvyas26

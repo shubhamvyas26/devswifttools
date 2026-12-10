@@ -1,0 +1,19 @@
+id: includes-vs-indexof-nan
+category: javascript
+difficulty: medium
+type: output
+question: What does this code print?
+code: |
+  console.log([NaN].includes(NaN), [NaN].indexOf(NaN));
+lang: javascript
+options:
+  - true 0
+  - true -1
+  - false -1
+  - false 0
+answer: 1
+hint: The two methods compare differently.
+explanation: |
+  `indexOf` uses strict equality, and `NaN !== NaN`, so it never finds `NaN` and returns `-1`. `includes` uses the **SameValueZero** algorithm, which treats `NaN` as equal to `NaN`, so it returns `true`. Prefer `includes` for membership tests.
+learn: /learn/javascript
+author: shubhamvyas26

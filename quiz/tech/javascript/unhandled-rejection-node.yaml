@@ -1,0 +1,16 @@
+id: unhandled-rejection-node
+category: javascript
+difficulty: medium
+type: choice
+question: In current Node.js, what happens by default when a promise rejects and nothing handles it?
+options:
+  - Nothing
+  - A warning is printed and the process keeps running
+  - The process exits with an error
+  - The promise retries
+answer: 2
+hint: The default changed in Node 15.
+explanation: |
+  Since **Node.js 15**, the default `--unhandled-rejections=throw` mode turns an unhandled rejection into an uncaught exception, so the **process crashes** with a non-zero exit code. Always `await` promises inside `try/catch` or attach `.catch()`, and log failures at the top level.
+learn: /learn/javascript
+author: shubhamvyas26

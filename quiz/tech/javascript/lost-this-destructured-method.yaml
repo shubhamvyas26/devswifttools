@@ -1,0 +1,26 @@
+id: lost-this-destructured-method
+category: javascript
+difficulty: hard
+type: bug
+question: This throws "Cannot read properties of undefined". Why?
+code: |
+  const user = {
+    name: "Ada",
+    greet() {
+      return "Hi " + this.name;
+    },
+  };
+  const { greet } = user;
+  console.log(greet());
+lang: javascript
+options:
+  - Methods cannot be destructured
+  - Calling `greet()` on its own leaves `this` undefined, because `this` depends on how a function is called
+  - "`name` must be declared with `let`"
+  - The shorthand method syntax is invalid
+answer: 1
+hint: What is to the left of the dot when `greet` is called?
+explanation: |
+  `this` is set by the **call site**, not where the method is defined. `user.greet()` sets `this` to `user`, but a bare `greet()` call has no receiver, so in strict mode (modules and classes) `this` is `undefined` and reading `this.name` throws. Use `user.greet()`, `user.greet.bind(user)`, or an arrow function that closes over `user`.
+learn: /learn/javascript
+author: shubhamvyas26

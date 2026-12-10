@@ -1,0 +1,24 @@
+id: foreach-async
+category: javascript
+difficulty: medium
+type: bug
+question: '"done" is logged before any file is saved. What is wrong?'
+code: |
+  async function saveAll(files) {
+    files.forEach(async (f) => {
+      await save(f);
+    });
+    console.log("done");
+  }
+lang: javascript
+options:
+  - "`save` is not awaited"
+  - "`forEach` ignores the promises the async callback returns, so nothing waits for them"
+  - "`async` arrow functions are not allowed"
+  - "`files` must be a `Set`"
+answer: 1
+hint: What does `forEach` do with its callback's return value?
+explanation: |
+  `forEach` calls the async callback and **throws away the promise** it returns, so `saveAll` carries on and logs "done" straight away. Use `for (const f of files) await save(f);` to save one at a time, or `await Promise.all(files.map(save));` to save in parallel.
+learn: /learn/javascript
+author: shubhamvyas26

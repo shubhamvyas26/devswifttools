@@ -1,0 +1,19 @@
+id: typeof-null
+category: javascript
+difficulty: easy
+type: output
+question: What does this code print?
+code: |
+  console.log(typeof null);
+lang: javascript
+options:
+  - "null"
+  - object
+  - undefined
+  - number
+answer: 1
+hint: A famous bug from the first version of JavaScript.
+explanation: |
+  `typeof null` is `"object"`. It is a bug from JavaScript's first implementation that can never be fixed without breaking the web. To test for null, compare directly: `value === null`. To test for a real object, use `value !== null && typeof value === "object"`.
+learn: /learn/javascript
+author: shubhamvyas26

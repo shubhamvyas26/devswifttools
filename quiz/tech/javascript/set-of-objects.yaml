@@ -1,0 +1,20 @@
+id: set-of-objects
+category: javascript
+difficulty: hard
+type: output
+question: What does this code print?
+code: |
+  const s = new Set([{ id: 1 }, { id: 1 }, "1", 1]);
+  console.log(s.size);
+lang: javascript
+options:
+  - "1"
+  - "2"
+  - "3"
+  - "4"
+answer: 3
+hint: How does a `Set` decide two values are the same?
+explanation: |
+  A `Set` compares with **SameValueZero**: objects are equal only if they are the **same reference**, so two separate `{ id: 1 }` literals are both kept, and the string `"1"` differs from the number `1`. All four values stay: size `4`. To dedupe objects by a field, key a `Map` by that field.
+learn: /learn/javascript
+author: shubhamvyas26

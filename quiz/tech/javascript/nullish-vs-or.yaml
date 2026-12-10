@@ -1,0 +1,19 @@
+id: nullish-vs-or
+category: javascript
+difficulty: easy
+type: output
+question: What does this code print?
+code: |
+  console.log(0 ?? 5, 0 || 5);
+lang: javascript
+options:
+  - 5 5
+  - 0 5
+  - 0 0
+  - 5 0
+answer: 1
+hint: One operator cares about falsy, the other about null and undefined.
+explanation: |
+  `??` (nullish coalescing) uses the right side only when the left is `null` or `undefined`, so `0 ?? 5` keeps `0`. `||` uses the right side for any **falsy** value, and `0` is falsy, so `0 || 5` is `5`. Use `??` for defaults when `0` or `""` are valid values.
+learn: /learn/javascript
+author: shubhamvyas26

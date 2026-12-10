@@ -1,0 +1,26 @@
+id: return-without-await
+category: javascript
+difficulty: hard
+type: bug
+question: When `fetchUser` rejects, the `catch` block never runs. Why?
+code: |
+  async function getUser(id) {
+    try {
+      return fetchUser(id);
+    } catch (err) {
+      console.error("lookup failed", err);
+      return null;
+    }
+  }
+lang: javascript
+options:
+  - "`try/catch` does not work in async functions"
+  - The promise is returned without `await`, so it rejects after the `try` block has already finished
+  - "`fetchUser` must be declared `async`"
+  - "`console.error` throws"
+answer: 1
+hint: When does the rejection happen relative to leaving the `try`?
+explanation: |
+  `return fetchUser(id)` hands the pending promise back immediately and leaves the `try` block. The rejection happens later, outside it, so `catch` never sees it and the caller gets the rejection. Write `return await fetchUser(id);` inside `try` so the error is caught where you expect.
+learn: /learn/javascript
+author: shubhamvyas26

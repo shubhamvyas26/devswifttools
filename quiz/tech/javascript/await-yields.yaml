@@ -1,0 +1,25 @@
+id: await-yields
+category: javascript
+difficulty: hard
+type: output
+question: What does this code print?
+code: |
+  async function f() {
+    console.log(1);
+    await null;
+    console.log(2);
+  }
+  f();
+  console.log(3);
+lang: javascript
+options:
+  - 1 2 3
+  - 1 3 2
+  - 3 1 2
+  - 1 2 then 3 after a delay
+answer: 1
+hint: An async function runs synchronously until its first `await`.
+explanation: |
+  Calling `f()` runs its body **synchronously** up to the first `await`, printing `1`. `await` always pauses, even on a non-promise, and schedules the rest as a microtask. Control returns to the caller, which prints `3`; then the microtask resumes `f` and prints `2`.
+learn: /learn/javascript
+author: shubhamvyas26

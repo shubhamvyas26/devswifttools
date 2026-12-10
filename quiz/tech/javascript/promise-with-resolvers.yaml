@@ -1,0 +1,16 @@
+id: promise-with-resolvers
+category: javascript
+difficulty: hard
+type: choice
+question: What does `Promise.withResolvers()` return?
+options:
+  - A promise that is already resolved
+  - An object with `promise`, `resolve` and `reject`
+  - An array of two promises
+  - A function that creates promises
+answer: 1
+hint: It replaces a common pattern of capturing `resolve` outside the executor.
+explanation: |
+  `Promise.withResolvers()` (ES2024) returns `{ promise, resolve, reject }`, so you can settle the promise from outside without the old trick of copying `resolve` out of the `new Promise((res, rej) => ...)` executor. It suits event-based code such as waiting for a stream's `end` event.
+learn: /learn/javascript
+author: shubhamvyas26

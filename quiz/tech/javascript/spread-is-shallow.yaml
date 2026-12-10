@@ -1,0 +1,22 @@
+id: spread-is-shallow
+category: javascript
+difficulty: medium
+type: output
+question: What does this code print?
+code: |
+  const a = { n: { v: 1 } };
+  const b = { ...a };
+  b.n.v = 2;
+  console.log(a.n.v);
+lang: javascript
+options:
+  - "1"
+  - "2"
+  - undefined
+  - TypeError
+answer: 1
+hint: How deep does spread copy?
+explanation: |
+  Object spread makes a **shallow copy**: `b` is a new object, but `b.n` points to the **same** nested object as `a.n`. Changing `b.n.v` changes it for both, so it prints `2`. Use `structuredClone(a)` for a deep copy.
+learn: /learn/javascript
+author: shubhamvyas26

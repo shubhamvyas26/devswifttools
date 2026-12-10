@@ -1,0 +1,19 @@
+id: object-key-order
+category: javascript
+difficulty: medium
+type: output
+question: What does this code print?
+code: |
+  console.log(Object.keys({ b: 1, 2: 1, a: 1, 1: 1 }).join());
+lang: javascript
+options:
+  - b,2,a,1
+  - 1,2,b,a
+  - a,b,1,2
+  - 1,2,a,b
+answer: 1
+hint: Integer-like keys are special.
+explanation: |
+  Object property order is specified: **integer-like keys first**, in ascending numeric order, then string keys in **insertion order**. So the keys are `1,2,b,a`. If you need arbitrary keys in insertion order, use a `Map`.
+learn: /learn/javascript
+author: shubhamvyas26

@@ -1,0 +1,16 @@
+id: structured-clone
+category: javascript
+difficulty: medium
+type: choice
+question: Which built-in makes a deep copy of an object, including nested objects, `Map`s and `Date`s?
+options:
+  - "`Object.assign({}, obj)`"
+  - "`{ ...obj }`"
+  - "`structuredClone(obj)`"
+  - "`Object.copy(obj)`"
+answer: 2
+hint: It is a global function in browsers and Node.js 17+.
+explanation: |
+  `structuredClone` makes a **deep copy** using the structured clone algorithm, so it handles nested objects, `Map`, `Set`, `Date`, typed arrays and even circular references. Spread and `Object.assign` are **shallow**. It cannot clone functions or class instances' prototypes.
+learn: /learn/javascript
+author: shubhamvyas26

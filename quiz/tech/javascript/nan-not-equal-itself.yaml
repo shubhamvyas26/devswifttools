@@ -1,0 +1,19 @@
+id: nan-not-equal-itself
+category: javascript
+difficulty: easy
+type: output
+question: What does this code print?
+code: |
+  console.log(NaN === NaN, Number.isNaN(NaN));
+lang: javascript
+options:
+  - true true
+  - false true
+  - false false
+  - true false
+answer: 1
+hint: NaN is the only value not equal to itself.
+explanation: |
+  `NaN` ("not a number") is the only JavaScript value that is **not equal to itself**, as the IEEE 754 standard requires, so `NaN === NaN` is `false`. Use `Number.isNaN(x)` to test for it. Avoid the global `isNaN`, which converts its argument first, so `isNaN("hello")` is `true`.
+learn: /learn/javascript
+author: shubhamvyas26

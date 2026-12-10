@@ -1,0 +1,19 @@
+id: plus-vs-minus-strings
+category: javascript
+difficulty: easy
+type: output
+question: What does this code print?
+code: |
+  console.log("5" + 3, "5" - 3);
+lang: javascript
+options:
+  - 8 2
+  - 53 2
+  - 53 NaN
+  - 8 NaN
+answer: 1
+hint: "`+` has two jobs; `-` has one."
+explanation: |
+  `+` with a string on either side means **concatenation**, so `"5" + 3` is `"53"`. `-` only works on numbers, so JavaScript converts `"5"` to `5` and gives `2`. Convert explicitly with `Number(x)` when you mean arithmetic.
+learn: /learn/javascript
+author: shubhamvyas26

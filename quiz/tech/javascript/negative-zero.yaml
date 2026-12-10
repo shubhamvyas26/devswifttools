@@ -1,0 +1,19 @@
+id: negative-zero
+category: javascript
+difficulty: hard
+type: output
+question: What does this code print?
+code: |
+  console.log(-0 === 0, Object.is(-0, 0), Object.is(NaN, NaN));
+lang: javascript
+options:
+  - true true true
+  - true false true
+  - false false true
+  - true false false
+answer: 1
+hint: "`Object.is` is stricter than `===` in two cases."
+explanation: |
+  `===` treats `-0` and `0` as equal and `NaN` as unequal to itself. `Object.is` uses **SameValue**, which differs in exactly those two cases: `-0` and `0` are different, and `NaN` equals `NaN`. Result: `true false true`. React uses `Object.is` to decide whether state changed.
+learn: /learn/javascript
+author: shubhamvyas26

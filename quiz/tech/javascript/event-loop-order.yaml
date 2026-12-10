@@ -1,0 +1,22 @@
+id: event-loop-order
+category: javascript
+difficulty: medium
+type: output
+question: What does this code print?
+code: |
+  console.log("a");
+  setTimeout(() => console.log("b"));
+  Promise.resolve().then(() => console.log("c"));
+  console.log("d");
+lang: javascript
+options:
+  - a b c d
+  - a d c b
+  - a d b c
+  - a c d b
+answer: 1
+hint: Microtasks run before the next task.
+explanation: |
+  Synchronous code runs first: `a`, `d`. Then the **microtask** queue (promise callbacks) is emptied, printing `c`. Only then does the event loop take the next **task**, the `setTimeout` callback, printing `b`. So: `a d c b`.
+learn: /learn/javascript
+author: shubhamvyas26

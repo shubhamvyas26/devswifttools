@@ -1,0 +1,19 @@
+id: default-sort-is-string
+category: javascript
+difficulty: medium
+type: output
+question: What does this code print?
+code: |
+  console.log([10, 9, 1].sort().join());
+lang: javascript
+options:
+  - 1,9,10
+  - 1,10,9
+  - 10,9,1
+  - 9,10,1
+answer: 1
+hint: What does `sort` compare by default?
+explanation: |
+  Without a compare function, `sort` converts elements to **strings** and sorts them by UTF-16 code units, so `"10"` comes before `"9"`. Result: `1,10,9`. To sort numbers, pass a comparator: `.sort((a, b) => a - b)`.
+learn: /learn/javascript
+author: shubhamvyas26

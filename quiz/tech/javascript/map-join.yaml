@@ -1,0 +1,19 @@
+id: map-join
+category: javascript
+difficulty: easy
+type: output
+question: What does this code print?
+code: |
+  console.log([1, 2, 3].map(x => x * 2).join());
+lang: javascript
+options:
+  - 2,4,6
+  - 2 4 6
+  - "[2, 4, 6]"
+  - 1,2,3
+answer: 0
+hint: "`join` with no argument uses a comma."
+explanation: |
+  `map` returns a **new array** with the callback applied to every element: `[2, 4, 6]`. `join()` with no separator joins with commas and no spaces, giving `2,4,6`. The original array is unchanged.
+learn: /learn/javascript
+author: shubhamvyas26

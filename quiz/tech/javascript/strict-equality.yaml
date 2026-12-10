@@ -1,0 +1,16 @@
+id: strict-equality
+category: javascript
+difficulty: easy
+type: choice
+question: What is `0 === "0"`?
+options:
+  - "true"
+  - "false"
+  - TypeError
+  - undefined
+answer: 1
+hint: "`===` never converts types."
+explanation: |
+  The strict equality operator `===` compares **type and value** without converting either side, and a number is never equal to a string, so the result is `false`. The loose `0 == "0"` is `true` because `==` converts the string to a number first. Prefer `===` to avoid such surprises.
+learn: /learn/javascript
+author: shubhamvyas26

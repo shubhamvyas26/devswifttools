@@ -1,0 +1,19 @@
+id: primitive-instanceof
+category: javascript
+difficulty: hard
+type: output
+question: What does this code print?
+code: |
+  console.log("a" instanceof String, new String("a") instanceof String, typeof new String("a"));
+lang: javascript
+options:
+  - true true string
+  - false true object
+  - false false string
+  - true false object
+answer: 1
+hint: Primitives are not objects.
+explanation: |
+  A string literal is a **primitive**, not an object, so `instanceof` returns `false`; `instanceof` walks an object's prototype chain and primitives have none of their own. `new String("a")` creates a wrapper **object** (`typeof` is `"object"`), which is why wrapper constructors are almost never used.
+learn: /learn/javascript
+author: shubhamvyas26

@@ -1,0 +1,20 @@
+id: sparse-array-map
+category: javascript
+difficulty: hard
+type: output
+question: What does this code print?
+code: |
+  const a = [1, , 3];
+  console.log(a.length, a.map(x => x * 2).join());
+lang: javascript
+options:
+  - 2 2,6
+  - 3 2,NaN,6
+  - 3 2,,6
+  - 3 2,0,6
+answer: 2
+hint: A hole is not the same as `undefined`.
+explanation: |
+  `[1, , 3]` is a **sparse array** with length 3 and a hole at index 1. `map` **skips holes** and keeps them in the result, and `join` turns a hole into an empty string, so it prints `3 2,,6`. `Array.from(a)` or spreading turns holes into real `undefined` values.
+learn: /learn/javascript
+author: shubhamvyas26

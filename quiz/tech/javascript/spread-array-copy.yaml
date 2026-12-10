@@ -1,0 +1,21 @@
+id: spread-array-copy
+category: javascript
+difficulty: easy
+type: output
+question: What does this code print?
+code: |
+  const a = [1, 2];
+  const b = [...a, 3];
+  console.log(a.length, b.length);
+lang: javascript
+options:
+  - 2 3
+  - 3 3
+  - 2 2
+  - 3 2
+answer: 0
+hint: Spread builds a new array.
+explanation: |
+  The **spread** syntax `...a` copies `a`'s elements into a new array literal, so `b` is `[1, 2, 3]` and `a` is untouched: it prints `2 3`. The copy is shallow: if the elements were objects, both arrays would share them.
+learn: /learn/javascript
+author: shubhamvyas26

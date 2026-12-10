@@ -1,0 +1,20 @@
+id: template-literal
+category: javascript
+difficulty: easy
+type: output
+question: What does this code print?
+code: |
+  const n = 2;
+  console.log(`${n} + ${n} = ${n + n}`);
+lang: javascript
+options:
+  - 2 + 2 = 4
+  - ${n} + ${n} = ${n + n}
+  - 2 + 2 = 22
+  - n + n = 4
+answer: 0
+hint: Backticks make a template literal.
+explanation: |
+  A **template literal** uses backticks and evaluates each `${...}` expression, inserting the result as a string. `n + n` is a number addition inside the placeholder, so the output is `2 + 2 = 4`. Single or double quotes would print the `${}` text literally.
+learn: /learn/javascript
+author: shubhamvyas26

@@ -1,0 +1,20 @@
+id: push-returns-length
+category: javascript
+difficulty: easy
+type: output
+question: What does this code print?
+code: |
+  const a = [1, 2];
+  console.log(a.push(3));
+lang: javascript
+options:
+  - "3"
+  - "[1, 2, 3]"
+  - undefined
+  - 1,2,3
+answer: 0
+hint: "`push` returns a number."
+explanation: |
+  `Array.prototype.push` adds elements to the end of the array **in place** and returns the array's **new length**, here `3`. It does not return the array. If you want a new array without changing the old one, use spread: `[...a, 3]`.
+learn: /learn/javascript
+author: shubhamvyas26

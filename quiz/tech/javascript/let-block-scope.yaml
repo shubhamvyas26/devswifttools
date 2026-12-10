@@ -1,0 +1,16 @@
+id: let-block-scope
+category: javascript
+difficulty: easy
+type: choice
+question: How is a variable declared with `let` inside an `if` block scoped?
+options:
+  - To the whole function
+  - To the `if` block only
+  - Globally
+  - To the file
+answer: 1
+hint: Compare it with `var`.
+explanation: |
+  `let` and `const` are **block scoped**: a variable declared inside `{ ... }` exists only in that block. `var` is function scoped, so a `var` inside an `if` is visible in the whole function. Block scoping is one reason modern code uses `let` and `const` and avoids `var`.
+learn: /learn/javascript
+author: shubhamvyas26

@@ -1,0 +1,20 @@
+id: var-hoisting
+category: javascript
+difficulty: medium
+type: output
+question: What does this code print?
+code: |
+  console.log(x);
+  var x = 1;
+lang: javascript
+options:
+  - "1"
+  - undefined
+  - "ReferenceError: x is not defined"
+  - "null"
+answer: 1
+hint: The declaration moves up; the assignment does not.
+explanation: |
+  `var` declarations are **hoisted**: the variable exists from the start of its scope with the value `undefined`, and the assignment stays where it is written. So the log runs before `x = 1` and prints `undefined`. `let` and `const` are also hoisted, but reading them early throws instead.
+learn: /learn/javascript
+author: shubhamvyas26

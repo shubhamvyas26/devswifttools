@@ -1,0 +1,16 @@
+id: promise-all-vs-allsettled
+category: javascript
+difficulty: medium
+type: choice
+question: You start three requests with `Promise.all` and the second one rejects. What happens?
+options:
+  - "`Promise.all` waits for all three, then rejects"
+  - "`Promise.all` rejects as soon as the second one rejects"
+  - The rejection is ignored and you get two results
+  - The other requests are cancelled automatically
+answer: 1
+hint: Compare it with `Promise.allSettled`.
+explanation: |
+  `Promise.all` **rejects immediately** with the first rejection reason; the other promises keep running, but their results are ignored, and nothing is cancelled. Use `Promise.allSettled` to wait for every promise and get each one's status and value or reason.
+learn: /learn/javascript
+author: shubhamvyas26

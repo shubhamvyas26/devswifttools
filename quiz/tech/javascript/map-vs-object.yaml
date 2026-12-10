@@ -1,0 +1,16 @@
+id: map-vs-object
+category: javascript
+difficulty: medium
+type: choice
+question: Why use a `Map` instead of a plain object for a dictionary?
+options:
+  - Maps are always faster to create
+  - Map keys can be any value, and `size` and insertion order are built in
+  - Objects cannot hold more than 1000 keys
+  - Maps can be serialised with `JSON.stringify`
+answer: 1
+hint: Think about keys that are not strings.
+explanation: |
+  A **Map** accepts keys of any type (objects, numbers, functions) without converting them to strings, keeps **insertion order**, has a `size` property, and has no inherited keys like `toString` to trip over. Plain objects are still fine for fixed records. Note that `JSON.stringify(map)` gives `{}`.
+learn: /learn/javascript
+author: shubhamvyas26

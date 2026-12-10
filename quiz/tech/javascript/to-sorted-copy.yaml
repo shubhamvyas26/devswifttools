@@ -1,0 +1,21 @@
+id: to-sorted-copy
+category: javascript
+difficulty: medium
+type: output
+question: What does this code print?
+code: |
+  const a = [3, 1, 2];
+  const b = a.toSorted();
+  console.log(a.join(), b.join());
+lang: javascript
+options:
+  - 1,2,3 1,2,3
+  - 3,1,2 1,2,3
+  - 3,1,2 3,1,2
+  - TypeError
+answer: 1
+hint: The "to" methods do not mutate.
+explanation: |
+  `toSorted` (ES2023) returns a **sorted copy** and leaves the original alone, unlike `sort`, which sorts in place. Its siblings are `toReversed`, `toSpliced` and `with(index, value)`. They make immutable updates, as in React state, simpler.
+learn: /learn/javascript
+author: shubhamvyas26

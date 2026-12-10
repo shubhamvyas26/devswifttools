@@ -1,0 +1,26 @@
+id: finally-runs-before-return
+category: javascript
+difficulty: hard
+type: output
+question: What does this code print?
+code: |
+  function f() {
+    try {
+      return "try";
+    } finally {
+      console.log("finally");
+    }
+  }
+  console.log(f());
+lang: javascript
+options:
+  - try
+  - finally try
+  - try finally
+  - finally
+answer: 1
+hint: "`finally` runs before the function actually leaves."
+explanation: |
+  The `return "try"` value is computed, then the **`finally` block runs before the function returns**, printing `finally`; then the caller logs `try`. If `finally` itself had a `return`, it would replace the original value, which is why returning from `finally` is discouraged.
+learn: /learn/javascript
+author: shubhamvyas26

@@ -1,0 +1,21 @@
+id: const-object-mutation
+category: javascript
+difficulty: easy
+type: output
+question: What does this code print?
+code: |
+  const user = { name: "Ada" };
+  user.name = "Grace";
+  console.log(user.name);
+lang: javascript
+options:
+  - Ada
+  - Grace
+  - "TypeError: Assignment to constant variable."
+  - undefined
+answer: 1
+hint: "`const` protects the binding, not the object."
+explanation: |
+  `const` means the **variable** cannot be reassigned to a different value, but the object it points to can still change, so setting `user.name` works and it prints `Grace`. `user = {}` would throw. To make the object itself read-only, use `Object.freeze(user)`.
+learn: /learn/javascript
+author: shubhamvyas26

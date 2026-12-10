@@ -1,0 +1,22 @@
+id: iterator-helpers
+category: javascript
+difficulty: hard
+type: output
+question: What does this code print?
+code: |
+  const it = [1, 2, 3, 4].values()
+    .filter(n => n % 2 === 0)
+    .map(n => n * 10);
+  console.log(it.toArray().join());
+lang: javascript
+options:
+  - 20,40
+  - 10,30
+  - "TypeError: filter is not a function"
+  - "[object Array Iterator]"
+answer: 0
+hint: ES2025 added methods to iterators.
+explanation: |
+  **Iterator helpers** (ES2025, Node.js 22+) add `map`, `filter`, `take`, `drop`, `flatMap`, `reduce`, `toArray` and more to iterators. They are **lazy**: each value flows through the chain only when consumed, here by `toArray()`. Even values 2 and 4 times 10 give `20,40`.
+learn: /learn/javascript
+author: shubhamvyas26

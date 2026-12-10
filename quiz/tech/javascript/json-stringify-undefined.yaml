@@ -1,0 +1,19 @@
+id: json-stringify-undefined
+category: javascript
+difficulty: medium
+type: output
+question: What does this code print?
+code: |
+  console.log(JSON.stringify({ a: undefined, b: 1, c: null }));
+lang: javascript
+options:
+  - '{"a":undefined,"b":1,"c":null}'
+  - '{"b":1,"c":null}'
+  - '{"a":null,"b":1,"c":null}'
+  - '{"b":1}'
+answer: 1
+hint: JSON has no `undefined`.
+explanation: |
+  JSON has no `undefined`, so `JSON.stringify` **drops properties whose value is `undefined`** (and functions and symbols). `null` is valid JSON and is kept. Result: `{"b":1,"c":null}`. Inside arrays, `undefined` becomes `null` instead.
+learn: /learn/javascript
+author: shubhamvyas26
