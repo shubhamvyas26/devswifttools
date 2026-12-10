@@ -1,0 +1,16 @@
+id: oom-killer
+category: os-concurrency
+difficulty: hard
+type: choice
+question: A container is suddenly killed with exit code 137 and no error in the logs. What is the likely cause?
+options:
+  - A segfault
+  - It exceeded its memory limit and the kernel's OOM killer sent SIGKILL
+  - A network timeout
+  - A failed health check returns 137
+answer: 1
+hint: 137 = 128 + 9.
+explanation: |
+  Exit code **137** means the process died from signal 9, **SIGKILL**. In containers this is usually the **OOM killer** enforcing the cgroup memory limit, and because SIGKILL cannot be caught, the app logs nothing. Check `dmesg` or the orchestrator's events, and raise the limit or reduce memory use.
+learn: /learn/os
+author: shubhamvyas26

@@ -1,0 +1,16 @@
+id: goroutine-vs-thread
+category: os-concurrency
+difficulty: medium
+type: choice
+question: Why can a Go program run hundreds of thousands of goroutines but not that many OS threads?
+options:
+  - Goroutines do not use memory
+  - Goroutines start with small growable stacks and are multiplexed onto a few OS threads by the Go runtime
+  - The OS has a special goroutine mode
+  - Goroutines run one at a time
+answer: 1
+hint: M:N scheduling.
+explanation: |
+  Goroutines start with a stack of a few kilobytes that **grows** as needed, while OS threads usually reserve megabytes. The Go runtime **schedules goroutines onto a small number of OS threads** (its M:N model with Ps for each GOMAXPROCS), so switching between them is cheap and does not need the kernel.
+learn: /learn/os
+author: shubhamvyas26

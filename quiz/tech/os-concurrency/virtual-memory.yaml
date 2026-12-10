@@ -1,0 +1,16 @@
+id: virtual-memory
+category: os-concurrency
+difficulty: easy
+type: choice
+question: What does virtual memory give each process?
+options:
+  - Faster RAM
+  - Its own address space that the OS maps to physical memory
+  - Unlimited memory
+  - A swap file only
+answer: 1
+hint: Each process thinks it has memory to itself.
+explanation: |
+  With **virtual memory**, each process sees a private address space; the CPU's MMU translates virtual addresses to physical frames using **page tables** managed by the OS. This isolates processes, lets memory be shared or swapped, and allows address spaces larger than physical RAM.
+learn: /learn/os
+author: shubhamvyas26

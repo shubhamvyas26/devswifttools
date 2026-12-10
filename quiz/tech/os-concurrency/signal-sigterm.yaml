@@ -1,0 +1,16 @@
+id: signal-sigterm
+category: os-concurrency
+difficulty: easy
+type: choice
+question: What is the difference between SIGTERM and SIGKILL?
+options:
+  - None
+  - SIGTERM asks a process to exit and can be handled; SIGKILL ends it immediately and cannot be caught
+  - SIGKILL can be ignored
+  - SIGTERM restarts the process
+answer: 1
+hint: One is polite.
+explanation: |
+  **SIGTERM** is a request to terminate: the process can catch it to finish requests, flush data and exit cleanly. **SIGKILL** cannot be caught or ignored; the kernel stops the process at once. Orchestrators like Kubernetes send SIGTERM, wait a grace period, then SIGKILL.
+learn: /learn/os
+author: shubhamvyas26

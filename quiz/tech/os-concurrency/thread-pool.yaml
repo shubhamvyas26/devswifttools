@@ -1,0 +1,16 @@
+id: thread-pool
+category: os-concurrency
+difficulty: medium
+type: choice
+question: Why use a thread pool instead of creating a new thread for every task?
+options:
+  - Threads cannot be created at run time
+  - Creating and destroying threads is costly, and unbounded threads exhaust memory and thrash the scheduler
+  - Pools make code single-threaded
+  - Pools avoid locks
+answer: 1
+hint: Reuse and bound.
+explanation: |
+  A **thread pool** keeps a fixed set of worker threads that pull tasks from a queue. It avoids per-task creation cost and **bounds** concurrency, so a burst of 100,000 tasks does not create 100,000 threads. In Go, a worker pool of goroutines bounds concurrency in the same way.
+learn: /learn/os
+author: shubhamvyas26

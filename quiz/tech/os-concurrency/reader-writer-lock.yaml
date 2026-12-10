@@ -1,0 +1,16 @@
+id: reader-writer-lock
+category: os-concurrency
+difficulty: medium
+type: choice
+question: When does a reader-writer lock (`sync.RWMutex`) help?
+options:
+  - When writes are frequent
+  - When reads are frequent and writes are rare, since many readers can hold it at once
+  - Always
+  - Only for files
+answer: 1
+hint: Readers do not conflict with each other.
+explanation: |
+  A **read-write lock** allows many concurrent readers or one writer. That helps read-heavy shared data such as configuration or caches. With frequent writes, or very short critical sections, its extra bookkeeping can make it slower than a plain mutex, so measure.
+learn: /learn/os
+author: shubhamvyas26

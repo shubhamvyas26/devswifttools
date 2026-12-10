@@ -1,0 +1,26 @@
+id: lock-order-deadlock
+category: os-concurrency
+difficulty: medium
+type: bug
+question: Two goroutines call `transfer(a, b)` and `transfer(b, a)` at the same time and both hang. Why?
+code: |
+  func transfer(from, to *Account, n int) {
+    from.mu.Lock()
+    defer from.mu.Unlock()
+    to.mu.Lock()
+    defer to.mu.Unlock()
+    from.balance -= n
+    to.balance += n
+  }
+lang: go
+options:
+  - "`defer` releases locks too late"
+  - "Each goroutine holds one account's lock and waits for the other's: a lock-ordering deadlock"
+  - Balances must be atomic
+  - Mutexes cannot be nested
+answer: 1
+hint: Which lock does each goroutine take first?
+explanation: |
+  Goroutine 1 locks `a` then waits for `b`; goroutine 2 locks `b` then waits for `a`: a **circular wait**. Always acquire locks in a **global order**, for example by account ID: lock the lower ID first, whichever direction the transfer goes.
+learn: /learn/os
+author: shubhamvyas26

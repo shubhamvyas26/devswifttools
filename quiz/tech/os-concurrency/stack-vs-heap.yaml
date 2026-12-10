@@ -1,0 +1,16 @@
+id: stack-vs-heap
+category: os-concurrency
+difficulty: easy
+type: choice
+question: Where are a function's local variables usually stored?
+options:
+  - On the heap
+  - On the stack
+  - On disk
+  - In the CPU cache only
+answer: 1
+hint: Each call gets a frame.
+explanation: |
+  Each function call gets a **stack frame** holding locals and return information; it is freed automatically when the function returns, which is very cheap. The **heap** holds data that must outlive the call, managed by `malloc`/`free` or a garbage collector. Go's compiler decides placement with **escape analysis**.
+learn: /learn/os
+author: shubhamvyas26

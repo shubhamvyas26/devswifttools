@@ -1,0 +1,16 @@
+id: spinlock-vs-mutex
+category: os-concurrency
+difficulty: hard
+type: choice
+question: When is a spinlock better than a sleeping mutex?
+options:
+  - Always
+  - When critical sections are extremely short and run on multiple cores, so spinning costs less than sleeping and waking
+  - On a single-core machine
+  - When the lock is held for seconds
+answer: 1
+hint: Sleeping and waking cost a context switch.
+explanation: |
+  A **spinlock** busy-waits instead of sleeping, so it avoids context-switch costs when the lock is released within nanoseconds, as in kernel code. On a single core, or for long holds, spinning just burns CPU. Many mutexes are adaptive: spin briefly, then sleep.
+learn: /learn/os
+author: shubhamvyas26

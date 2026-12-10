@@ -1,0 +1,16 @@
+id: semaphore
+category: os-concurrency
+difficulty: medium
+type: choice
+question: How does a counting semaphore differ from a mutex?
+options:
+  - It is the same
+  - It allows up to N holders at once, useful for limiting concurrent access to a pool of resources
+  - It only works between processes
+  - It cannot block
+answer: 1
+hint: Think of a parking lot with N spaces.
+explanation: |
+  A **counting semaphore** holds a count: acquire decrements it and blocks at zero, release increments it. It limits concurrency to **N**, for example 10 concurrent database connections. A mutex is like a semaphore of 1, but it also has ownership: the holder must unlock it.
+learn: /learn/os
+author: shubhamvyas26

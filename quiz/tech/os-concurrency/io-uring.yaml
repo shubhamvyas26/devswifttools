@@ -1,0 +1,16 @@
+id: io-uring
+category: os-concurrency
+difficulty: hard
+type: choice
+question: How does Linux `io_uring` differ from `epoll`?
+options:
+  - It is for GPUs
+  - "It is completion-based: programs submit I/O to a shared ring buffer and later read completions, cutting system calls"
+  - It only works with files
+  - It replaces threads
+answer: 1
+hint: Readiness versus completion.
+explanation: |
+  `epoll` tells you a descriptor is **ready**, then you make the read or write syscall yourself. **io_uring** uses ring buffers shared with the kernel: you **submit** operations and later reap **completions**, batching many I/Os with few or no system calls, and it works for files as well as sockets.
+learn: /learn/os
+author: shubhamvyas26

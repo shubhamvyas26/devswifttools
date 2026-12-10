@@ -1,0 +1,16 @@
+id: false-sharing
+category: os-concurrency
+difficulty: medium
+type: choice
+question: Two threads update different counters that sit next to each other in memory, and performance is terrible. Why?
+options:
+  - The counters overflow
+  - "False sharing: both counters are on the same cache line, which bounces between the cores"
+  - The OS locks memory
+  - Integer writes are slow
+answer: 1
+hint: Caches move data in 64-byte lines.
+explanation: |
+  CPUs keep caches coherent per **cache line** (often 64 bytes). If unrelated variables written by different cores share a line, each write invalidates the other core's copy, so the line ping-pongs. **Padding** or aligning hot fields to separate lines fixes this **false sharing**.
+learn: /learn/os
+author: shubhamvyas26

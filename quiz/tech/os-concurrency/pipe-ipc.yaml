@@ -1,0 +1,16 @@
+id: pipe-ipc
+category: os-concurrency
+difficulty: medium
+type: choice
+question: In `cat log.txt | grep error`, how does data get from `cat` to `grep`?
+options:
+  - Through a temporary file
+  - "Through a pipe: a kernel buffer connecting one process's stdout to the next one's stdin"
+  - Through shared variables
+  - Through the network
+answer: 1
+hint: The shell connects two file descriptors.
+explanation: |
+  The shell creates a **pipe**, a one-way kernel buffer, and connects `cat`'s stdout to its write end and `grep`'s stdin to its read end. Both run concurrently; if the buffer fills, the writer blocks until the reader catches up, which is built-in **backpressure**.
+learn: /learn/os
+author: shubhamvyas26

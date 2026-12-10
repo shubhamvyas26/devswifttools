@@ -1,0 +1,16 @@
+id: paging-swap
+category: os-concurrency
+difficulty: easy
+type: choice
+question: What happens when a system runs low on RAM and starts swapping heavily?
+options:
+  - It gets faster
+  - Pages are moved to disk and back, and everything slows down dramatically
+  - Programs get more memory for free
+  - The CPU cools down
+answer: 1
+hint: Disk is much slower than RAM.
+explanation: |
+  When RAM is short the OS writes less-used **pages** to swap on disk and reads them back on demand. Disk is orders of magnitude slower, so heavy swapping (**thrashing**) makes the machine crawl. On Linux, the OOM killer may end a process if memory is exhausted.
+learn: /learn/os
+author: shubhamvyas26

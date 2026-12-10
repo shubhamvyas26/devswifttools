@@ -1,0 +1,16 @@
+id: amdahls-law
+category: os-concurrency
+difficulty: hard
+type: choice
+question: A job is 90% parallelisable. According to Amdahl's law, what is the maximum speedup with unlimited cores?
+options:
+  - 90x
+  - 10x
+  - Unlimited
+  - 2x
+answer: 1
+hint: The serial 10% never gets faster.
+explanation: |
+  **Amdahl's law**: speedup = 1 / (serial + parallel / N). With a 10% serial part, as N grows the speedup approaches 1 / 0.1 = **10x**. Even with 16 cores it is only 6.4x. Shrinking the serial part matters more than adding cores.
+learn: /learn/os
+author: shubhamvyas26

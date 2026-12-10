@@ -1,0 +1,16 @@
+id: linearizability
+category: os-concurrency
+difficulty: hard
+type: choice
+question: What does it mean for a concurrent data structure to be linearizable?
+options:
+  - It runs in linear time
+  - Each operation appears to take effect instantly at some point between its start and end, consistent with real-time order
+  - Operations never overlap
+  - It uses a single lock
+answer: 1
+hint: As if it were one atomic step.
+explanation: |
+  **Linearizability** means every operation appears to happen atomically at a single instant within its call, and that order respects real time: if one operation finished before another started, it comes first. It is the strongest common correctness condition and makes concurrent objects behave like sequential ones.
+learn: /learn/os
+author: shubhamvyas26

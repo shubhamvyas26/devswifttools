@@ -1,0 +1,16 @@
+id: go-scheduler-preemption
+category: os-concurrency
+difficulty: hard
+type: choice
+question: Since Go 1.14, how can the runtime preempt a goroutine stuck in a tight loop with no function calls?
+options:
+  - It cannot
+  - Asynchronous preemption using OS signals to interrupt the thread
+  - It kills the goroutine
+  - It waits for GC
+answer: 1
+hint: Before 1.14, such loops could stall GC.
+explanation: |
+  Before Go 1.14, goroutines were only preempted at function calls, so a tight loop could block GC or other goroutines on that P. Go 1.14 added **asynchronous preemption**: the runtime sends a signal (SIGURG on Unix) to the thread, and the handler can stop the goroutine at a safe point.
+learn: /learn/os
+author: shubhamvyas26

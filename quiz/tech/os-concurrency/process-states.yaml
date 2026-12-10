@@ -1,0 +1,16 @@
+id: process-states
+category: os-concurrency
+difficulty: medium
+type: choice
+question: A thread is waiting for a disk read to finish. Which state is it in?
+options:
+  - Running
+  - Ready
+  - Blocked (waiting)
+  - Terminated
+answer: 2
+hint: It could not use the CPU even if it got it.
+explanation: |
+  A thread is **running** on a CPU, **ready** when it could run but is waiting for a CPU, or **blocked** when it is waiting for an event such as I/O or a lock. The scheduler only picks among ready threads; when the disk read completes, the thread moves from blocked to ready.
+learn: /learn/os
+author: shubhamvyas26

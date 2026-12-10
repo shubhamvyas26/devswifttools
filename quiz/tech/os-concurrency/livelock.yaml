@@ -1,0 +1,16 @@
+id: livelock
+category: os-concurrency
+difficulty: medium
+type: choice
+question: Two threads keep backing off and retrying at the same moment, so neither makes progress, though both are busy. What is this called?
+options:
+  - Deadlock
+  - Livelock
+  - Starvation
+  - Priority inversion
+answer: 1
+hint: They are not blocked, just unproductive.
+explanation: |
+  In a **livelock** threads are active, constantly changing state in response to each other, but no useful work happens, like two people repeatedly stepping aside in a corridor. Adding **randomised backoff** usually breaks the symmetry.
+learn: /learn/os
+author: shubhamvyas26

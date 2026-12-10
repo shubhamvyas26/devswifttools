@@ -1,0 +1,28 @@
+id: waitgroup-add-in-goroutine
+category: os-concurrency
+difficulty: hard
+type: bug
+question: Sometimes this prints before all workers finish. What is wrong?
+code: |
+  var wg sync.WaitGroup
+  for _, j := range jobs {
+    go func() {
+      wg.Add(1)
+      defer wg.Done()
+      process(j)
+    }()
+  }
+  wg.Wait()
+  fmt.Println("all done")
+lang: go
+options:
+  - "`defer wg.Done()` runs too early"
+  - "`wg.Add(1)` runs inside the goroutine, so `Wait` may see a zero counter before the goroutines have added"
+  - WaitGroups cannot be shared
+  - "`j` is captured incorrectly in Go 1.22+"
+answer: 1
+hint: "`Wait` returns as soon as the counter is zero."
+explanation: |
+  The goroutines may not have run `wg.Add(1)` when `main` reaches `wg.Wait()`, so the counter can still be zero and `Wait` returns immediately. Call `wg.Add(1)` **before** the `go` statement, or use `wg.Go(func() {...})` (Go 1.25+), which does both.
+learn: /learn/os
+author: shubhamvyas26

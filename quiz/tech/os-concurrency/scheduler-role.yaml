@@ -1,0 +1,16 @@
+id: scheduler-role
+category: os-concurrency
+difficulty: easy
+type: choice
+question: What does the OS scheduler decide?
+options:
+  - Which files to keep
+  - Which ready thread runs on each CPU and for how long
+  - Which programs to install
+  - The order of network packets
+answer: 1
+hint: There are more threads than cores.
+explanation: |
+  The **scheduler** picks which runnable thread gets each CPU core and when to preempt it, balancing fairness, responsiveness and throughput. Linux's default scheduler (EEVDF since 6.6) gives each thread a fair share weighted by priority.
+learn: /learn/os
+author: shubhamvyas26

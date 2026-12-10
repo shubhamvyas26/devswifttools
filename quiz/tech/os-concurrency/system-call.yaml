@@ -1,0 +1,16 @@
+id: system-call
+category: os-concurrency
+difficulty: easy
+type: choice
+question: What is a system call?
+options:
+  - A phone call to support
+  - A request from a program to the kernel for a service such as reading a file
+  - A function in the standard library only
+  - A CPU instruction for addition
+answer: 1
+hint: User space asks kernel space.
+explanation: |
+  Programs run in **user mode** and cannot touch hardware directly. A **system call** switches to kernel mode to perform privileged work such as `open`, `read`, `write`, `mmap` or `clone`, then returns. Each call has a cost, which is why buffered I/O batches writes.
+learn: /learn/os
+author: shubhamvyas26

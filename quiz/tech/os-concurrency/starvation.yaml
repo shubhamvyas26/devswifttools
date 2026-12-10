@@ -1,0 +1,16 @@
+id: starvation
+category: os-concurrency
+difficulty: medium
+type: choice
+question: A low-priority thread never gets CPU time because high-priority threads always keep it busy. What is this?
+options:
+  - Deadlock
+  - Starvation
+  - Thrashing
+  - A race condition
+answer: 1
+hint: It is ready but never chosen.
+explanation: |
+  **Starvation** is when a thread is runnable but never gets the resource it needs, here CPU time. Schedulers prevent it with **aging** (raising priority over time) or fair-share policies; fair locks prevent the same problem for lock acquisition.
+learn: /learn/os
+author: shubhamvyas26

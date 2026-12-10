@@ -1,0 +1,16 @@
+id: mutex-purpose
+category: os-concurrency
+difficulty: easy
+type: choice
+question: What does a mutex do?
+options:
+  - Speeds up threads
+  - Lets only one thread at a time enter a critical section
+  - Creates new threads
+  - Allocates memory
+answer: 1
+hint: Mutual exclusion.
+explanation: |
+  A **mutex** (mutual exclusion lock) ensures only one thread holds it at a time. Code between lock and unlock, the **critical section**, therefore runs without interference. Keep critical sections short and always unlock, typically with `defer mu.Unlock()` in Go.
+learn: /learn/os
+author: shubhamvyas26

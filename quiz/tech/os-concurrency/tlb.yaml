@@ -1,0 +1,16 @@
+id: tlb
+category: os-concurrency
+difficulty: hard
+type: choice
+question: What does the TLB do?
+options:
+  - Stores files
+  - Caches recent virtual-to-physical address translations so the CPU does not walk page tables on every access
+  - Balances load between cores
+  - Encrypts memory
+answer: 1
+hint: Translation Lookaside Buffer.
+explanation: |
+  Walking multi-level page tables for every memory access would be slow, so the CPU caches translations in the **TLB**. A TLB miss costs a page-table walk. Switching address spaces can flush it, and **huge pages** (2 MB or 1 GB) cover more memory per entry, reducing misses for large heaps.
+learn: /learn/os
+author: shubhamvyas26

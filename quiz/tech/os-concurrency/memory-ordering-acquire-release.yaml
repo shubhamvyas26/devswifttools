@@ -1,0 +1,16 @@
+id: memory-ordering-acquire-release
+category: os-concurrency
+difficulty: hard
+type: choice
+question: What do acquire and release semantics guarantee?
+options:
+  - Locks are fair
+  - Writes before a release store are visible to a thread that performs an acquire load reading that value
+  - Memory is freed
+  - Operations run in parallel
+answer: 1
+hint: They pair up across threads.
+explanation: |
+  A **release** store makes all earlier writes in that thread visible to any thread that does an **acquire** load and observes the stored value. This pairing is how a mutex unlock (release) and lock (acquire) publish data safely, and is cheaper than full sequential consistency.
+learn: /learn/os
+author: shubhamvyas26

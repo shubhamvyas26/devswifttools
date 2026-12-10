@@ -1,0 +1,16 @@
+id: futex
+category: os-concurrency
+difficulty: hard
+type: choice
+question: Why are Linux futexes efficient for implementing locks?
+options:
+  - They never block
+  - Uncontended lock and unlock happen in user space with atomics; the kernel is only involved when a thread must sleep or be woken
+  - They disable interrupts
+  - They are hardware locks
+answer: 1
+hint: Fast Userspace muTEX.
+explanation: |
+  A **futex** is a memory word plus a kernel wait queue. Acquiring an uncontended lock is a single atomic instruction with **no system call**. Only under contention does a thread call `futex_wait` to sleep, and the unlocker calls `futex_wake`. glibc's pthread mutexes and Go's runtime locks on Linux use futexes.
+learn: /learn/os
+author: shubhamvyas26

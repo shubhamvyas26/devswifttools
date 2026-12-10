@@ -1,0 +1,16 @@
+id: context-switch
+category: os-concurrency
+difficulty: easy
+type: choice
+question: What is a context switch?
+options:
+  - Changing the screen
+  - The CPU saving one thread's state and loading another's so it can run
+  - Switching programming languages
+  - Restarting the computer
+answer: 1
+hint: Registers get saved and restored.
+explanation: |
+  A **context switch** saves the registers, program counter and other state of the running thread and restores another's. Switching between processes also changes the address space, which flushes some caches. Switches cost microseconds, so too many threads waste CPU time.
+learn: /learn/os
+author: shubhamvyas26

@@ -1,0 +1,16 @@
+id: process-vs-thread
+category: os-concurrency
+difficulty: easy
+type: choice
+question: What is the main difference between a process and a thread?
+options:
+  - Threads are slower
+  - Threads in one process share its memory; processes have separate address spaces
+  - Processes cannot run in parallel
+  - There is no difference
+answer: 1
+hint: What do they share?
+explanation: |
+  A **process** has its own address space, file descriptors and resources. **Threads** are units of execution inside a process that share its memory, which makes communication cheap but means bugs in one thread can corrupt data used by others. Processes are isolated from each other by the OS.
+learn: /learn/os
+author: shubhamvyas26

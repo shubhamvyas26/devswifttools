@@ -1,0 +1,16 @@
+id: condition-variable
+category: os-concurrency
+difficulty: medium
+type: choice
+question: What is a condition variable used for?
+options:
+  - Storing configuration
+  - Letting threads sleep until another thread signals that some condition may now be true
+  - Counting threads
+  - Allocating memory
+answer: 1
+hint: Waiting without busy looping.
+explanation: |
+  A **condition variable** works with a mutex: a thread waits (releasing the lock while asleep) until another signals it. Always re-check the condition in a loop after waking because of **spurious wakeups** and races. In Go, `sync.Cond` exists, but channels usually express this more clearly.
+learn: /learn/os
+author: shubhamvyas26

@@ -1,0 +1,16 @@
+id: file-descriptor
+category: os-concurrency
+difficulty: easy
+type: choice
+question: On Unix, what is a file descriptor?
+options:
+  - The file's name
+  - A small integer a process uses to refer to an open file, socket or pipe
+  - The file's permissions
+  - A backup copy
+answer: 1
+hint: 0, 1 and 2 are already taken.
+explanation: |
+  A **file descriptor** is an index into the process's table of open files. 0 is stdin, 1 stdout and 2 stderr; `open` and `socket` return new ones. Processes have a limit (`ulimit -n`), so leaking descriptors eventually causes "too many open files".
+learn: /learn/os
+author: shubhamvyas26

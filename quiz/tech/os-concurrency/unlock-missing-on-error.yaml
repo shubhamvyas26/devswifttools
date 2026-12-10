@@ -1,0 +1,27 @@
+id: unlock-missing-on-error
+category: os-concurrency
+difficulty: medium
+type: bug
+question: Occasionally the whole service hangs. What is wrong with this function?
+code: |
+  func (s *Store) Get(k string) (string, error) {
+    s.mu.Lock()
+    v, ok := s.m[k]
+    if !ok {
+      return "", ErrNotFound
+    }
+    s.mu.Unlock()
+    return v, nil
+  }
+lang: go
+options:
+  - Maps cannot be read under a lock
+  - The early return leaves the mutex locked, so every later caller blocks forever
+  - "`ErrNotFound` must be wrapped"
+  - The lock should be an RWMutex
+answer: 1
+hint: Follow the not-found path.
+explanation: |
+  When the key is missing, the function returns **without unlocking**, so the next `Lock` waits forever. Use `s.mu.Lock(); defer s.mu.Unlock()` right after locking, so every return path releases it, including panics.
+learn: /learn/os
+author: shubhamvyas26

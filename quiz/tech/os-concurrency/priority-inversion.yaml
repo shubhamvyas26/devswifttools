@@ -1,0 +1,16 @@
+id: priority-inversion
+category: os-concurrency
+difficulty: medium
+type: choice
+question: A high-priority task waits for a lock held by a low-priority task, which is preempted by a medium-priority task. What is this, and the classic fix?
+options:
+  - Deadlock; restart
+  - Priority inversion; priority inheritance
+  - Starvation; more CPUs
+  - Thrashing; more RAM
+answer: 1
+hint: The Mars Pathfinder bug.
+explanation: |
+  In **priority inversion**, the medium task indirectly blocks the high one by starving the lock holder. With **priority inheritance**, the low-priority holder temporarily gets the waiter's high priority so it can finish and release the lock. It famously caused resets on the Mars Pathfinder lander in 1997.
+learn: /learn/os
+author: shubhamvyas26

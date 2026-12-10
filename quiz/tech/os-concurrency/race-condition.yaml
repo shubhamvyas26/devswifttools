@@ -1,0 +1,16 @@
+id: race-condition
+category: os-concurrency
+difficulty: easy
+type: choice
+question: What is a race condition?
+options:
+  - A slow program
+  - A bug where the result depends on the unpredictable timing of threads accessing shared data
+  - Two programs racing for the CPU fairly
+  - A network timeout
+answer: 1
+hint: Outcome depends on who gets there first.
+explanation: |
+  A **race condition** occurs when correctness depends on the interleaving of concurrent operations, typically unsynchronised access to shared data with at least one write. It may only show up rarely under load, which makes it hard to reproduce. Locks, atomics or message passing prevent it.
+learn: /learn/os
+author: shubhamvyas26

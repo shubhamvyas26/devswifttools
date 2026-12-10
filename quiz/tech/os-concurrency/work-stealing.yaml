@@ -1,0 +1,16 @@
+id: work-stealing
+category: os-concurrency
+difficulty: hard
+type: choice
+question: How does a work-stealing scheduler (Go's runtime, Java's ForkJoinPool) balance load?
+options:
+  - A central queue all threads share
+  - Each worker has its own run queue, and idle workers steal tasks from others' queues
+  - Tasks are assigned randomly once
+  - The OS moves tasks
+answer: 1
+hint: Local queues first, then steal.
+explanation: |
+  Each processor keeps a **local run queue**, which avoids contention on a single shared queue. When one runs dry, it **steals** about half of another's queue. That keeps all cores busy with little coordination, which is why Go scales well with many goroutines.
+learn: /learn/os
+author: shubhamvyas26

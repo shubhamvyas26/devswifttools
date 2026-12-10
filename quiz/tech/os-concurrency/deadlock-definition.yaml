@@ -1,0 +1,16 @@
+id: deadlock-definition
+category: os-concurrency
+difficulty: easy
+type: choice
+question: What is a deadlock?
+options:
+  - A program that crashed
+  - Threads each waiting for a resource another holds, so none can ever proceed
+  - A slow lock
+  - A lock that is never used
+answer: 1
+hint: Everyone waits forever.
+explanation: |
+  A **deadlock** is a cycle of waiting: thread A holds lock 1 and wants lock 2 while B holds 2 and wants 1. Neither can continue. It requires mutual exclusion, hold-and-wait, no preemption and circular wait; breaking any one condition, such as always locking in the same order, prevents it.
+learn: /learn/os
+author: shubhamvyas26

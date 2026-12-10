@@ -1,0 +1,16 @@
+id: golang-race-detector
+category: os-concurrency
+difficulty: hard
+type: choice
+question: What does `go test -race` actually detect?
+options:
+  - All deadlocks
+  - Data races that occur during the run, by tracking memory accesses and happens-before relationships
+  - Slow code
+  - Goroutine leaks
+answer: 1
+hint: It only sees what happens while it runs.
+explanation: |
+  The **race detector** (built on ThreadSanitizer) instruments memory accesses and reports two accesses to the same location from different goroutines, at least one a write, with no happens-before relation. It finds races only on code paths that actually run, adds a 2-20x slowdown, and does not find deadlocks.
+learn: /learn/os
+author: shubhamvyas26

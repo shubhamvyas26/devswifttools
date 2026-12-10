@@ -1,0 +1,16 @@
+id: numa
+category: os-concurrency
+difficulty: hard
+type: choice
+question: On a NUMA server, why can the same program be slower when its threads run on a different socket from its memory?
+options:
+  - NUMA disables caches
+  - Each socket has local memory; accessing another socket's memory goes over an interconnect with higher latency
+  - NUMA only allows one thread
+  - The OS encrypts remote memory
+answer: 1
+hint: Non-Uniform Memory Access.
+explanation: |
+  In **NUMA** systems each CPU socket has its own memory controller and RAM. Local access is fast; **remote** access crosses the interconnect and is noticeably slower. OSes try to allocate memory near the thread using it, and tools like `numactl` pin processes and memory together.
+learn: /learn/os
+author: shubhamvyas26

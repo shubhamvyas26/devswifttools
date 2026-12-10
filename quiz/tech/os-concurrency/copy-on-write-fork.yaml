@@ -1,0 +1,16 @@
+id: copy-on-write-fork
+category: os-concurrency
+difficulty: medium
+type: choice
+question: After `fork()`, why doesn't the OS copy the whole parent memory immediately?
+options:
+  - It does copy everything
+  - "It uses copy-on-write: pages are shared until either process writes to them"
+  - Children have no memory
+  - Memory is copied to disk
+answer: 1
+hint: Only copy what changes.
+explanation: |
+  With **copy-on-write**, parent and child share the same physical pages marked read-only; a write triggers a page fault and only that page is copied. `fork` is therefore fast, and a `fork` followed by `exec` copies almost nothing. Redis uses it for background snapshots.
+learn: /learn/os
+author: shubhamvyas26

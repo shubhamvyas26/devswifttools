@@ -1,0 +1,16 @@
+id: cpu-bound-vs-io-bound
+category: os-concurrency
+difficulty: easy
+type: choice
+question: A program spends most of its time waiting for network responses. It is...
+options:
+  - CPU-bound
+  - I/O-bound
+  - Memory-bound
+  - GPU-bound
+answer: 1
+hint: What is the bottleneck?
+explanation: |
+  An **I/O-bound** program is limited by waiting on disks or networks, so more CPUs barely help; overlapping waits with async I/O or more goroutines does. A **CPU-bound** program is limited by computation, so it benefits from parallelism across cores.
+learn: /learn/os
+author: shubhamvyas26

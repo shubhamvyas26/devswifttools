@@ -1,0 +1,24 @@
+id: channel-close-by-receiver
+category: os-concurrency
+difficulty: hard
+type: bug
+question: This occasionally panics with "send on closed channel". Why?
+code: |
+  results := make(chan int)
+  for i := range 3 {
+    go func() { results <- work(i) }()
+  }
+  fmt.Println(<-results)
+  close(results)
+lang: go
+options:
+  - "`range 3` is invalid"
+  - The receiver closes the channel while other senders may still send on it
+  - Unbuffered channels cannot be closed
+  - "`work` must return an error"
+answer: 1
+hint: Who should close a channel?
+explanation: |
+  After reading one result, the receiver closes `results`, but two goroutines may still be about to send, and **sending on a closed channel panics**. Only the sender side should close, after all sends finish, for example with a WaitGroup. Here, not closing at all and using a buffered channel (`make(chan int, 3)`) avoids the leak too.
+learn: /learn/os
+author: shubhamvyas26

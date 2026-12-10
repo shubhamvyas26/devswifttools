@@ -1,0 +1,16 @@
+id: kernel-role
+category: os-concurrency
+difficulty: easy
+type: choice
+question: What does an operating system kernel do?
+options:
+  - Renders web pages
+  - Manages hardware and resources such as CPU time, memory and devices for programs
+  - Compiles code
+  - Stores files in the cloud
+answer: 1
+hint: It sits between programs and hardware.
+explanation: |
+  The **kernel** is the core of the OS: it schedules processes on CPUs, manages memory, handles devices and file systems, and enforces isolation and permissions. Programs ask it for services through **system calls** such as `read`, `write` and `fork`.
+learn: /learn/os
+author: shubhamvyas26

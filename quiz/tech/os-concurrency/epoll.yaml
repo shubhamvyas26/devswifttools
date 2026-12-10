@@ -1,0 +1,16 @@
+id: epoll
+category: os-concurrency
+difficulty: medium
+type: choice
+question: What do `epoll` (Linux) and `kqueue` (BSD/macOS) let a server do?
+options:
+  - Encrypt sockets
+  - Wait efficiently on thousands of sockets and be told which ones are ready
+  - Create threads
+  - Compress files
+answer: 1
+hint: One thread, many connections.
+explanation: |
+  These **readiness notification** APIs let one thread register many file descriptors and block until some are readable or writable, scaling far better than `select`/`poll`. Node.js (via libuv), Go's network poller and nginx all build on them. Linux's newer `io_uring` offers completion-based async I/O.
+learn: /learn/os
+author: shubhamvyas26

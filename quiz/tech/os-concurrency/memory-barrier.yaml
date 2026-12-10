@@ -1,0 +1,16 @@
+id: memory-barrier
+category: os-concurrency
+difficulty: medium
+type: choice
+question: Why can another thread see writes from one thread in a different order than they were written?
+options:
+  - It cannot happen
+  - Compilers and CPUs may reorder memory operations unless synchronization creates a happens-before relationship
+  - Threads have separate RAM
+  - The OS sorts writes
+answer: 1
+hint: Reordering is allowed without synchronization.
+explanation: |
+  For performance, compilers and CPUs **reorder** loads and stores, and cores have store buffers and caches. Only synchronization (locks, atomics, channel operations) establishes **happens-before** ordering that guarantees visibility. Go's memory model defines exactly which operations do this.
+learn: /learn/os
+author: shubhamvyas26

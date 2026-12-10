@@ -1,0 +1,16 @@
+id: mmap
+category: os-concurrency
+difficulty: medium
+type: choice
+question: What does `mmap` let a program do with a file?
+options:
+  - Encrypt it
+  - Map it into the address space so it can be read and written like memory
+  - Compress it
+  - Lock it against other processes
+answer: 1
+hint: File contents as an array.
+explanation: |
+  **`mmap`** maps a file into virtual memory; pages are loaded on demand by page faults and written back by the kernel. It avoids explicit read calls and copying, so databases like LMDB use it. Errors show up as signals (such as SIGBUS) rather than error codes, and flushing needs care.
+learn: /learn/os
+author: shubhamvyas26

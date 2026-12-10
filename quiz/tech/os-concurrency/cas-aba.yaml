@@ -1,0 +1,16 @@
+id: cas-aba
+category: os-concurrency
+difficulty: hard
+type: choice
+question: In a lock-free stack using compare-and-swap, what is the ABA problem?
+options:
+  - CAS is too slow
+  - A value changes from A to B and back to A, so CAS succeeds even though the structure changed underneath
+  - Two CAS calls deadlock
+  - CAS only works on booleans
+answer: 1
+hint: Same value, different history.
+explanation: |
+  CAS only checks that the value **equals** the expected one. If another thread pops A, pushes B, and pushes A back (possibly reusing the same memory), CAS succeeds on stale assumptions and can corrupt the structure. Fixes include **tagged pointers** with version counters, hazard pointers, or garbage collection.
+learn: /learn/os
+author: shubhamvyas26

@@ -1,0 +1,16 @@
+id: page-fault
+category: os-concurrency
+difficulty: medium
+type: choice
+question: What is a page fault?
+options:
+  - A hardware failure
+  - An exception raised when a program accesses a page not currently mapped in physical memory, so the OS must handle it
+  - A bug in the page table
+  - A crash of the browser
+answer: 1
+hint: Not every fault is an error.
+explanation: |
+  A **page fault** happens when the MMU cannot translate an address. A **minor** fault just needs a mapping set up (for example a page already in memory or a copy-on-write); a **major** fault must read the page from disk. Accessing an invalid address results in a segmentation fault instead.
+learn: /learn/os
+author: shubhamvyas26

@@ -1,0 +1,16 @@
+id: atomic-operations
+category: os-concurrency
+difficulty: medium
+type: choice
+question: Why use atomic operations for a simple shared counter instead of a mutex?
+options:
+  - They are easier to read
+  - They update the value in one indivisible CPU instruction, without the overhead of locking
+  - They make the counter bigger
+  - Mutexes do not work for counters
+answer: 1
+hint: Hardware support for read-modify-write.
+explanation: |
+  **Atomic** instructions (such as compare-and-swap or fetch-and-add) perform read-modify-write indivisibly, so increments are never lost, and they avoid putting threads to sleep. They are ideal for counters and flags; for updating several related fields together, a mutex is still simpler and safer.
+learn: /learn/os
+author: shubhamvyas26

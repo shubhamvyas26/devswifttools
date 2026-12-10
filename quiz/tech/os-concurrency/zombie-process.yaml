@@ -1,0 +1,16 @@
+id: zombie-process
+category: os-concurrency
+difficulty: medium
+type: choice
+question: What is a zombie process on Unix?
+options:
+  - A process using 100% CPU
+  - A process that has exited but whose parent has not yet collected its exit status with `wait`
+  - A virus
+  - A process that ignores signals
+answer: 1
+hint: It is dead but still in the process table.
+explanation: |
+  When a process exits, its entry stays as a **zombie** until the parent calls `wait` to read its exit status. Zombies use no CPU or memory beyond the entry, but many can exhaust process IDs. If the parent dies first, `init` (PID 1) adopts and reaps the children, which is why containers need a proper init.
+learn: /learn/os
+author: shubhamvyas26

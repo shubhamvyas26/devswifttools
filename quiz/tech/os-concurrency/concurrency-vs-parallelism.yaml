@@ -1,0 +1,16 @@
+id: concurrency-vs-parallelism
+category: os-concurrency
+difficulty: easy
+type: choice
+question: What is the difference between concurrency and parallelism?
+options:
+  - They are the same
+  - Concurrency is dealing with many tasks at once (possibly interleaved); parallelism is executing many at the same instant
+  - Parallelism is only for GPUs
+  - Concurrency needs many CPUs
+answer: 1
+hint: One core can be concurrent but not parallel.
+explanation: |
+  **Concurrency** is about structure: several tasks in progress, interleaved, even on one core. **Parallelism** is about execution: tasks literally running at the same time on multiple cores. As Rob Pike put it, concurrency is dealing with lots of things at once; parallelism is doing lots of things at once.
+learn: /learn/os
+author: shubhamvyas26
