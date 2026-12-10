@@ -7,6 +7,7 @@
 This repository is the public home of the site:
 
 - **[Issues](https://github.com/shubhamvyas26/devswifttools/issues)**: bug reports and requests. When a page breaks, its *Report it on GitHub* button opens a prefilled issue here.
+- **[Quiz questions](quiz/)**: every question in the [quiz](https://www.devswifttools.com/quiz). Add one with a pull request and it goes live once merged.
 - **[Sample schemas](schemas/)**: the ready-made schemas in the [Mock Data Generator](https://www.devswifttools.com/tools/mock-data-generator). Add one with a pull request and it appears on the site within a few hours, no deploy needed.
 
 ## Contents
@@ -14,6 +15,7 @@ This repository is the public home of the site:
 - [How to use the tools](#how-to-use-the-tools)
 - [All tools](#all-tools)
 - [Mock data schemas](#mock-data-schemas)
+- [Quiz](#quiz)
 - [How to contribute](#how-to-contribute)
 - [License](#license)
 
@@ -943,7 +945,45 @@ schemas/<category>/<id>.json   one schema per file
 schemas/index.json             all schemas in one file, built by the script below; the site reads this
 tokens.json                    the tokens the site can fill
 scripts/build-index.mjs        validates schemas and rebuilds the index (Node 18+, no install)
+quiz/categories.yaml           the quiz categories
+quiz/<section>/<category>/<id>.yaml  one quiz question per file
+quiz/dist/                     built from the questions on every merge; the site reads this
+scripts/build-quiz.mjs         validates questions and builds quiz/dist/ (npm run quiz:check)
+scripts/run-code.mjs           runs code questions and checks their answers (npm run quiz:run)
 ```
+
+## Quiz
+
+The [quiz](https://www.devswifttools.com/quiz) plays rounds of ten questions, easy to hard, with a hint for each and a detailed explanation after every answer. Tech categories include code: work out what a snippet prints, or what's wrong with it. Scores stay in the player's browser.
+
+Every question is a YAML file in [`quiz/`](quiz/), so anyone can add or fix one with a pull request. Your GitHub name appears under each question you add. See [CONTRIBUTING.md](CONTRIBUTING.md#add-a-quiz-question).
+
+**Tech**
+
+| Category | What it covers |
+| --- | --- |
+| [Go](https://www.devswifttools.com/quiz#go) | Goroutines, channels, interfaces and the quirks of the language. |
+| [JavaScript](https://www.devswifttools.com/quiz#javascript) | Closures, the event loop, coercion and modern syntax. |
+| [Node.js](https://www.devswifttools.com/quiz#nodejs) | Streams, modules, the event loop and the runtime APIs. |
+| [System design](https://www.devswifttools.com/quiz#system-design) | Scaling, caching, queues, consistency and trade-offs. |
+| [LLD](https://www.devswifttools.com/quiz#lld) | Object-oriented design, SOLID and design patterns. |
+| [Networking](https://www.devswifttools.com/quiz#networking) | TCP, HTTP, DNS, TLS and what happens on the wire. |
+| [Databases](https://www.devswifttools.com/quiz#databases) | SQL, indexes, transactions and isolation levels. |
+| [OS & concurrency](https://www.devswifttools.com/quiz#os-concurrency) | Processes, threads, memory, locks and scheduling. |
+| [Cloud](https://www.devswifttools.com/quiz#cloud) | Compute, storage, networking and running things in the cloud. |
+| [AI](https://www.devswifttools.com/quiz#ai) | Machine learning basics, LLMs, embeddings and evaluation. |
+
+**Everyday**
+
+| Category | What it covers |
+| --- | --- |
+| [General knowledge](https://www.devswifttools.com/quiz#general-knowledge) | A bit of everything. |
+| [Science](https://www.devswifttools.com/quiz#science) | Physics, chemistry, biology and space. |
+| [History](https://www.devswifttools.com/quiz#history) | People, empires and events that shaped the world. |
+| [Geography](https://www.devswifttools.com/quiz#geography) | Countries, capitals, rivers and mountains. |
+| [Sports](https://www.devswifttools.com/quiz#sports) | Rules, records and great moments. |
+
+A category appears on the site once it has 10 questions.
 
 ## How to contribute
 
@@ -951,6 +991,7 @@ DevSwiftTools is built and run by one person. There are two ways to help, and bo
 
 ### On GitHub
 
+- **Add quiz questions**: one YAML file per question under `quiz/`. See [CONTRIBUTING.md](CONTRIBUTING.md#add-a-quiz-question).
 - **Report a bug**: [open an issue](https://github.com/shubhamvyas26/devswifttools/issues/new) with the tool's link, what you did, what you expected and what happened. A screenshot helps.
 - **Ask for a tool or a feature**: open an issue and describe the job you want done.
 - **Add a mock data schema**: add a file under `schemas/<category>/` and open a pull request. See [CONTRIBUTING.md](CONTRIBUTING.md) for the steps and the checks it must pass.
