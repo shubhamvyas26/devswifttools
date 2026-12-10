@@ -1,0 +1,16 @@
+id: yagni
+category: lld
+difficulty: medium
+type: choice
+question: What does YAGNI advise?
+options:
+  - Write all features up front
+  - Do not build features or abstractions until you actually need them
+  - Always use generics
+  - Avoid tests
+answer: 1
+hint: You Aren't Gonna Need It.
+explanation: |
+  **YAGNI** ("You Aren't Gonna Need It") warns against adding code for imagined future needs: extra options, plugin systems, layers. Speculative code costs time to write, test and maintain, and the future usually turns out different. Build for today's requirements and keep the design easy to change.
+learn: /learn/lld
+author: shubhamvyas26

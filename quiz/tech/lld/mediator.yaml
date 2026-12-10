@@ -1,0 +1,16 @@
+id: mediator
+category: lld
+difficulty: medium
+type: choice
+question: Many UI widgets update each other directly and the code has become a tangle. Which pattern routes their communication through one object?
+options:
+  - Mediator
+  - Prototype
+  - Flyweight
+  - Iterator
+answer: 0
+hint: Like an air traffic controller.
+explanation: |
+  A **Mediator** sits between components so they talk to it instead of to each other. Each widget only knows the mediator, which decides who reacts to what, turning a many-to-many web of dependencies into many-to-one. A chat room object relaying messages between users is a classic example.
+learn: /learn/lld
+author: shubhamvyas26

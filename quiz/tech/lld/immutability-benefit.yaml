@@ -2,7 +2,7 @@ id: immutability-benefit
 category: lld
 difficulty: medium
 type: choice
-question: Why do value objects such as `Money` or `DateRange` are often made immutable?
+question: Why are value objects such as `Money` or `DateRange` often made immutable?
 options:
   - To save memory
   - They can be shared safely, used as map keys, and never end up in an invalid state

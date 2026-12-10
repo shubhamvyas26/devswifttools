@@ -1,0 +1,16 @@
+id: null-object
+category: lld
+difficulty: medium
+type: choice
+question: Code is full of `if (logger != null) logger.log(...)`. Which pattern removes these checks?
+options:
+  - Null Object
+  - Singleton
+  - Observer
+  - Abstract Factory
+answer: 0
+hint: Give "nothing" a real object.
+explanation: |
+  A **Null Object** implements the interface with do-nothing behaviour, such as a `NoopLogger` whose `log` ignores its input. Callers always get a real object, so the scattered null checks disappear and a missing check can no longer crash the program.
+learn: /learn/lld
+author: shubhamvyas26

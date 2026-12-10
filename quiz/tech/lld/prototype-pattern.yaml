@@ -1,0 +1,16 @@
+id: prototype-pattern
+category: lld
+difficulty: medium
+type: choice
+question: Which pattern creates new objects by copying an existing, configured instance?
+options:
+  - Prototype
+  - Builder
+  - Singleton
+  - Command
+answer: 0
+hint: Clone, then tweak.
+explanation: |
+  The **Prototype** pattern creates objects by **cloning** a prepared instance instead of building from scratch, useful when setup is expensive or when you want many variations of a template. Deep versus shallow copy matters: shared nested objects can cause surprising changes.
+learn: /learn/lld
+author: shubhamvyas26
