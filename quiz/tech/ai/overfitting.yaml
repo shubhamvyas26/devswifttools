@@ -1,0 +1,16 @@
+id: overfitting
+category: ai
+difficulty: easy
+type: choice
+question: A model scores 99% on training data but 60% on new data. What is happening?
+options:
+  - Underfitting
+  - "Overfitting: it memorised the training data instead of learning patterns that generalise"
+  - Data leakage into production
+  - The model is too simple
+answer: 1
+hint: Great at the exam it has seen, poor at new questions.
+explanation: |
+  **Overfitting** means the model fits noise and quirks of the training set and fails to **generalise**. Remedies include more data, simpler models, regularisation, dropout, early stopping and evaluating on a held-out validation set.
+learn: /learn/ai
+author: shubhamvyas26

@@ -1,0 +1,16 @@
+id: accuracy-imbalanced
+category: ai
+difficulty: easy
+type: choice
+question: Only 1% of transactions are fraud. A model that always says "not fraud" has what accuracy?
+options:
+  - 1%
+  - 50%
+  - 99%
+  - 0%
+answer: 2
+hint: Count how many it gets right.
+explanation: |
+  It is right on the 99% of legitimate transactions, so **accuracy is 99%**, while catching zero fraud. That is why imbalanced problems use **precision**, **recall**, F1 or PR curves instead of accuracy.
+learn: /learn/ai
+author: shubhamvyas26

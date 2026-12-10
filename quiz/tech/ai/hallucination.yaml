@@ -1,0 +1,16 @@
+id: hallucination
+category: ai
+difficulty: easy
+type: choice
+question: What is an LLM hallucination?
+options:
+  - A visual glitch
+  - Confident output that is false or made up, such as a fake citation
+  - A model crash
+  - A slow response
+answer: 1
+hint: Fluent is not the same as true.
+explanation: |
+  A **hallucination** is fluent, plausible text that is not true, such as invented facts, APIs or references. It happens because the model generates likely text, not verified facts. Grounding answers in retrieved sources, asking for citations and checking them reduces it.
+learn: /learn/ai
+author: shubhamvyas26

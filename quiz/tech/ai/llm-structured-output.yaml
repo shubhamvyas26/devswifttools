@@ -1,0 +1,16 @@
+id: llm-structured-output
+category: ai
+difficulty: medium
+type: choice
+question: What is the most reliable way to get valid JSON from an LLM API?
+options:
+  - Ask nicely in the prompt
+  - Use the API's structured output or tool calling with a JSON schema, and still validate the result
+  - Set temperature to 2
+  - Use a longer prompt
+answer: 1
+hint: Constrain the output, then check it.
+explanation: |
+  Many APIs support **structured outputs** or **tool calls** with a JSON schema, which constrain generation to valid JSON matching the schema. Prompt-only instructions usually work but sometimes break. Either way, **validate** the parsed result in code, as with any untrusted input.
+learn: /learn/ai
+author: shubhamvyas26

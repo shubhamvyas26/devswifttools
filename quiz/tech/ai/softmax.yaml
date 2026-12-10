@@ -1,0 +1,16 @@
+id: softmax
+category: ai
+difficulty: hard
+type: choice
+question: What does the softmax function do to a model's output scores?
+options:
+  - Sorts them
+  - Turns them into probabilities that are all positive and sum to 1
+  - Removes negative scores only
+  - Picks the largest score
+answer: 1
+hint: Exponentiate, then normalise.
+explanation: |
+  **Softmax** exponentiates each score (logit) and divides by the sum, giving a probability distribution in which larger logits get disproportionately larger probabilities. Language models apply it over the vocabulary to sample the next token; temperature divides the logits before softmax.
+learn: /learn/ai
+author: shubhamvyas26

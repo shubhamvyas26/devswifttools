@@ -1,0 +1,16 @@
+id: vector-database
+category: ai
+difficulty: medium
+type: choice
+question: What does a vector database (or vector index) mainly do?
+options:
+  - Store images only
+  - Find the nearest embeddings to a query vector quickly, using approximate nearest-neighbour search
+  - Train models
+  - Run SQL joins
+answer: 1
+hint: Similarity search at scale.
+explanation: |
+  A **vector index** answers "which stored vectors are closest to this one?" over millions of items. Exact search is slow, so it uses **approximate nearest neighbour** algorithms such as HNSW or IVF that trade a little recall for big speed-ups. Postgres with pgvector can do this too.
+learn: /learn/ai
+author: shubhamvyas26

@@ -1,0 +1,16 @@
+id: supervised-learning
+category: ai
+difficulty: easy
+type: choice
+question: What is supervised learning?
+options:
+  - Learning with a teacher watching
+  - Training a model on examples that come with the correct answers (labels)
+  - Learning without any data
+  - Learning by trial and reward only
+answer: 1
+hint: Each example has its answer attached.
+explanation: |
+  In **supervised learning** the training data pairs inputs with labels, such as emails marked spam or not spam, and the model learns to map inputs to labels. **Unsupervised** learning finds structure in unlabelled data, and **reinforcement learning** learns from rewards.
+learn: /learn/ai
+author: shubhamvyas26

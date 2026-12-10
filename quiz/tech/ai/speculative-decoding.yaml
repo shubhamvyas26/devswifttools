@@ -1,0 +1,16 @@
+id: speculative-decoding
+category: ai
+difficulty: hard
+type: choice
+question: How does speculative decoding speed up LLM generation?
+options:
+  - By skipping tokens
+  - A small draft model proposes several tokens, and the large model verifies them in one parallel pass, keeping the large model's output distribution
+  - By lowering quality
+  - By caching answers to common questions
+answer: 1
+hint: Guess cheaply, verify in parallel.
+explanation: |
+  Generation is usually limited by running the big model once per token. In **speculative decoding**, a small draft model guesses the next few tokens; the large model checks them all in **one forward pass** and accepts the correct prefix. The output distribution is unchanged, but latency drops when guesses are often right.
+learn: /learn/ai
+author: shubhamvyas26

@@ -1,0 +1,16 @@
+id: confusion-matrix
+category: ai
+difficulty: medium
+type: choice
+question: In a confusion matrix, what is a false negative?
+options:
+  - Predicted positive, actually negative
+  - Predicted negative, actually positive
+  - Predicted negative, actually negative
+  - A missing value
+answer: 1
+hint: The model said "no" but the answer was "yes".
+explanation: |
+  A **false negative** is a missed positive: the model said negative, but the truth was positive, like a missed cancer case. A false positive is a false alarm. Which error is worse depends on the problem, and that decides whether to favour recall or precision.
+learn: /learn/ai
+author: shubhamvyas26

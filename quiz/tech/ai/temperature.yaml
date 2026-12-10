@@ -1,0 +1,16 @@
+id: temperature
+category: ai
+difficulty: easy
+type: choice
+question: What does raising the temperature setting of an LLM do?
+options:
+  - Makes it faster
+  - Makes output more random and varied
+  - Makes it more accurate
+  - Increases the context window
+answer: 1
+hint: Low temperature means the likeliest tokens.
+explanation: |
+  **Temperature** scales the probability distribution before sampling. Low values (near 0) make the model pick the most likely tokens, giving focused, repeatable output; higher values flatten the distribution, giving more varied and creative but less reliable text.
+learn: /learn/ai
+author: shubhamvyas26

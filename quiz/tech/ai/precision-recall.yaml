@@ -1,0 +1,16 @@
+id: precision-recall
+category: ai
+difficulty: medium
+type: choice
+question: A spam filter flags 100 emails, 90 of which really are spam, but it misses 30 other spam emails. What are its precision and recall?
+options:
+  - 90% precision, 75% recall
+  - 75% precision, 90% recall
+  - 90% precision, 90% recall
+  - 70% precision, 75% recall
+answer: 0
+hint: Precision looks at what was flagged; recall at all real spam.
+explanation: |
+  **Precision** = true positives / flagged = 90/100 = **90%**. **Recall** = true positives / all actual spam = 90/(90+30) = **75%**. Raising the threshold usually increases precision and lowers recall; F1 balances the two.
+learn: /learn/ai
+author: shubhamvyas26

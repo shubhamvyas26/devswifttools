@@ -1,0 +1,16 @@
+id: llm-definition
+category: ai
+difficulty: easy
+type: choice
+question: What is a large language model at its core trained to do?
+options:
+  - Search the web
+  - Predict the next token in a sequence of text
+  - Store a database of facts
+  - Translate only
+answer: 1
+hint: Autocomplete at enormous scale.
+explanation: |
+  An **LLM** is trained on huge amounts of text to predict the **next token** given the previous ones. Further training (instruction tuning and reinforcement learning from feedback) turns that ability into a helpful assistant. It does not look facts up unless given tools or documents.
+learn: /learn/ai
+author: shubhamvyas26

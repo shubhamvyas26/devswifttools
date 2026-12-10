@@ -1,0 +1,16 @@
+id: embedding-dimensions
+category: ai
+difficulty: hard
+type: choice
+question: An embedding API can return shorter vectors, such as 256 instead of 1536 dimensions. What is the trade-off?
+options:
+  - Shorter vectors are always more accurate
+  - Shorter vectors use less storage and search faster, usually with a small drop in retrieval quality
+  - There is no difference
+  - Longer vectors cannot be indexed
+answer: 1
+hint: Matryoshka-style embeddings.
+explanation: |
+  Models trained with **Matryoshka representation learning** pack the most important information into the first dimensions, so vectors can be **truncated**. Fewer dimensions mean less memory and faster nearest-neighbour search, with some loss of retrieval quality. Measure it on your own data before choosing.
+learn: /learn/ai
+author: shubhamvyas26

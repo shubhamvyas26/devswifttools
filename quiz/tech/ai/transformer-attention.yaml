@@ -1,0 +1,16 @@
+id: transformer-attention
+category: ai
+difficulty: medium
+type: choice
+question: What does self-attention in a transformer let each token do?
+options:
+  - Ignore other tokens
+  - Weigh information from every other token in the context when building its representation
+  - Look only at the previous token
+  - Access the internet
+answer: 1
+hint: Every token can look at every other one.
+explanation: |
+  **Self-attention** computes, for each token, how relevant every other token is (query-key scores) and mixes their values accordingly. That captures long-range relationships, such as which noun a pronoun refers to, in parallel rather than step by step as RNNs did.
+learn: /learn/ai
+author: shubhamvyas26

@@ -1,0 +1,16 @@
+id: tokenizer-cost
+category: ai
+difficulty: medium
+type: choice
+question: Why might the same sentence cost more tokens in one language than another?
+options:
+  - Some languages are banned
+  - Tokenizers are trained mostly on certain languages, so others are split into more, smaller pieces
+  - Prices differ by country
+  - It never differs
+answer: 1
+hint: Vocabulary follows the training data.
+explanation: |
+  A tokenizer's vocabulary reflects its training text. Languages and scripts that were less common get split into **more tokens** per word, so the same meaning costs more, uses more context and is slower. Newer tokenizers with larger vocabularies reduce the gap.
+learn: /learn/ai
+author: shubhamvyas26

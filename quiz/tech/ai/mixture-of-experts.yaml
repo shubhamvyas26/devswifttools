@@ -1,0 +1,16 @@
+id: mixture-of-experts
+category: ai
+difficulty: hard
+type: choice
+question: What is the main idea of a mixture-of-experts (MoE) model?
+options:
+  - Several models vote on every token
+  - A router sends each token to a few expert sub-networks, so only a fraction of the parameters is used per token
+  - Experts are humans in the loop
+  - It trains faster on CPUs
+answer: 1
+hint: Many parameters, few active at once.
+explanation: |
+  An **MoE** layer contains many feed-forward "experts" and a **router** that picks a small number (e.g. 2) per token. The model can have a very large total parameter count while the compute per token stays like a much smaller model. Load balancing between experts is a key training challenge.
+learn: /learn/ai
+author: shubhamvyas26

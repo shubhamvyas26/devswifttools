@@ -1,0 +1,16 @@
+id: classification-vs-regression
+category: ai
+difficulty: easy
+type: choice
+question: Predicting a house price is an example of...
+options:
+  - Classification
+  - Regression
+  - Clustering
+  - Dimensionality reduction
+answer: 1
+hint: Is the output a category or a number?
+explanation: |
+  **Regression** predicts a continuous number (price, temperature). **Classification** predicts a category (spam or not, cat or dog). Clustering groups unlabelled data, and dimensionality reduction compresses features.
+learn: /learn/ai
+author: shubhamvyas26

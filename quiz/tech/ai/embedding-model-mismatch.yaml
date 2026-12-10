@@ -1,0 +1,16 @@
+id: embedding-model-mismatch
+category: ai
+difficulty: medium
+type: choice
+question: You indexed documents with one embedding model and query with a different one. What happens?
+options:
+  - It works fine
+  - Search results become poor or meaningless, because the two models' vector spaces are not compatible
+  - It is faster
+  - The index updates itself
+answer: 1
+hint: Each model has its own coordinate system.
+explanation: |
+  Each embedding model defines its own **vector space**; vectors from different models are not comparable even if they have the same dimension. Always embed queries and documents with the **same model and version**, and re-embed the whole corpus when you switch.
+learn: /learn/ai
+author: shubhamvyas26

@@ -1,0 +1,16 @@
+id: data-leakage
+category: ai
+difficulty: medium
+type: choice
+question: A model predicting hospital readmission uses a feature recorded only after the patient was readmitted. What is this called?
+options:
+  - Overfitting
+  - Data (target) leakage
+  - Underfitting
+  - Bias-variance trade-off
+answer: 1
+hint: Information from the future.
+explanation: |
+  **Target leakage** happens when a feature contains information that would not be available at prediction time, often derived from the outcome itself. The model scores brilliantly in testing and fails in production. Check every feature's timing and split data by time when it matters.
+learn: /learn/ai
+author: shubhamvyas26

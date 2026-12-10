@@ -1,0 +1,16 @@
+id: token-definition
+category: ai
+difficulty: easy
+type: choice
+question: In LLMs, what is a token?
+options:
+  - A password
+  - A chunk of text, often a word or part of a word, that the model processes as one unit
+  - One character always
+  - A sentence
+answer: 1
+hint: Neither exactly words nor characters.
+explanation: |
+  Text is split by a **tokenizer** into tokens, common words often one token and rare words several. Models have a **context window** measured in tokens, and APIs bill by tokens. In English, a token averages roughly four characters.
+learn: /learn/ai
+author: shubhamvyas26

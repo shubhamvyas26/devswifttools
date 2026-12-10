@@ -1,0 +1,16 @@
+id: rag-definition
+category: ai
+difficulty: easy
+type: choice
+question: What does retrieval-augmented generation (RAG) do?
+options:
+  - Retrains the model on every query
+  - Finds relevant documents and adds them to the prompt so the model answers from them
+  - Generates images
+  - Compresses the model
+answer: 1
+hint: Give the model the right pages to read.
+explanation: |
+  **RAG** retrieves relevant passages (often by embedding similarity) from your documents and includes them in the prompt, so answers are grounded in current, private data without retraining. Quality depends heavily on chunking, retrieval and asking the model to cite sources.
+learn: /learn/ai
+author: shubhamvyas26

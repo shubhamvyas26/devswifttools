@@ -1,0 +1,16 @@
+id: fine-tuning-vs-rag
+category: ai
+difficulty: medium
+type: choice
+question: Your company policies change every week and the assistant must quote them accurately. What usually fits best?
+options:
+  - Fine-tune the model every week
+  - RAG over the current policy documents
+  - Increase temperature
+  - Train a model from scratch
+answer: 1
+hint: Knowledge that changes often.
+explanation: |
+  **RAG** reads the latest documents at query time and can cite them, so updates take effect immediately. **Fine-tuning** changes behaviour and style well, but is poor at injecting fast-changing facts and cannot cite sources. Many systems combine the two.
+learn: /learn/ai
+author: shubhamvyas26

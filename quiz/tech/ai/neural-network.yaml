@@ -1,0 +1,16 @@
+id: neural-network
+category: ai
+difficulty: easy
+type: choice
+question: What is a neural network made of?
+options:
+  - Database tables
+  - Layers of connected units with learned weights, combined with non-linear functions
+  - If-else rules written by hand
+  - Decision trees only
+answer: 1
+hint: Weights are learned from data.
+explanation: |
+  A **neural network** passes inputs through layers of units; each computes a weighted sum of its inputs plus a bias and applies a **non-linear activation** such as ReLU. Training adjusts the weights to reduce error, using backpropagation and gradient descent.
+learn: /learn/ai
+author: shubhamvyas26

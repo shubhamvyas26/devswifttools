@@ -1,0 +1,16 @@
+id: chunking-rag
+category: ai
+difficulty: medium
+type: choice
+question: In RAG, why does how you split documents into chunks matter?
+options:
+  - It does not
+  - Chunks too large dilute relevance and waste context; too small lose meaning, so retrieval quality depends on chunking
+  - Chunks must be exactly 100 words
+  - Chunking only affects storage cost
+answer: 1
+hint: Retrieval returns chunks, not documents.
+explanation: |
+  Retrieval returns **chunks**. Large chunks mix several topics, lowering similarity and using up the context window; tiny chunks lose the surrounding context. Splitting on structure (headings, paragraphs) with some **overlap**, and adding titles or metadata, usually works best.
+learn: /learn/ai
+author: shubhamvyas26

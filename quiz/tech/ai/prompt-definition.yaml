@@ -1,0 +1,16 @@
+id: prompt-definition
+category: ai
+difficulty: easy
+type: choice
+question: What is a prompt?
+options:
+  - The model's weights
+  - The input text (instructions, context, examples) given to a language model
+  - The training data
+  - The GPU
+answer: 1
+hint: What you send in.
+explanation: |
+  A **prompt** is everything the model receives as input: a system message with instructions, the conversation, documents and examples. Clear instructions, relevant context and examples of the desired output usually matter more than clever wording.
+learn: /learn/ai
+author: shubhamvyas26

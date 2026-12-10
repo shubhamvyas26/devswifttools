@@ -1,0 +1,16 @@
+id: embedding-definition
+category: ai
+difficulty: easy
+type: choice
+question: What is an embedding?
+options:
+  - A video in a web page
+  - A vector of numbers representing an item (word, sentence, image) so that similar items are close together
+  - A compressed file
+  - A database index
+answer: 1
+hint: Meaning as coordinates.
+explanation: |
+  An **embedding** maps an item to a point in a high-dimensional space where distance reflects similarity: "dog" lands near "puppy". Embeddings power semantic search, recommendations, clustering and retrieval for RAG.
+learn: /learn/ai
+author: shubhamvyas26

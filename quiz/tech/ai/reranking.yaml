@@ -1,0 +1,16 @@
+id: reranking
+category: ai
+difficulty: hard
+type: choice
+question: In a RAG pipeline, what does a cross-encoder reranker add after vector search?
+options:
+  - It generates the answer
+  - It rescores the top candidates by reading the query and each passage together, improving the final order
+  - It creates embeddings
+  - It compresses documents
+answer: 1
+hint: Retrieve broadly, then rank precisely.
+explanation: |
+  Vector search embeds query and documents **separately**, which is fast but approximate. A **cross-encoder** reads the query and a passage **together** and scores relevance more accurately, but is too slow for the whole corpus. So systems retrieve, say, the top 50 by vectors and rerank to choose the best 5.
+learn: /learn/ai
+author: shubhamvyas26

@@ -1,0 +1,16 @@
+id: catastrophic-forgetting
+category: ai
+difficulty: hard
+type: choice
+question: After fine-tuning a model heavily on medical notes, it gets worse at general tasks. What is this called?
+options:
+  - Overfitting the test set
+  - Catastrophic forgetting
+  - Quantization error
+  - Hallucination
+answer: 1
+hint: New learning overwrites old.
+explanation: |
+  **Catastrophic forgetting** happens when training on a narrow dataset overwrites weights that encoded earlier abilities. Mitigations include mixing in general data, lower learning rates, fewer steps, and parameter-efficient methods such as LoRA that leave the base weights untouched.
+learn: /learn/ai
+author: shubhamvyas26

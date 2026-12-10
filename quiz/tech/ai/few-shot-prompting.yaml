@@ -1,0 +1,16 @@
+id: few-shot-prompting
+category: ai
+difficulty: medium
+type: choice
+question: What is few-shot prompting?
+options:
+  - Training with few GPUs
+  - Including a few examples of input and desired output in the prompt so the model follows the pattern
+  - Asking several short questions
+  - Limiting the output length
+answer: 1
+hint: Show, don't just tell.
+explanation: |
+  **Few-shot prompting** puts a handful of worked examples in the prompt. The model picks up the format, tone and decision rules from them without any training. Choose varied, representative examples, since the model also copies their quirks.
+learn: /learn/ai
+author: shubhamvyas26

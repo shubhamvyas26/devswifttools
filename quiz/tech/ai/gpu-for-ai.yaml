@@ -1,0 +1,16 @@
+id: gpu-for-ai
+category: ai
+difficulty: easy
+type: choice
+question: Why are GPUs used to train neural networks?
+options:
+  - They have more storage
+  - They perform huge numbers of matrix multiplications in parallel
+  - They are cheaper than CPUs
+  - They run Python faster
+answer: 1
+hint: Neural networks are mostly matrix maths.
+explanation: |
+  Training and inference are dominated by **matrix multiplications**, which split into many independent operations. GPUs and accelerators such as TPUs have thousands of cores and high memory bandwidth for exactly this, giving large speed-ups over CPUs.
+learn: /learn/ai
+author: shubhamvyas26

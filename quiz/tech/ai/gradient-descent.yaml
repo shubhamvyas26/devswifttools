@@ -1,0 +1,16 @@
+id: gradient-descent
+category: ai
+difficulty: medium
+type: choice
+question: What does gradient descent do during training?
+options:
+  - Picks random weights forever
+  - Repeatedly nudges the weights in the direction that most reduces the loss
+  - Sorts the data
+  - Adds more layers
+answer: 1
+hint: Walk downhill on the loss surface.
+explanation: |
+  **Gradient descent** computes the gradient of the loss with respect to each weight and moves the weights a small step (the **learning rate**) in the opposite direction. Stochastic and mini-batch variants use subsets of data per step; optimisers such as Adam adapt the step per weight.
+learn: /learn/ai
+author: shubhamvyas26

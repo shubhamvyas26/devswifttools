@@ -1,0 +1,16 @@
+id: eval-contamination
+category: ai
+difficulty: hard
+type: choice
+question: A new model scores remarkably high on a public benchmark, but poorly on fresh, similar questions. What is a likely explanation?
+options:
+  - The benchmark is too hard
+  - "Benchmark contamination: the test questions were in its training data"
+  - GPU failure
+  - Low temperature
+answer: 1
+hint: It may have seen the answers.
+explanation: |
+  **Contamination** occurs when benchmark items leak into training data, for example from the web, so the model recalls answers rather than reasoning. Use held-out or freshly written evaluation sets, check for overlap, and build task-specific evals from your own data.
+learn: /learn/ai
+author: shubhamvyas26

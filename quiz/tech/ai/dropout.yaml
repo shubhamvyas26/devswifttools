@@ -1,0 +1,16 @@
+id: dropout
+category: ai
+difficulty: medium
+type: choice
+question: What does dropout do during neural network training?
+options:
+  - Removes bad data
+  - Randomly turns off some units on each step so the network cannot rely on any single one, reducing overfitting
+  - Stops training early
+  - Deletes layers permanently
+answer: 1
+hint: A regularisation trick.
+explanation: |
+  **Dropout** zeroes a random fraction of activations at each training step, forcing the network to spread information across units. It acts as **regularisation** against overfitting. At inference time all units are used, with outputs scaled accordingly.
+learn: /learn/ai
+author: shubhamvyas26

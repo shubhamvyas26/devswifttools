@@ -1,0 +1,16 @@
+id: train-test-split
+category: ai
+difficulty: easy
+type: choice
+question: Why keep a test set separate from the training data?
+options:
+  - To train faster
+  - To get an honest estimate of how the model performs on data it has never seen
+  - To make the model bigger
+  - Because of storage limits
+answer: 1
+hint: A student should not see the exam beforehand.
+explanation: |
+  Evaluating on the training data rewards memorisation. A held-out **test set**, used only at the end, estimates real-world performance. A separate **validation set** is used for tuning hyperparameters, so the test set stays untouched.
+learn: /learn/ai
+author: shubhamvyas26

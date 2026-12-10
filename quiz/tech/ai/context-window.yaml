@@ -1,0 +1,16 @@
+id: context-window
+category: ai
+difficulty: medium
+type: choice
+question: What happens when a conversation exceeds an LLM's context window?
+options:
+  - The model remembers everything anyway
+  - Older content must be dropped, truncated or summarised, because the model can only attend to tokens inside the window
+  - The model trains itself
+  - It switches to a bigger model automatically
+answer: 1
+hint: The window is a hard limit on input tokens.
+explanation: |
+  The **context window** is the maximum number of tokens the model can process at once, including the prompt and its output. Anything outside it is invisible to the model. Applications summarise history, retrieve relevant parts with RAG, or truncate old messages.
+learn: /learn/ai
+author: shubhamvyas26

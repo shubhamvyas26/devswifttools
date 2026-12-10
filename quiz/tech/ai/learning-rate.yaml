@@ -1,0 +1,16 @@
+id: learning-rate
+category: ai
+difficulty: medium
+type: choice
+question: What happens if the learning rate is far too high?
+options:
+  - Training is just slower
+  - The loss jumps around or diverges instead of decreasing
+  - The model becomes smaller
+  - Nothing
+answer: 1
+hint: Steps overshoot the valley.
+explanation: |
+  A learning rate that is too **high** makes each update overshoot the minimum, so the loss oscillates or explodes. Too **low** makes training crawl and stall. Schedules with warm-up and decay, and adaptive optimisers, help find a workable range.
+learn: /learn/ai
+author: shubhamvyas26

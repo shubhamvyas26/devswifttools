@@ -1,0 +1,16 @@
+id: lora
+category: ai
+difficulty: hard
+type: choice
+question: What does LoRA (low-rank adaptation) do when fine-tuning a large model?
+options:
+  - Trains all weights from scratch
+  - Freezes the original weights and trains small low-rank matrices added to some layers
+  - Removes layers
+  - Compresses the training data
+answer: 1
+hint: Train a tiny add-on, not the whole model.
+explanation: |
+  **LoRA** keeps the base model frozen and learns pairs of small matrices whose product approximates the weight update, often under 1% of the parameters. Fine-tuning becomes far cheaper in memory, and many task-specific adapters can share one base model and be swapped at run time.
+learn: /learn/ai
+author: shubhamvyas26

@@ -1,0 +1,16 @@
+id: rlhf
+category: ai
+difficulty: hard
+type: choice
+question: In RLHF, what is the reward model trained on?
+options:
+  - Raw web text
+  - Human preference comparisons between pairs of model responses
+  - Code only
+  - Random numbers
+answer: 1
+hint: People pick the better answer.
+explanation: |
+  In **reinforcement learning from human feedback**, people compare responses and choose the better one. A **reward model** learns to predict those preferences, and the language model is then optimised to produce responses the reward model scores highly. Methods like DPO optimise on preferences directly without a separate reward model.
+learn: /learn/ai
+author: shubhamvyas26

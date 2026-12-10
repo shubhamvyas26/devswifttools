@@ -1,0 +1,16 @@
+id: agent-tool-loop
+category: ai
+difficulty: hard
+type: choice
+question: What makes an LLM application an "agent" rather than a single call?
+options:
+  - It uses a bigger model
+  - "It runs a loop: the model decides on actions such as tool calls, observes the results, and continues until the task is done"
+  - It has a name
+  - It runs on a schedule
+answer: 1
+hint: Decide, act, observe, repeat.
+explanation: |
+  An **agent** gives the model **tools** (search, code execution, APIs) and runs a loop: the model chooses an action, the program executes it and returns the result, and the model decides what to do next. Good agents need clear tools, limits on steps and cost, and safeguards on risky actions.
+learn: /learn/ai
+author: shubhamvyas26

@@ -1,0 +1,16 @@
+id: hybrid-search
+category: ai
+difficulty: hard
+type: choice
+question: Why do many RAG systems combine vector search with keyword search (BM25)?
+options:
+  - To save money
+  - Embeddings capture meaning, while keyword search catches exact terms like product codes, names and error messages
+  - Keyword search is always better
+  - Vector search cannot handle English
+answer: 1
+hint: Exact strings matter.
+explanation: |
+  Embeddings are good at **semantic** similarity but can miss exact identifiers such as `ERR_CONN_RESET` or SKU numbers. **BM25** matches exact terms well but misses paraphrases. **Hybrid search** merges both result lists, often with reciprocal rank fusion, for better recall.
+learn: /learn/ai
+author: shubhamvyas26

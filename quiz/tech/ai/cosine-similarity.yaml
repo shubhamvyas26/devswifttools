@@ -1,0 +1,16 @@
+id: cosine-similarity
+category: ai
+difficulty: medium
+type: choice
+question: Why is cosine similarity commonly used to compare embeddings?
+options:
+  - It is the only distance
+  - It measures the angle between vectors, focusing on direction rather than length
+  - It is always between 0 and 100
+  - It sorts vectors
+answer: 1
+hint: Direction carries meaning.
+explanation: |
+  **Cosine similarity** is the dot product of two vectors divided by their lengths, ranging from -1 to 1. It compares direction and ignores magnitude, which matches how many embedding models encode meaning. For normalised vectors it ranks results the same as dot product and Euclidean distance.
+learn: /learn/ai
+author: shubhamvyas26

@@ -1,0 +1,16 @@
+id: training-vs-inference
+category: ai
+difficulty: easy
+type: choice
+question: What is inference?
+options:
+  - Training a model from scratch
+  - Using a trained model to make predictions on new inputs
+  - Labelling data
+  - Cleaning data
+answer: 1
+hint: After training comes using.
+explanation: |
+  **Training** adjusts a model's weights using data, which is expensive and done occasionally. **Inference** runs the trained model on new inputs to get predictions or generated text, done every time someone uses it, so its cost and latency matter in production.
+learn: /learn/ai
+author: shubhamvyas26

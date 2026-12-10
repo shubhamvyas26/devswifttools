@@ -1,0 +1,16 @@
+id: bias-variance
+category: ai
+difficulty: medium
+type: choice
+question: A very simple model performs badly on both training and test data. What is the likely problem?
+options:
+  - High variance (overfitting)
+  - High bias (underfitting)
+  - Data leakage
+  - Too much data
+answer: 1
+hint: It cannot even fit the training data.
+explanation: |
+  **High bias** means the model is too simple to capture the pattern, so it **underfits**: errors are high everywhere. **High variance** means it fits training data too closely and fails on new data. The fix for bias is a more expressive model or better features.
+learn: /learn/ai
+author: shubhamvyas26

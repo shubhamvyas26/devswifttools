@@ -1,0 +1,16 @@
+id: quantization
+category: ai
+difficulty: hard
+type: choice
+question: What does quantizing a model to 4-bit weights trade?
+options:
+  - Accuracy for nothing
+  - A small loss of quality for much less memory and often faster inference
+  - Speed for more memory
+  - Training data for parameters
+answer: 1
+hint: Fewer bits per weight.
+explanation: |
+  **Quantization** stores weights (and sometimes activations) in fewer bits, e.g. 4-bit instead of 16-bit, cutting memory roughly 4x so larger models fit on smaller GPUs or laptops. Well-calibrated methods lose little quality, but very aggressive quantization degrades it noticeably.
+learn: /learn/ai
+author: shubhamvyas26

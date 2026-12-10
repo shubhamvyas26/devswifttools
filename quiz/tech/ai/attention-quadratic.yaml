@@ -1,0 +1,16 @@
+id: attention-quadratic
+category: ai
+difficulty: hard
+type: choice
+question: How does the compute cost of standard self-attention grow with sequence length n?
+options:
+  - Linearly, O(n)
+  - Quadratically, O(n^2)
+  - Logarithmically
+  - It is constant
+answer: 1
+hint: Every token attends to every token.
+explanation: |
+  Each of the n tokens computes scores against all n tokens, giving an **n x n** attention matrix, so compute grows as **O(n^2)**. That makes long contexts expensive. FlashAttention reduces memory traffic, and sparse or linear-attention variants change the scaling itself.
+learn: /learn/ai
+author: shubhamvyas26

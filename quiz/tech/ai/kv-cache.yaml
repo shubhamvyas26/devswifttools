@@ -1,0 +1,16 @@
+id: kv-cache
+category: ai
+difficulty: hard
+type: choice
+question: What does the KV cache speed up during LLM text generation?
+options:
+  - Tokenization
+  - It stores each layer's attention keys and values for previous tokens, so they are not recomputed for every new token
+  - Training
+  - Downloading the model
+answer: 1
+hint: Generation is one token at a time.
+explanation: |
+  Generating token *n* needs attention over all previous tokens. The **KV cache** keeps their key and value vectors from earlier steps, so each new step only computes them for the new token. It makes generation much faster but uses memory that grows with context length and batch size.
+learn: /learn/ai
+author: shubhamvyas26

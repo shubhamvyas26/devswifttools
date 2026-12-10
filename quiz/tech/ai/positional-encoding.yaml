@@ -1,0 +1,16 @@
+id: positional-encoding
+category: ai
+difficulty: hard
+type: choice
+question: Why do transformers need positional information added to token embeddings?
+options:
+  - To save memory
+  - Self-attention by itself treats the input as an unordered set, so word order would be lost
+  - To encrypt tokens
+  - To reduce the vocabulary
+answer: 1
+hint: Attention is permutation-invariant.
+explanation: |
+  Attention compares every token with every other one regardless of position, so without extra information "dog bites man" and "man bites dog" would look the same. **Positional encodings**, such as sinusoidal, learned or rotary (RoPE), inject order. RoPE variants also help extend context length.
+learn: /learn/ai
+author: shubhamvyas26

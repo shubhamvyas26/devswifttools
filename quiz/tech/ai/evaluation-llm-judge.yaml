@@ -1,0 +1,16 @@
+id: evaluation-llm-judge
+category: ai
+difficulty: medium
+type: choice
+question: What is a known weakness of using an LLM as a judge to grade answers?
+options:
+  - It cannot read text
+  - It has biases, such as favouring longer answers or its own style, so it needs checking against human labels
+  - It is always perfect
+  - It only works on numbers
+answer: 1
+hint: Judges have preferences too.
+explanation: |
+  **LLM-as-judge** scales evaluation cheaply, but judges show **position bias**, **verbosity bias** and self-preference, and can miss factual errors. Use clear rubrics, randomise answer order, and validate the judge against a sample of human ratings before trusting it.
+learn: /learn/ai
+author: shubhamvyas26
