@@ -1,0 +1,15 @@
+id: first-us-president
+category: history
+difficulty: easy
+type: choice
+question: Who was the first President of the United States?
+options:
+  - Thomas Jefferson
+  - Abraham Lincoln
+  - George Washington
+  - John Adams
+answer: 2
+hint: He led the Continental Army.
+explanation: |
+  **George Washington** served as the first president from 1789 to 1797, after commanding the Continental Army in the War of Independence. He set the precedent of serving only two terms, later written into the 22nd Amendment.
+author: shubhamvyas26

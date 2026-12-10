@@ -1,0 +1,15 @@
+id: reformation-start
+category: history
+difficulty: medium
+type: choice
+question: Who started the Protestant Reformation in 1517 by publishing his Ninety-five Theses?
+options:
+  - John Calvin
+  - Martin Luther
+  - Henry VIII
+  - Erasmus
+answer: 1
+hint: A German monk.
+explanation: |
+  **Martin Luther**, a German monk and professor, challenged the sale of indulgences with his **Ninety-five Theses** in 1517. Printing spread his ideas quickly, splitting Western Christianity and leading to Protestant churches across Europe.
+author: shubhamvyas26

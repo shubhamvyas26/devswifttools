@@ -1,0 +1,15 @@
+id: independence-india-year
+category: history
+difficulty: easy
+type: choice
+question: In which year did India gain independence from British rule?
+options:
+  - "1857"
+  - "1919"
+  - "1947"
+  - "1950"
+answer: 2
+hint: Partition happened the same year.
+explanation: |
+  India became independent on 15 August **1947**, and Pakistan was created at the same time in the **Partition**, which caused mass migration and violence. India became a republic with its own constitution on 26 January 1950.
+author: shubhamvyas26

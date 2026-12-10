@@ -1,0 +1,15 @@
+id: magna-carta-country
+category: history
+difficulty: easy
+type: choice
+question: Where was the Magna Carta sealed in 1215?
+options:
+  - France
+  - England
+  - Spain
+  - Scotland
+answer: 1
+hint: King John and his barons.
+explanation: |
+  King John of **England** sealed the **Magna Carta** at Runnymede in 1215 under pressure from rebel barons. It established that the king was subject to the law, and some of its principles, such as due process, influenced later constitutions.
+author: shubhamvyas26

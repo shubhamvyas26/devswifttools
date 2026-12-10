@@ -1,0 +1,15 @@
+id: code-of-hammurabi
+category: history
+difficulty: hard
+type: choice
+question: The Code of Hammurabi, one of the oldest written law codes, comes from which civilisation?
+options:
+  - Ancient Egypt
+  - Babylon
+  - Ancient Greece
+  - The Indus Valley
+answer: 1
+hint: Mesopotamia, around 1750 BC.
+explanation: |
+  King **Hammurabi** of **Babylon** had about 282 laws inscribed on a stone stele around 1754 BC, including the principle of "an eye for an eye". The stele, found in 1901, is in the Louvre. Older codes exist, such as that of Ur-Nammu.
+author: shubhamvyas26

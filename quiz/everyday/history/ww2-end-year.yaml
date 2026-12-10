@@ -1,0 +1,15 @@
+id: ww2-end-year
+category: history
+difficulty: easy
+type: choice
+question: In which year did World War II end?
+options:
+  - "1918"
+  - "1939"
+  - "1945"
+  - "1950"
+answer: 2
+hint: Germany surrendered in May, Japan in September.
+explanation: |
+  World War II ended in **1945**: Germany surrendered on 8 May (VE Day), and Japan surrendered after the atomic bombings of Hiroshima and Nagasaki, formally signing on 2 September. It began in 1939 with Germany's invasion of Poland.
+author: shubhamvyas26

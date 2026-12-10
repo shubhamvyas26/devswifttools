@@ -1,0 +1,15 @@
+id: cuban-missile-crisis
+category: history
+difficulty: medium
+type: choice
+question: The Cuban Missile Crisis of 1962 was a standoff between which leaders?
+options:
+  - Truman and Stalin
+  - Kennedy and Khrushchev
+  - Reagan and Gorbachev
+  - Nixon and Brezhnev
+answer: 1
+hint: Thirteen tense days in October.
+explanation: |
+  In October 1962, US President **John F. Kennedy** and Soviet leader **Nikita Khrushchev** faced off over Soviet nuclear missiles in Cuba. The Soviets withdrew them in exchange for a US promise not to invade Cuba and a secret removal of US missiles from Turkey. A hotline was set up afterwards.
+author: shubhamvyas26

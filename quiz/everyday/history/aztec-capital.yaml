@@ -1,0 +1,15 @@
+id: aztec-capital
+category: history
+difficulty: medium
+type: choice
+question: What was the capital of the Aztec Empire?
+options:
+  - Cusco
+  - Tenochtitlan
+  - Machu Picchu
+  - Chichen Itza
+answer: 1
+hint: Mexico City stands on it today.
+explanation: |
+  **Tenochtitlan** was built on an island in Lake Texcoco and may have had 200,000 people when Hernán Cortés arrived in 1519. It fell to the Spanish and their Indigenous allies in 1521, and Mexico City was built on its ruins. Cusco was the Inca capital.
+author: shubhamvyas26

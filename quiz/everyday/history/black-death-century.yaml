@@ -1,0 +1,15 @@
+id: black-death-century
+category: history
+difficulty: medium
+type: choice
+question: In which century did the Black Death sweep through Europe?
+options:
+  - 10th
+  - 12th
+  - 14th
+  - 16th
+answer: 2
+hint: It peaked around 1347-1351.
+explanation: |
+  The **Black Death**, plague caused by the bacterium *Yersinia pestis*, killed an estimated 30-50% of Europe's population between about **1347 and 1351**, in the 14th century. Labour shortages afterwards helped weaken the feudal system.
+author: shubhamvyas26

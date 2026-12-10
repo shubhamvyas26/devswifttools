@@ -1,0 +1,15 @@
+id: apartheid-country
+category: history
+difficulty: medium
+type: choice
+question: Apartheid was a system of racial segregation in which country?
+options:
+  - Brazil
+  - South Africa
+  - India
+  - Australia
+answer: 1
+hint: It lasted from 1948 to the early 1990s.
+explanation: |
+  **Apartheid** ("apartness") was enforced in **South Africa** from 1948, classifying people by race and restricting where they could live, work and vote. Internal resistance and international sanctions led to its dismantling in the early 1990s and to the 1994 election.
+author: shubhamvyas26

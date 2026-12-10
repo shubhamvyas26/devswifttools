@@ -1,0 +1,15 @@
+id: hiroshima-date
+category: history
+difficulty: medium
+type: choice
+question: On which date was the atomic bomb dropped on Hiroshima?
+options:
+  - 7 December 1941
+  - 6 August 1945
+  - 9 August 1945
+  - 2 September 1945
+answer: 1
+hint: Nagasaki followed three days later.
+explanation: |
+  The United States dropped an atomic bomb on **Hiroshima** on **6 August 1945** and on Nagasaki on 9 August, killing well over 100,000 people. Japan announced its surrender on 15 August. 7 December 1941 is the attack on Pearl Harbor.
+author: shubhamvyas26

@@ -1,0 +1,15 @@
+id: indus-valley-cities
+category: history
+difficulty: hard
+type: choice
+question: Harappa and Mohenjo-daro were major cities of which ancient civilisation?
+options:
+  - Mesopotamian
+  - Indus Valley
+  - Minoan
+  - Olmec
+answer: 1
+hint: In today's Pakistan and north-west India.
+explanation: |
+  The **Indus Valley Civilisation** (about 3300-1300 BC) built planned cities such as Harappa and Mohenjo-daro with grid streets, drainage and standard brick sizes. Its script has still not been deciphered.
+author: shubhamvyas26

@@ -1,0 +1,15 @@
+id: declaration-independence-year
+category: history
+difficulty: easy
+type: choice
+question: In which year was the US Declaration of Independence adopted?
+options:
+  - "1492"
+  - "1776"
+  - "1789"
+  - "1812"
+answer: 1
+hint: Celebrated every 4 July.
+explanation: |
+  The Continental Congress adopted the **Declaration of Independence** on 4 July **1776**, largely drafted by Thomas Jefferson. The war continued until 1783, and the US Constitution took effect in 1789.
+author: shubhamvyas26

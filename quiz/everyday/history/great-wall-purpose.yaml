@@ -1,0 +1,15 @@
+id: great-wall-purpose
+category: history
+difficulty: easy
+type: choice
+question: What was the Great Wall of China mainly built for?
+options:
+  - Trade
+  - Defence against invasions from the north
+  - Irrigation
+  - A road for emperors
+answer: 1
+hint: Think of nomadic armies.
+explanation: |
+  The **Great Wall** was built and rebuilt over centuries, mostly to defend Chinese states against raids by nomadic peoples from the northern steppes. Most of what survives today dates from the Ming dynasty (1368-1644). It is not visible to the naked eye from space.
+author: shubhamvyas26

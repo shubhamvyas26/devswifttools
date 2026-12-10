@@ -1,0 +1,15 @@
+id: berlin-wall-fall
+category: history
+difficulty: easy
+type: choice
+question: In which year did the Berlin Wall fall?
+options:
+  - "1961"
+  - "1979"
+  - "1989"
+  - "1999"
+answer: 2
+hint: Germany reunified the following year.
+explanation: |
+  The **Berlin Wall** opened on 9 November **1989**, as protests and reforms swept Eastern Europe. It had divided East and West Berlin since 1961. Germany reunified on 3 October 1990, and the Soviet Union dissolved in 1991.
+author: shubhamvyas26

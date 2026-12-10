@@ -1,0 +1,15 @@
+id: columbus-voyage
+category: history
+difficulty: medium
+type: choice
+question: In which year did Christopher Columbus first reach the Americas?
+options:
+  - "1453"
+  - "1492"
+  - "1519"
+  - "1607"
+answer: 1
+hint: In 14-hundred-and-ninety-two...
+explanation: |
+  **Columbus**, sailing for Spain, reached the Caribbean in **1492**, landing in the Bahamas. He believed he had reached Asia. Norse explorers led by Leif Erikson had reached North America around the year 1000.
+author: shubhamvyas26

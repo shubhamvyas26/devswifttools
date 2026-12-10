@@ -1,0 +1,15 @@
+id: ottoman-constantinople
+category: history
+difficulty: medium
+type: choice
+question: In which year did the Ottoman Empire capture Constantinople?
+options:
+  - "1066"
+  - "1204"
+  - "1453"
+  - "1683"
+answer: 2
+hint: It ended the Byzantine Empire.
+explanation: |
+  Sultan **Mehmed II** captured Constantinople in **1453**, ending the Byzantine Empire. The city, later called Istanbul, became the Ottoman capital. Many historians use the date as one marker of the end of the Middle Ages.
+author: shubhamvyas26

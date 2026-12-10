@@ -1,0 +1,15 @@
+id: library-alexandria
+category: history
+difficulty: hard
+type: choice
+question: Which ruling dynasty founded the Library of Alexandria?
+options:
+  - The Romans
+  - The Ptolemies
+  - The Pharaohs of the Old Kingdom
+  - The Ottomans
+answer: 1
+hint: Greek rulers of Egypt after Alexander.
+explanation: |
+  The **Library of Alexandria** was founded in the early 3rd century BC under the **Ptolemaic** dynasty, Greek rulers of Egypt after Alexander the Great's death. Its decline was gradual, over centuries, rather than one dramatic fire.
+author: shubhamvyas26

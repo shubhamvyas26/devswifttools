@@ -1,0 +1,15 @@
+id: napoleon-country
+category: history
+difficulty: easy
+type: choice
+question: Napoleon Bonaparte was emperor of which country?
+options:
+  - Spain
+  - France
+  - Italy
+  - Austria
+answer: 1
+hint: Defeated at Waterloo.
+explanation: |
+  **Napoleon** crowned himself Emperor of the **French** in 1804 and conquered much of Europe. He was defeated at **Waterloo** in 1815 and exiled to Saint Helena, where he died in 1821. The Napoleonic Code still shapes many legal systems.
+author: shubhamvyas26

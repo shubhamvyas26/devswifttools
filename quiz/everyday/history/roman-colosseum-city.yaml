@@ -1,0 +1,15 @@
+id: roman-colosseum-city
+category: history
+difficulty: easy
+type: choice
+question: In which city is the Colosseum?
+options:
+  - Athens
+  - Rome
+  - Istanbul
+  - Naples
+answer: 1
+hint: Capital of an ancient empire.
+explanation: |
+  The **Colosseum** in **Rome** was completed in AD 80 under Emperor Titus. It held an estimated 50,000 or more spectators for gladiator fights and public spectacles, and much of it still stands today.
+author: shubhamvyas26

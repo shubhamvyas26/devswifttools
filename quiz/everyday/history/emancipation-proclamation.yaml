@@ -1,0 +1,15 @@
+id: emancipation-proclamation
+category: history
+difficulty: hard
+type: choice
+question: What did Abraham Lincoln's Emancipation Proclamation of 1863 do?
+options:
+  - Ended the Civil War
+  - Declared enslaved people in Confederate-held states free
+  - Abolished slavery across the whole US immediately
+  - Gave women the vote
+answer: 1
+hint: The 13th Amendment came later.
+explanation: |
+  The **Emancipation Proclamation** of 1 January 1863 declared enslaved people in states in rebellion free, and allowed Black men to join the Union army. It did not apply to loyal border states. Slavery was abolished nationwide by the **13th Amendment** in 1865.
+author: shubhamvyas26

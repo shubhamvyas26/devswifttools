@@ -1,0 +1,15 @@
+id: marco-polo
+category: history
+difficulty: medium
+type: choice
+question: Marco Polo was a merchant from which city who travelled to the court of Kublai Khan?
+options:
+  - Genoa
+  - Venice
+  - Lisbon
+  - Florence
+answer: 1
+hint: A city of canals.
+explanation: |
+  **Marco Polo** of **Venice** travelled to China in the 1270s and served at the court of the Mongol ruler Kublai Khan. His account, written while he was a prisoner in Genoa, inspired European interest in Asia, including Columbus.
+author: shubhamvyas26

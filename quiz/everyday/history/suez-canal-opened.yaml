@@ -1,0 +1,15 @@
+id: suez-canal-opened
+category: history
+difficulty: hard
+type: choice
+question: In which year did the Suez Canal open?
+options:
+  - "1789"
+  - "1869"
+  - "1914"
+  - "1956"
+answer: 1
+hint: Built by Ferdinand de Lesseps' company.
+explanation: |
+  The **Suez Canal** opened in **1869**, linking the Mediterranean and the Red Sea so ships between Europe and Asia no longer had to sail around Africa. In 1956 Egypt nationalised it, triggering the Suez Crisis. The Panama Canal opened in 1914.
+author: shubhamvyas26

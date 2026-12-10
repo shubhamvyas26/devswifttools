@@ -1,0 +1,15 @@
+id: roman-first-emperor
+category: history
+difficulty: medium
+type: choice
+question: Who was the first Roman emperor?
+options:
+  - Julius Caesar
+  - Augustus
+  - Nero
+  - Constantine
+answer: 1
+hint: Caesar's adopted heir.
+explanation: |
+  **Augustus** (born Octavian), Julius Caesar's adopted heir, became the first emperor in 27 BC after defeating Mark Antony and Cleopatra. Julius Caesar was dictator but never emperor; he was assassinated in 44 BC.
+author: shubhamvyas26

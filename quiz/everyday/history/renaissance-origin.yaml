@@ -1,0 +1,15 @@
+id: renaissance-origin
+category: history
+difficulty: easy
+type: choice
+question: Where did the Renaissance begin?
+options:
+  - England
+  - Italy
+  - Germany
+  - Spain
+answer: 1
+hint: Florence was a key centre.
+explanation: |
+  The **Renaissance** began in **Italy** in the 14th century, especially in Florence, where wealthy patrons like the Medici supported artists and scholars. It revived interest in classical learning and produced artists such as Leonardo, Michelangelo and Raphael.
+author: shubhamvyas26

@@ -1,0 +1,15 @@
+id: haitian-revolution
+category: history
+difficulty: hard
+type: choice
+question: Which country became the first independent nation in Latin America and the first to be founded by formerly enslaved people?
+options:
+  - Brazil
+  - Haiti
+  - Mexico
+  - Cuba
+answer: 1
+hint: It gained independence from France in 1804.
+explanation: |
+  The **Haitian Revolution** (1791-1804), led by figures such as Toussaint Louverture and Jean-Jacques Dessalines, defeated French forces and created **Haiti** in 1804, the first nation founded by formerly enslaved people and the second independent republic in the Americas.
+author: shubhamvyas26

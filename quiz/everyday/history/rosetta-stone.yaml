@@ -1,0 +1,15 @@
+id: rosetta-stone
+category: history
+difficulty: hard
+type: choice
+question: Why was the Rosetta Stone so important?
+options:
+  - It was the largest Egyptian statue
+  - It had the same text in hieroglyphs, Demotic and Greek, which helped decode hieroglyphs
+  - It recorded the building of the pyramids
+  - It was a map of the Nile
+answer: 1
+hint: Three scripts, one decree.
+explanation: |
+  The **Rosetta Stone** (196 BC) carries a decree in **hieroglyphic**, **Demotic** and **ancient Greek**. Because scholars could read Greek, it allowed **Jean-François Champollion** to decipher hieroglyphs in 1822. It is in the British Museum.
+author: shubhamvyas26

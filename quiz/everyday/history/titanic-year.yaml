@@ -1,0 +1,15 @@
+id: titanic-year
+category: history
+difficulty: easy
+type: choice
+question: In which year did the Titanic sink?
+options:
+  - "1898"
+  - "1912"
+  - "1925"
+  - "1939"
+answer: 1
+hint: On its maiden voyage.
+explanation: |
+  RMS **Titanic** struck an iceberg and sank on 15 April **1912** on its maiden voyage from Southampton to New York; more than 1,500 people died. Too few lifeboats led to new rules requiring enough lifeboat space for everyone on board.
+author: shubhamvyas26

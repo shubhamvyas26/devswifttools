@@ -1,0 +1,15 @@
+id: mandela-release
+category: history
+difficulty: medium
+type: choice
+question: In which year was Nelson Mandela released from prison?
+options:
+  - "1976"
+  - "1990"
+  - "1994"
+  - "2000"
+answer: 1
+hint: He became president four years later.
+explanation: |
+  **Nelson Mandela** was released on 11 February **1990** after 27 years in prison. Negotiations ended apartheid, and in 1994 he became South Africa's first Black president after its first fully democratic election. He shared the 1993 Nobel Peace Prize with F. W. de Klerk.
+author: shubhamvyas26

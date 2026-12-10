@@ -1,0 +1,15 @@
+id: industrial-revolution-origin
+category: history
+difficulty: medium
+type: choice
+question: In which country did the Industrial Revolution begin?
+options:
+  - United States
+  - Germany
+  - Great Britain
+  - Japan
+answer: 2
+hint: Coal, cotton mills and steam engines.
+explanation: |
+  The **Industrial Revolution** began in **Great Britain** in the mid-18th century, driven by coal, textile machinery and improved steam engines such as James Watt's. It spread to Europe and North America and transformed work, cities and living standards.
+author: shubhamvyas26

@@ -1,0 +1,15 @@
+id: printing-press-inventor
+category: history
+difficulty: medium
+type: choice
+question: Who introduced movable-type printing to Europe around 1440?
+options:
+  - Leonardo da Vinci
+  - Johannes Gutenberg
+  - Martin Luther
+  - William Caxton
+answer: 1
+hint: His Bible is famous.
+explanation: |
+  **Johannes Gutenberg** of Mainz developed a movable metal type printing press around 1440, and his Bible appeared around 1455. Printing made books far cheaper and helped spread the Reformation and the Scientific Revolution. Movable type had existed earlier in China and Korea.
+author: shubhamvyas26

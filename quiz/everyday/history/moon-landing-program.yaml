@@ -1,0 +1,15 @@
+id: moon-landing-program
+category: history
+difficulty: medium
+type: choice
+question: Which NASA programme landed humans on the Moon?
+options:
+  - Gemini
+  - Mercury
+  - Apollo
+  - Artemis
+answer: 2
+hint: Missions 11 to 17.
+explanation: |
+  NASA's **Apollo** programme landed twelve astronauts on the Moon in six missions between 1969 and 1972 (Apollo 13 had to abort). Mercury and Gemini came before it; **Artemis** is NASA's current programme to return people to the Moon.
+author: shubhamvyas26

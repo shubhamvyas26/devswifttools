@@ -1,0 +1,15 @@
+id: ancient-democracy
+category: history
+difficulty: medium
+type: choice
+question: Which ancient city-state is famous for developing an early form of democracy?
+options:
+  - Sparta
+  - Athens
+  - Carthage
+  - Babylon
+answer: 1
+hint: Its citizens voted in an assembly.
+explanation: |
+  In the 5th century BC, **Athens** let adult male citizens vote directly in an assembly. Women, slaves and foreigners were excluded. Sparta was ruled by kings and a council and was known for its military society.
+author: shubhamvyas26

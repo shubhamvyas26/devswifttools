@@ -1,0 +1,15 @@
+id: silk-road
+category: history
+difficulty: medium
+type: choice
+question: What was the Silk Road?
+options:
+  - A road paved with silk
+  - A network of trade routes linking China with Central Asia, the Middle East and Europe
+  - A Roman highway
+  - A canal in China
+answer: 1
+hint: Goods and ideas travelled both ways.
+explanation: |
+  The **Silk Road** was a web of overland and sea routes that carried silk, spices, paper and other goods between China and the Mediterranean from around the 2nd century BC. Religions, technologies and, unfortunately, diseases such as the plague also travelled along it.
+author: shubhamvyas26

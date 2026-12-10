@@ -1,0 +1,15 @@
+id: ww1-start-year
+category: history
+difficulty: easy
+type: choice
+question: In which year did World War I begin?
+options:
+  - "1905"
+  - "1914"
+  - "1918"
+  - "1923"
+answer: 1
+hint: Triggered by an assassination in Sarajevo.
+explanation: |
+  World War I began in **1914**, after Archduke Franz Ferdinand of Austria-Hungary was assassinated in Sarajevo on 28 June. A web of alliances drew in the great powers. It ended with the armistice of 11 November 1918.
+author: shubhamvyas26

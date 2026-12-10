@@ -1,0 +1,15 @@
+id: first-man-space
+category: history
+difficulty: easy
+type: choice
+question: Who was the first human to travel into space?
+options:
+  - Neil Armstrong
+  - Yuri Gagarin
+  - John Glenn
+  - Valentina Tereshkova
+answer: 1
+hint: Vostok 1, 1961.
+explanation: |
+  Soviet cosmonaut **Yuri Gagarin** orbited Earth once aboard Vostok 1 on 12 April 1961. Valentina Tereshkova became the first woman in space in 1963, and John Glenn the first American to orbit Earth in 1962.
+author: shubhamvyas26

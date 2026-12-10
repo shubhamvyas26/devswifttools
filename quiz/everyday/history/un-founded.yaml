@@ -1,0 +1,15 @@
+id: un-founded
+category: history
+difficulty: medium
+type: choice
+question: In which year was the United Nations founded?
+options:
+  - "1919"
+  - "1945"
+  - "1955"
+  - "1961"
+answer: 1
+hint: Right after World War II.
+explanation: |
+  The **United Nations** was founded in **1945**, when its charter came into force on 24 October, replacing the failed League of Nations. It began with 51 member states and now has 193.
+author: shubhamvyas26

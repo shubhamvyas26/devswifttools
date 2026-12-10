@@ -1,0 +1,15 @@
+id: battle-hastings
+category: history
+difficulty: hard
+type: choice
+question: Who won the Battle of Hastings in 1066?
+options:
+  - Harold Godwinson
+  - William of Normandy
+  - Harald Hardrada
+  - Alfred the Great
+answer: 1
+hint: He became known as "the Conqueror".
+explanation: |
+  **William, Duke of Normandy**, defeated King Harold II at **Hastings** on 14 October 1066 and became King of England, "William the Conqueror". The Norman conquest reshaped English language, law and land ownership; the Bayeux Tapestry depicts it.
+author: shubhamvyas26

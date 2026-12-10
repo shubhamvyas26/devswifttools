@@ -1,0 +1,15 @@
+id: french-revolution-year
+category: history
+difficulty: medium
+type: choice
+question: The storming of which building on 14 July 1789 became a symbol of the French Revolution?
+options:
+  - The Louvre
+  - The Bastille
+  - Versailles
+  - Notre-Dame
+answer: 1
+hint: A fortress prison in Paris.
+explanation: |
+  Crowds stormed the **Bastille**, a royal fortress and prison in Paris, on 14 July 1789. The date is now France's national day. The Revolution abolished the monarchy in 1792, and Louis XVI was executed in 1793.
+author: shubhamvyas26

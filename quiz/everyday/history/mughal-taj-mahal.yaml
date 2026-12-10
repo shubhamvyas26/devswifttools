@@ -1,0 +1,15 @@
+id: mughal-taj-mahal
+category: history
+difficulty: hard
+type: choice
+question: Which Mughal emperor built the Taj Mahal?
+options:
+  - Akbar
+  - Shah Jahan
+  - Aurangzeb
+  - Babur
+answer: 1
+hint: In memory of his wife Mumtaz Mahal.
+explanation: |
+  Emperor **Shah Jahan** commissioned the **Taj Mahal** in Agra in 1632 as a mausoleum for his wife Mumtaz Mahal, who died in childbirth. It took around two decades and some 20,000 workers. His son Aurangzeb later imprisoned him in Agra Fort.
+author: shubhamvyas26

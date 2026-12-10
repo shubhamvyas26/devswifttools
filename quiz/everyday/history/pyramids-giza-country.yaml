@@ -1,0 +1,15 @@
+id: pyramids-giza-country
+category: history
+difficulty: easy
+type: choice
+question: In which country are the Pyramids of Giza?
+options:
+  - Mexico
+  - Egypt
+  - Sudan
+  - Iraq
+answer: 1
+hint: On the edge of Cairo.
+explanation: |
+  The **Pyramids of Giza** stand near Cairo in **Egypt**. The Great Pyramid, built for the pharaoh Khufu around 2560 BC, was the tallest human-made structure for nearly 4,000 years and is the only surviving Wonder of the Ancient World.
+author: shubhamvyas26

@@ -1,0 +1,15 @@
+id: peace-westphalia
+category: history
+difficulty: hard
+type: choice
+question: The Peace of Westphalia (1648) ended which conflict?
+options:
+  - The Hundred Years' War
+  - The Thirty Years' War
+  - The War of the Roses
+  - The Napoleonic Wars
+answer: 1
+hint: A devastating war in the Holy Roman Empire.
+explanation: |
+  The **Peace of Westphalia** ended the **Thirty Years' War** (1618-1648), which devastated central Europe. It is often credited with the modern idea of sovereign states that do not interfere in each other's internal, including religious, affairs.
+author: shubhamvyas26

@@ -1,0 +1,15 @@
+id: glorious-revolution
+category: history
+difficulty: hard
+type: choice
+question: England's Glorious Revolution of 1688 replaced James II with which monarchs?
+options:
+  - Elizabeth I and Philip II
+  - William III and Mary II
+  - Charles II and Catherine
+  - George I and Sophia
+answer: 1
+hint: A Dutch prince and his English wife.
+explanation: |
+  In 1688 the Dutch prince **William of Orange** and his wife **Mary**, James II's daughter, took the throne almost without bloodshed. The 1689 **Bill of Rights** limited the monarchy's power and strengthened Parliament, shaping constitutional monarchy.
+author: shubhamvyas26

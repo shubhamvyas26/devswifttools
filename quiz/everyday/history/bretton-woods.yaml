@@ -1,0 +1,15 @@
+id: bretton-woods
+category: history
+difficulty: hard
+type: choice
+question: The Bretton Woods conference of 1944 created which two institutions?
+options:
+  - NATO and the EU
+  - The IMF and the World Bank
+  - The UN and UNESCO
+  - The WTO and OPEC
+answer: 1
+hint: They shaped the post-war economy.
+explanation: |
+  Delegates from 44 Allied nations met at **Bretton Woods**, New Hampshire, in 1944 and created the **International Monetary Fund** and the **International Bank for Reconstruction and Development**, now part of the World Bank. They also set up a system of fixed exchange rates pegged to the US dollar, which lasted until 1971.
+author: shubhamvyas26
